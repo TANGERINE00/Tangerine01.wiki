@@ -162,14 +162,14 @@ Este módulo se encargará de gestionar lo referente a las propuestas de los pos
 |-
 !Requerimiento
 |El sistema deberá permitir al usuario la modificación de los siguientes campos:
- *Objeto del proyecto
- *Alcance del proyecto ( Breve resumen de  requerimientos)
- *Duración
- *Estatus (aprobado,  en ejecución, cerrado)
- *Moneda
- *Valor
- *Método de pago
- *Horas ejecutadas
+*Objeto del proyecto
+*Alcance del proyecto ( Breve resumen de  requerimientos)
+*Duración
+*Estatus (aprobado, en ejecución, cerrado)
+*Moneda
+*Valor
+*Método de pago
+*Horas ejecutadas
 
 |-
 !Prioridad del Requerimiento
