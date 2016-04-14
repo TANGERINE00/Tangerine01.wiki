@@ -122,7 +122,6 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |-
 !Precondición
 |#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
- 2.Tener propuestas existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
 |Información del Propuesta seleccionado ha sido modificada y guardada en la base de datos correctamente
@@ -190,8 +189,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |TGE_CU_6_4   Eliminar Propuesta
 |-
 !Precondición
-|#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
- 2.Tener propuestas existentes asociadas a su cuenta.
+|#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo. 
 |-
 !Condición Final de Éxito
 |Propuesta eliminada de la lista de propuestas de todos los usuarios que lo posean y de la base de datos.
