@@ -45,4 +45,7 @@
 
 [home]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE
 [proposito]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#pr%C3%B3posito
-
+[alcance]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#alcance
+[definiciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
+[referencia]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#referencias
+[resumen]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#resumen
