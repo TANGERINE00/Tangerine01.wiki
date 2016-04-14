@@ -29,10 +29,10 @@ Este módulo se encarga.........
 |TGE_RF_1_1
 |-
 !Requerimiento
-|El sistema deberá permitir el inicio de sesión, pidiendo a los usuarios el Username y la contraseña.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 
@@ -46,17 +46,10 @@ Este módulo se encarga .....
 |TGE_RF_2_1
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador agregar, los datos a manejar son:
-* RIF.
-* Razón Social.
-* País.
-* Estado.
-* Dirección.
-* Código Postal.
-* Teléfono.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 
@@ -69,10 +62,10 @@ Este módulo se encarga .......
 |TGE_RF_3_1
 |-
 !Requerimiento
-|El sistema deberá permitir la asignación al  proyecto él o los empleados involucrados del cliente.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 
@@ -85,11 +78,10 @@ Este módulo se encarga.....
 |TGE_RF_4_1
 |-
 !Requerimiento
-|El sistema deberá permitir al administrador crear proyectos los cuales tedran los siguientes datos:
-código del proyecto: ''<nowiki><iniciales de las palabras del nombre del proyecto>_<identificador numérico en secuencia></nowiki>'' (El código de proyecto podrá ser editado por el administrador del proyecto). Nombre del proyecto, estado del proyecto (activo, inactivo), una breve descripción de lo que consiste el proyecto y por ultimo el costo del proyecto.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 
@@ -101,10 +93,10 @@ Este módulo se encarga .........
 |TGE_RF_5_1
 |-
 !Requerimiento
-|El sistema deberá permitir agregar, modificar y eliminar requerimientos, solo cuando valide que el proyecto se encuentra activo.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 
@@ -170,7 +162,6 @@ Este módulo se encargará de gestionar lo referente a las propuestas de los pos
 *Valor
 *Método de pago
 *Horas ejecutadas
-
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -186,10 +177,10 @@ Este módulo se encarga de .....
 |TGE_RF_7_1
 |-
 !Requerimiento
-|El sistema deberá permitir el registro de nuevos usuarios, almacenando la siguiente información por usuario : username, clave, nombre y apellido del usuario, cargo del usuario dentro de la empresa, correo electrónico, pregunta y respuesta de seguridad.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 ==Modulo 8==
@@ -201,19 +192,10 @@ El presente módulo se encarga de .....
 |TGE_RF_8_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la
-siguiente información:
-*Proyecto al cual la minuta esta asociada.
-*Fecha y hora de la minuta.
-*Motivo de la reunión.
-*Participante (Se almacenara si asistieron o no, correo electrónico y compañía).
-*Puntos tratados y el nivel de desarrollo de los mismos.
-*Observaciones.
-*Acuerdos y sus responsables.
-*Compromisos y fecha de cumplimiento de los mismos.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 ==Modulo 9==
@@ -225,19 +207,10 @@ El presente módulo se encarga de .....
 |TGE_RF_9_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la
-siguiente información:
-*Proyecto al cual la minuta esta asociada.
-*Fecha y hora de la minuta.
-*Motivo de la reunión.
-*Participante (Se almacenara si asistieron o no, correo electrónico y compañía).
-*Puntos tratados y el nivel de desarrollo de los mismos.
-*Observaciones.
-*Acuerdos y sus responsables.
-*Compromisos y fecha de cumplimiento de los mismos.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
 
 ==Modulo 10==
@@ -249,17 +222,8 @@ El presente módulo se encarga de .....
 |TGE_RF_10_1
 |-
 !Requerimiento
-|El sistema deberá permitir al usuario crear minutas para los proyectos que se encuentren activos, con la
-siguiente información:
-*Proyecto al cual la minuta esta asociada.
-*Fecha y hora de la minuta.
-*Motivo de la reunión.
-*Participante (Se almacenara si asistieron o no, correo electrónico y compañía).
-*Puntos tratados y el nivel de desarrollo de los mismos.
-*Observaciones.
-*Acuerdos y sus responsables.
-*Compromisos y fecha de cumplimiento de los mismos.
+|
 |-
 !Prioridad del Requerimiento
-|Alta
+|
 |}
