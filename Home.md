@@ -27,9 +27,9 @@
 |Nombre Apellido | Módulo para la gestión de facturas por proyectos.|  8|
 |Nombre Apellido | Módulo para la gestión de facturas por proyectos. |    8|
 |  Nombre Apellido| Módulo para la gestión de facturas por proyectos.   |     8|
-|Nombre Apellido| Módulo para la gestión de pagos por facturas.  |    9|
-| Nombre Apellido   |Módulo para la gestión de pagos por facturas. |  9|
-| Nombre Apellido |Módulo para la gestión de pagos por facturas.  |    9|
+| Paul Yelamo G | Módulo para la gestión de pagos por facturas.  |    9|
+| Gonzalo Machado |Módulo para la gestión de pagos por facturas. |  9|
+| Roysbert |Módulo para la gestión de pagos por facturas.  |    9|
 |Nombre Apellido| Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
 | Nombre Apellido   |Módulo para la gestión de empleados (cargos, pagos, vacaciones). |  1|
 | Nombre Apellido |Módulo para la gestión de empleados (cargos, pagos, vacaciones).  |    1|
