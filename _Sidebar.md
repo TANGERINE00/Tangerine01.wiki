@@ -34,6 +34,8 @@
    + [MODULO 6][casosusomodulo6]
    + [MODULO 7][casosusomodulo7]
    + [MODULO 8][casosusomodulo8]
+   + [MODULO 9][casosusomodulo9]
+   + [MODULO 10][casosusomodulo10]
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MODULO 1][diagramasusomodulo1]
    + [MODULO 2][diagramasusomodulo2]
@@ -43,6 +45,8 @@
    + [MODULO 6][diagramasusomodulo6]
    + [MODULO 7][diagramasusomodulo7]
    + [MODULO 8][diagramasusomodulo8]
+   + [MODULO 8][diagramasusomodulo9]
+   + [MODULO 8][diagramasusomodulo10]
 * [Manual de Instalación Entrega 2][manual2]
 
 [home]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE
@@ -63,9 +67,40 @@
 
 [requerimientos]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales
 
-[requerimientosmodulo1]:
-[requerimientosmodulo1]:
-[requerimientosmodulo1]:
-[requerimientosmodulo1]:
-[requerimientosmodulo1]:
-[requerimientosmodulo1]:
+[requerimientosmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-1
+[requerimientosmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-2
+[requerimientosmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-3
+[requerimientosmodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-4
+[requerimientosmodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-5
+[requerimientosmodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-6
+[requerimientosmodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-7
+[requerimientosmodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-8
+[requerimientosmodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-9
+[requerimientosmodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-10
+
+[casosuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso
+
+[casosusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-1
+[casosusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-2
+[casosusomodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-3
+[casosusomodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-4
+[casosusomodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-5
+[casosusomodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-6
+[casosusomodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-7
+[casosusomodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-8
+[casosusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-9
+[casosusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-10
+
+
+[diagramasuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso
+
+[diagramasusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-1
+[diagramasusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-2
+[diagramasusomodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-3
+[diagramasusomodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-4
+[diagramasusomodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-5
+[diagramasusomodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-6
+[diagramasusomodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-7
+[diagramasusomodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-8
+[diagramasusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-9
+[diagramasusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-Casos-Uso#modulo-10
