@@ -3,9 +3,9 @@
 #### Entrega 1
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
-|Nombre Apellido |Módulo de ingreso, seguridad y Dashboard inicial |  1| 
-|Nombre Apellido| Módulo de ingreso, seguridad y Dashboard inicial   |    1| 
-| Nombre Apellido| Módulo de ingreso, seguridad y Dashboard inicial    |     1|
+| Edgar Landaeta |Módulo de ingreso, seguridad y Dashboard inicial |  1| 
+| Antonio García| Módulo de ingreso, seguridad y Dashboard inicial   |    1| 
+| Daniela Hernández| Módulo de ingreso, seguridad y Dashboard inicial    |     1|
 | Nombre Apellido  | Módulo de usuarios y roles.  |  2|
 |  Nombre Apellido  |  Módulo de usuarios y roles.  |    2|
 | Nombre Apellido|  Módulo de usuarios y roles.   |     2|
@@ -30,6 +30,6 @@
 | Paul Yelamo G | Módulo para la gestión de pagos por facturas.  |    9|
 | Gonzalo Machado |Módulo para la gestión de pagos por facturas. |  9|
 | Roysbert |Módulo para la gestión de pagos por facturas.  |    9|
-|Nombre Apellido| Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
-| Nombre Apellido   |Módulo para la gestión de empleados (cargos, pagos, vacaciones). |  1|
-| Nombre Apellido |Módulo para la gestión de empleados (cargos, pagos, vacaciones).  |    1|
+|Edgar Landaeta| Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
+| Antonio García   |Módulo para la gestión de empleados (cargos, pagos, vacaciones). |  1|
+| Daniela Hernández |Módulo para la gestión de empleados (cargos, pagos, vacaciones).  |    1|
