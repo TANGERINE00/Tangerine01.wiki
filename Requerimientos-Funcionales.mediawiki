@@ -403,17 +403,64 @@ Este módulo se encargará de gestionar lo referente a las propuestas de los pos
 
 ==Modulo 7==
 ===Modulo para la gestión de proyectos por compañías===
-Este módulo se encarga de .....
+Este módulo se encarga de gestionar los proyectos que fueron aprobados a partir de una propuesta
 
 {|
 !ID Requerimiento
 |TGE_RF_7_1
 |-
 !Requerimiento
-|
+|Creación de un proyecto a partir de una propuesta previamente aprobada.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TGE_RF_7_2
+|-
+!Requerimiento
+|Capacidad para manipular y modificar el personal de un proyecto que se esté realizando.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_7_3
+|-
+!Requerimiento
+|El usuario será capaz de modificar el gerente de un proyecto en curso.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TGE_RF_7_4
+|-
+!Requerimiento
+|Se podrá consultar toda la información de un proyecto el cual ya haya sido aprobado y creado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TGE_RF_7_5
+|-
+!Requerimiento
+|La información del personal de un proyecto se podrá consultar a lo largo de la realización del proyecto.
+|-
+!Prioridad del Requerimiento
+|Alta
 |}
 
 ==Modulo 8==
