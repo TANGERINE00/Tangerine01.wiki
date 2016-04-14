@@ -14,9 +14,9 @@ El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un 
 ###Definiciones, Acrónimos y Abreviaciones
 =====
 
-**Usuario:** El usuario es empleado de Totem y tiene cierto rol en la empresa de desarrollo
+**Usuario:** El usuario es empleado de TANGERINE y tiene cierto rol en la empresa de desarrollo
 
-**Administrador:** El administrador es un empleado de Totem y tiene un rol de administrador del sistema
+**Administrador:** El administrador es un empleado de TANGERINE y tiene un rol de administrador del sistema
 
 **Cliente:** El cliente es una persona relacionada a una empresa 
 
