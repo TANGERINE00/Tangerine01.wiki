@@ -10,9 +10,8 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |-
 !Precondición
 |
-*Conexión de red.
-*Inicio de sesión en el sistema.	
-
+|*Conexión de red.
+*Inicio de sesión en el sistema.
 |-
 !Condición Final de Éxito
 |Registro de la compañía en la base de datos.	
@@ -30,10 +29,10 @@ Este módulo se encarga de la gestión de propuestas por compañías
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El usuario selecciona la opción “Compañías”→”Registrar Compañía”. 
-#2.El sistema despliega un formulario para el ingreso de datos de la compañía.
-#3.El usuario ingresa exitosamente datos validos de la compañía a crear.
-# 4.El sistema notifica que el registro fue exitoso
+#.El usuario selecciona la opción “Compañías”→”Registrar Compañía”. 
+#.El sistema despliega un formulario para el ingreso de datos de la compañía.
+#.El usuario ingresa exitosamente datos validos de la compañía a crear.
+#.El sistema notifica que el registro fue exitoso
 |-
 !colspan="2"|Extensiones
 |-
@@ -74,11 +73,11 @@ No existen extensiones para este caso de uso
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El usuario Selecciona la opción “Compañías”→”Modificar Compañía”.
-#2.El sistema despliega una lista con las compañías registradas.
-#3.El usuario selecciona la compañía a modificar.
-#4.El sistema despliega un formulario para la modificación de datos de la compañía.
-#5.El sistema notifica que la modificación fue exitosa. 
+#.El usuario Selecciona la opción “Compañías”→”Modificar Compañía”.
+#.El sistema despliega una lista con las compañías registradas.
+#.El usuario selecciona la compañía a modificar.
+#.El sistema despliega un formulario para la modificación de datos de la compañía.
+#.El sistema notifica que la modificación fue exitosa. 
 |-
 !colspan="2"|Extensiones
 |-
@@ -89,7 +88,7 @@ No existen extensiones para este caso de uso
 |}
 {|
 !Caso de Uso 
-|TGE_CU_6_3 Consultar compañía 
+|TGE_CU_4_3 Consultar compañía 
 |-
 !Precondición
 *Conexión de red. 
@@ -111,9 +110,9 @@ Visualización de la/las compañía/s.
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El usuario selecciona la opción “Compañías”→”Consultar Compañía”.
-#2.El sistema despliega una lista con las compañías registradas.
-#3.El usuario selecciona la compañía a consultar.4.El sistema muestra los datos de la compañía. 
+#.El usuario selecciona la opción “Compañías”→”Consultar Compañía”.
+#.El sistema despliega una lista con las compañías registradas.
+#.El usuario selecciona la compañía a consultar.4.El sistema muestra los datos de la compañía. 
 |-
 !colspan="2"|Extensiones
 |-
@@ -126,7 +125,7 @@ No existen extensiones para este caso de uso
 
 {|
 !Caso de Uso 
-|TGE_CU_6_4   Habilitar/Inhabilitar Compañia
+|TGE_CU_4_4   Habilitar/Inhabilitar Compañia
 |-
 !Precondición
 |Conexión de red. 
@@ -149,11 +148,11 @@ No existen extensiones para este caso de uso
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-#1.El usuario selecciona la opción “Compañías”→”Status de Compañías”.
-#2.El sistema despliega una lista con las compañías registradas.
-#3.El usuario selecciona la compañía a modificar su status.
-#4.El sistema despliega las opciones para habilitar o inhabilitar la compañía.
-#5.El sistema notifica que la modificación fue exitosa.
+#.El usuario selecciona la opción “Compañías”→”Status de Compañías”.
+#.El sistema despliega una lista con las compañías registradas.
+#.El usuario selecciona la compañía a modificar su status.
+#.El sistema despliega las opciones para habilitar o inhabilitar la compañía.
+#.El sistema notifica que la modificación fue exitosa.
 |-
 !colspan="2"|Extensiones
 |-
