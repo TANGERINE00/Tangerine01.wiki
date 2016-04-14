@@ -24,9 +24,9 @@
 |Nombre Apellido|  Módulo para la gestión de proyectos por compañias.   |    7|
 | Nombre Apellido   | Módulo para la gestión de proyectos por compañias.  |  7|
 | Nombre Apellido |Módulo para la gestión de proyectos por compañias.   |    7|
-|Nombre Apellido | Módulo para la gestión de facturas por proyectos.|  8|
-|Nombre Apellido | Módulo para la gestión de facturas por proyectos. |    8|
-|  Nombre Apellido| Módulo para la gestión de facturas por proyectos.   |     8|
+| Gianfranco Berlino | Módulo para la gestión de facturas por proyectos.|  8|
+| Jose Dieguez | Módulo para la gestión de facturas por proyectos. |    8|
+| Daniel Lorente | Módulo para la gestión de facturas por proyectos.   |     8|
 | Paul Yelamo G | Módulo para la gestión de pagos por facturas.  |    9|
 | Gonzalo Machado |Módulo para la gestión de pagos por facturas. |  9|
 | Roysbert |Módulo para la gestión de pagos por facturas.  |    9|
