@@ -666,10 +666,76 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 
 {|
 !ID Requerimiento
-|TGE_RF_10_4
+|TGE_RF_10_5
 |-
 !Requerimiento
-|El sistema deberá permitir la consulta de un contrato.
+|El sistema deberá permitir la anulación de un contrato.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_6
+|-
+!Requerimiento
+|El sistema deberá permitir agregar un nuevo empleado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_7
+|-
+!Requerimiento
+|El sistema deberá permitir la modificación de la información de un empleado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_8
+|-
+!Requerimiento
+|El sistema deberá permitir la consulta de la información de un empleado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_9
+|-
+!Requerimiento
+|El sistema deberá permitir activar a un empleado que ya existe en sistema pero su estado estaba “inactivo”.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_10
+|-
+!Requerimiento
+|El sistema deberá permitir desactivar a un empleado que ya existe en sistema pero su estado estaba “activo”.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_11
+|-
+!Requerimiento
+|El sistema deberá permitir la asignación de un empleado a un cargo determinado.
 |-
 !Prioridad del Requerimiento
 |Alta
