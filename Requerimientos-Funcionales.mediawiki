@@ -110,7 +110,8 @@ Este módulo se encargará de gestionar lo referente a las propuestas de los pos
 |TGE_RF_6_1
 |-
 !Requerimiento
-|El sistema deberá permitir agregar, modificar, consultar, eliminar, activar y desactivar propuestas de proyectos.|-
+|El sistema deberá permitir agregar, modificar, consultar, eliminar, activar y desactivar propuestas de proyectos.
+|-
 !Prioridad del Requerimiento
 |Alta
 |}
