@@ -1649,4 +1649,393 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |}
 
 ==Modulo 9==
-==Modulo 10==
+==Módulo 10==
+=== Módulo para la gestión de empleados (cargos, pagos, vacaciones) ===
+Este módulo se encargará de gestionar los empleados en cuanto a nómina.
+
+{|
+!Caso de Uso
+| TGE_CU_10_2_1 Consultar Cargos.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+
+|-
+!Condición Final de Éxito
+|La información del cargo fue mostrada al usuario.
+|-
+!Condición Final de Fallo
+|El usuario no puede acceder a la información.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona el botón de consulta de cargos
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para consultar cargos.
+# El sistema muestra una pantalla con la información de los cargos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para realizar la consulta
+:A1.  El sistema no pone a disposición del usuario la opción para consultar cargos
+
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+| TGE_CU_10_1_2 Crear Cargo.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de cargos.
+
+|-
+!Condición Final de Éxito
+|Cargo registrado en el sistema.
+|-
+!Condición Final de Fallo
+|No se realizó el registro del cargo.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Indicar la opción para crear un cargo.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para agregar un cargo.
+# El sistema despliega un formulario con todos los datos que deben ser suministrados por el usuario.
+# El sistema indica al usuario cuáles son los campos obligatorios mediante un asterisco (*).
+# El usuario introduce todos los datos requeridos.
+# El usuario indica “Crear”..
+# El sistema envía un mensaje de éxito al usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para insertar un nuevo cargo.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+2-A. El usuario no introdujo los campos obligatorios.
+:A2.  El sistema muestra un mensaje informativo “De indicar todos los campos obligatorios”.
+|-
+|}
+
+
+{|
+!Caso de Uso
+| TGE_CU_10_4_3 Consultar Contratos.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+
+|-
+!Condición Final de Éxito
+|La información del contrato fue mostrada al usuario.
+|-
+!Condición Final de Fallo
+|El usuario no puede acceder a la información.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción de consulta de contratos.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para consultar contratos.
+# El sistema muestra una pantalla con la información de los contratos.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para realizar la consulta.
+:A1.  El sistema no pone a disposición del usuario la opción para consultar contratos.
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_3_4 Crear Contrato.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de contratos.
+
+|-
+!Condición Final de Éxito
+|Contrato registrado en el sistema.
+|-
+!Condición Final de Fallo
+|No se realizó el registro del contrato.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Presionar la opción para crear un contrato.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para crear un nuevo contrato.
+# El sistema despliega un formulario con todos los datos que deben ser suministrados por el usuario.
+# El sistema indica al usuario cuáles son los campos obligatorios mediante un asterisco (*).
+# El usuario introduce todos los datos requeridos.
+# El usuario indica “Crear”.
+# El sistema envía un mensaje de éxito al usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para crear un nuevo contrato.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+2-A. El usuario no introdujo los campos obligatorios.
+:A2.  El sistema muestra un mensaje informativo “De indicar todos los campos obligatorios”
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_5_5 Anular Contrato.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de contratos.
+
+|-
+!Condición Final de Éxito
+|Contrato anulado.
+|-
+!Condición Final de Fallo
+|El contrato no puede ser anulado.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Presionar la opción “Anular”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el contrado que desea anular.
+# El usuario presiona la opción para anular el contrato.
+# El sistema envía al usuario un mensaje de éxito.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para anular un contrato.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_8_6 Consultar Empleados.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+
+|-
+!Condición Final de Éxito
+|La información del empleado fue mostrada al usuario.
+|-
+!Condición Final de Fallo
+|El usuario no puede acceder a la información.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción de consulta de empleados.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para consultar empleados.
+# El sistema muestra una pantalla con la información de los empleados.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para realizar la consulta.
+:A1.  El sistema no pone a disposición del usuario la opción para consultar empleados.
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_6_7 Agregar Empleado.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de empleados.
+
+|-
+!Condición Final de Éxito
+|Empleado agregado en el sistema.
+|-
+!Condición Final de Fallo
+|No se realizó la agregación del empleado.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Seleccionar la opción “Agregar empleado”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para agregar un nuevo empleado.
+# El sistema despliega un formulario con todos los datos que deben ser suministrados por el usuario.
+# El sistema indica al usuario cuáles son los campos obligatorios mediante un asterisco (*).
+# El usuario introduce todos los datos requeridos.
+# El usuario indica “Agregar empleado”.
+# El sistema envía un mensaje de éxito al usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para agregar un nuevo empleado.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+2-A. El usuario no introdujo los campos obligatorios.
+:A2.  El sistema muestra un mensaje informativo “De indicar todos los campos obligatorios”.
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_7_8 Modificar Empleado.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de empleados.
+
+|-
+!Condición Final de Éxito
+|Empleado modificado.
+|-
+!Condición Final de Fallo
+|No se realizó la modificación del empleado.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Seleccionar la opción “Modificar empleado”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción para modificar un empleado.
+# El sistema despliega un formulario con todos los datos que deben ser suministrados por el usuario.
+# El sistema indica al usuario cuáles son los campos obligatorios mediante un asterisco (*).
+# El usuario introduce todos los datos requeridos.
+# El usuario indica “Modificar empleado”.
+# El sistema envía un mensaje de éxito al usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para modificar un empleado.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+2-A. El usuario no introdujo los campos obligatorios.
+:A2.  El sistema muestra un mensaje informativo “De indicar todos los campos obligatorios”
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_10_10_9 Activar o Desactivar Empleado.
+
+|-
+!Precondición
+|
+*Permisología necesaria.
+*Ingreso a la pantalla de consulta de empleados.
+
+|-
+!Condición Final de Éxito
+|Empleado activado o desactivado.
+|-
+!Condición Final de Fallo
+|El empleado no se pudo activar o desactivar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Presionar la opción “Activar o Desactivar”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el empleado que desea activar o desactivar.
+# El usuario presiona la opción para activar o desactivar un empleado.
+# El sistema envía al usuario un mensaje de éxito.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para activar o desactivar un empleado.
+:A1.  El sistema muestra un mensaje informativo “Opción Inválida. Usted no posee permisología para realizar esta acción”.
+|-
+|}
