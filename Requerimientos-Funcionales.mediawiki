@@ -571,7 +571,7 @@ El presente módulo se encargá de gestionar los pagos de las facturas de un pro
 |Alta
 |}
 
-
+{|
 !ID Requerimiento
 |TGE_RF_9_4
 |-
@@ -582,7 +582,7 @@ El presente módulo se encargá de gestionar los pagos de las facturas de un pro
 |Alta
 |}
 
-
+{|
 !ID Requerimiento
 |TGE_RF_9_5
 |-
