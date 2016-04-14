@@ -43,5 +43,5 @@
    + [MODULO 8][diagramasusomodulo8]
 * [Manual de Instalación Entrega 2][manual2]
 
-[home]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales
+[home]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE
 
