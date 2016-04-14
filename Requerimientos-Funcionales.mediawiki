@@ -22,20 +22,84 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 
 ==Modulo 1==
 ===Módulo de ingreso, seguridad y Dashboard inicial===
-Este módulo se encarga.........
+Este módulo se encargará del ingreso al sistema y seguridad por medio de un Login para acceder al dashboard inicial y los distintos módulos.
 
 {|
 !ID Requerimiento
 |TGE_RF_1_1
 |-
 !Requerimiento
-|
+|El sistema deberá permitir el inicio de sesión, pidiendo a los usuarios un Username y una Contraseña
 |-
 !Prioridad del Requerimiento
-|
+|Alta
 |}
 
+{|
+!ID Requerimiento
+|TGE_RF_1_2
+|-
+!Requerimiento
+|El sistema debe proteger las contraseñas del usuario mediante una función de encriptamiento
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 
+{|
+!ID Requerimiento
+|TGE_RF_1_3
+|-
+!Requerimiento
+|El sistema debe permitir recuperar la contraseña del usuario 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_1_4
+|-
+!Requerimiento
+|El sistema solo permitirá una sola sesión activa por usuario al mismo tiempo
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_1_5
+|-
+!Requerimiento
+|Si la sesión de un usuario está abierta e inactiva durante determinado tiempo se cerrará la sesión automáticamente
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_1_6
+|-
+!Requerimiento
+|El dashboard inicial contará con un menú vertical para acceder a todos los módulos del sistema
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_1_7
+|-
+!Requerimiento
+|El sistema debe validar el acceso a los distintos módulos en el menú vertical según la permisología de cada rol de usuario
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
 
 ==Modulo 2==
 ===Módulo de usuarios y roles===
