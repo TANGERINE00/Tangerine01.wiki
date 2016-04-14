@@ -110,24 +110,15 @@ Este módulo se encarga .........
 
 
 ==Módulo 6==
-===Módulo para la gestion de propuestas por compañias.===
-Este módulo se encarga de la gestión de todo lo relacionado con las propuestas de la compañía.
+===Módulo para la gestión de propuestas por compañías.===
+Este módulo se encargará de gestionar lo referente a las propuestas de los posibles proyectos.
 
 {|
 !ID Requerimiento
 |TGE_RF_6_1
 |-
 !Requerimiento
-|El sistema deberá permitir la creación de los los casos de uso de un proyecto siempre que estén relacionados en al menos a un requerimiento. Los datos a manejar serán:
-* Nombre de caso de uso.
-* Precondición.
-* Condición final de éxito.
-* Condición final de fallo.
-* Actor Primario.
-* Disparador.
-* Escenario principal de éxito.
-* Extensiones.
-|-
+|El sistema deberá permitir agregar, modificar, consultar, eliminar, activar y desactivar propuestas de proyectos.|-
 !Prioridad del Requerimiento
 |Alta
 |}
@@ -137,7 +128,18 @@ Este módulo se encarga de la gestión de todo lo relacionado con las propuestas
 |TGE_RF_6_2
 |-
 !Requerimiento
-|El sistema deberá permitir la actualización de los campos de los casos de uso así como los requerimientos asociados a este siempre que el caso de uso esté relacionado en al menos a un requerimiento. 
+|El sistema deberá permitir al usuario registrar. Los datos a registrar concernientes a una propuesta serán  los siguientes:
+·         Número o referencia del contrato
+·         Cliente (compañía contratante)
+·         Objeto del proyecto
+·         Alcance del proyecto ( Breve resumen de  requerimientos)
+·         Duración
+·         Estatus (aprobado, en ejecución, cerrado)
+·         Moneda
+·         Valor
+·         Método de pago
+·         Horas ejecutadas
+
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -148,7 +150,7 @@ Este módulo se encarga de la gestión de todo lo relacionado con las propuestas
 |TGE_RF_6_3
 |-
 !Requerimiento
-|El sistema deberá permitir la eliminación de los casos de uso de un proyecto.
+|El sistema deberá permitir al usuario consultar las propuestas de proyectos existentes, así como su estatus, número de referencia y la información general de la propuesta.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -159,36 +161,24 @@ Este módulo se encarga de la gestión de todo lo relacionado con las propuestas
 |TGE_RF_6_4
 |-
 !Requerimiento
-|El sistema deberá mostrar la información de los casos de uso en una plantilla única.
+|El sistema deberá permitir al usuario la modificación de los siguientes campos:
+  Objeto del proyecto
+·         Alcance del proyecto ( Breve resumen de  requerimientos)
+·         Duración
+·         Estatus (aprobado,  en ejecución, cerrado)
+·         Moneda
+·         Valor
+·         Método de pago
+·         Horas ejecutadas
+
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
 
-{|
-!ID Requerimiento
-|TGE_RF_6_5
-|-
-!Requerimiento
-|El sistema deberá permitir al usuario o administrador consultar los casos de uso clasificados por actor.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
-
-{|
-!ID Requerimiento
-|TGE_RF_6_6
-|-
-!Requerimiento
-|El sistema deberá permitir al usuario o administrador consultar los casos de uso ordenados por ID.
-|-
-!Prioridad del Requerimiento
-|Alta
-|}
 
 ==Modulo 7==
-===Modulo para la gestion de proyectos por compañias===
+===Modulo para la gestión de proyectos por compañías===
 Este módulo se encarga de .....
 
 {|
