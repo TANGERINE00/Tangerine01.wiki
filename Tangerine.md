@@ -2,13 +2,12 @@
 ###Próposito
 ====
 
-El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software Totem, la documentación esta realizada para ser leída por los desarrolladores del software Totem y cualquiera que encuentre interés en esta herramienta. 
+El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software TANGERINE, la documentación esta realizada para ser leída por los desarrolladores del software TANGERINE y cualquiera que encuentre interés en esta herramienta. 
 
 ###Alcance
 ====
 
-El sistema producto de este desarrollo será llamado Totem. El mismo es un sistema que pretende automatizar la gestión de la documentación, relacionada a un proyecto de software, en una empresa de desarrollo de software. Se encargará de la gestión de proyectos con los componentes de documentación relacionados; requerimientos funcionales, casos de uso, minutas de reuniones, personas involucradas en el proyecto, tanto empleados de la empresa de desarrollo, como clientes y empresas a los que se les realiza el proyecto. La herramienta permitirá la gestión de los usuarios que utilizan el sistema, también incluirá funcionalidades para emitir facturas y reportes del proyecto relacionados a sus componentes. No realizará reportes de avances, más que cuando se emita la factura, se revisará el avance de los requerimientos funcionales completados en ese proyecto y se calculará un porcentaje de avance para calcular el monto de la factura. Todo esto con la finalidad de facilitar la gestión de la documentación en proyectos de software.
-
+El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un sistema que pretende automatizar toda la gestión de clientes de cualquier compañía de desarrollo de software customizado. El sistema se encargara gestionar todo lo que tenga que ver con propuestas, proyectos, facturas, pagos, leads y todo lo que involucre el desarrollo del producto.
 
 
 
@@ -47,11 +46,11 @@ El sistema producto de este desarrollo será llamado Totem. El mismo es un siste
 | Título        | Fuente   | Fecha Publicación  | Organización
 | ------------- |:-------------:| :-----:|:-----:|
 |    **IEEE Recommended Practice for Software Requirements Specifications**  | 	[IEEE-SA](https://www.google.com) |  25-Junio-1998| IEEE |
-|      **TOTEM PROYECTO DE DESARROLLO DE SOFTWARE 1415B**   |      |   25-Marzo-2015     |  CARLO MAGURNO, Trascend  |
+|      **TANGERINE PROYECTO DE DESARROLLO DE SOFTWARE 1516B-2   |      |   14-Abril-2016     |  CARLO MAGURNO  |
 
 
 
 ###Resumen 
 ====
 
-El resto de la documentación en el wiki, incluye la descripción detallada del software, perspectiva del producto, funcionalidades de la herramienta, características del usuario, las restricciones, asunciones y dependencias. También la especificación de los requerimientos funcionales, requerimientos no funcionales, casos de uso, diagramas de casos de uso y diagramas de actividades relacionados al software Totem, organizados por módulos del sistema.
+El resto de la documentación en el wiki, incluye la descripción detallada del software, perspectiva del producto, funcionalidades de la herramienta, características del usuario, las restricciones, asunciones y dependencias. También la especificación de los requerimientos funcionales, requerimientos no funcionales, casos de uso y diagramas de casos de uso, organizados por módulos del sistema.
