@@ -3,7 +3,6 @@
 * [Introducción][home]
    + [Próposito][proposito]
    + [Alcance][alcance]
-   + [Personal Involucrado][personal]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
    + [Referencias][referencia]
    + [Resumen][resumen]
@@ -44,5 +43,5 @@
    + [MODULO 8][diagramasusomodulo8]
 * [Manual de Instalación Entrega 2][manual2]
 
-[home]: 
+[home]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales
 
