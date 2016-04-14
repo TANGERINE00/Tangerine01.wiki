@@ -687,5 +687,239 @@ Este módulo se encarga de gestionar los proyectos que fueron aprobados a partir
 |-
 |}
 ==Modulo 8==
+=== Módulo para la gestión de facturas por proyectos. ===
+Este módulo se encarga de la gestión de facturas para todos aquellos proyectos que desean ser consultados.
+
+{|
+!Caso de Uso
+|TGE_CU_8_1 Crear Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Previa creación del proyecto que será facturado.
+
+|-
+!Condición Final de Éxito
+|Registro en el sistema de la factura con los datos del proyecto que fue cotizado. 
+|-
+!Condición Final de Fallo
+|No se registra la factura en el sistema.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Generar Factura”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Generar Factura”.
+# El sistema despliega una nueva pantalla con campos que permitiran agregar los datos que pasaran a formar parte de la factura de dicho proyecto. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide generar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la creación no se lleva a cabo.
+:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_2 Modificar Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Previa creación de la factura de un proyecto que ha sido cotizado.
+
+|-
+!Condición Final de Éxito
+|Modificación en el sistema de la factura con los datos que desean ser cambiados.
+|-
+!Condición Final de Fallo
+|No se modifica la factura en el sistema.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Modificar Factura”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Modificar Factura”.
+# El sistema despliega una nueva pantalla con campos que tendran cargados los datos actuales de la factura seleccionada para proceder a modificar lo que sea necesario. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide modificar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la modificación no se lleva a cabo.
+:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_3 Consultar Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Previa creación de las facturas de los proyectos en curso para su posterior consulta.
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permita ver los datos correspondientes a la factura de un proyecto.
+|-
+!Condición Final de Fallo
+|La factura que se desea consultar no existe y la consulta falla.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultas”.
+# El sistema despliega una nueva pantalla que muestra los datos actuales que se encuentran registrados en el sistema de la factura que se desee consultar. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide consultar una factura, pero esta no se encuentra registrada en el sistema.
+:A1. El sistema muestra un mensaje informativo indicando que la factura no existe. El CU termina. 
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_4 Anular Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+
+|-
+!Condición Final de Éxito
+|Anular en el sistema aquellas facturas con errores o que ya no formen parte de un proyecto.
+|-
+!Condición Final de Fallo
+|La factura que se desea anular no existe y la anulación falla.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Anular Facturas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Anular Facturas”.
+# El sistema despliega una nueva pantalla que muestra las facturas que se encuentran registradas en el sistema para que el usuario proceda a seleccionar la factura que quiere eliminar. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide anular una factura, pero esta no se encuentra registrada en el sistema.
+:A1. El sistema muestra un mensaje informativo indicando que la factura no existe. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_5 Estado de Facturas
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permitira ver el estatus de aquellas facturas que se encuentran registradas en el sistema para verificar si se encuentran vencidas o no.
+|-
+!Condición Final de Fallo
+|No Aplica
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Estado de Facturas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Estado de Facturas”.
+# El sistema despliega una nueva pantalla que muestra el estatus de todas las facturas que se encuentran registradas en el sistema para que el usuario pueda verificar si se encuentran vencidas o si han sido pagadas a tiempo. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_6 Alertar al Responsable
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Ingreso a la sección de Estado de Facturas.
+
+|-
+!Condición Final de Éxito
+|Verificar los datos de los responsables, como por ejemplo: el telefono de contacto, para aquellas facturas en las cuales el estatus actual sea “Vencida”. Esto con la finalidad de poder contactar al responsable y avisarle que la fecha de pago de su factura ya vencio y que debe realizar el pago de la misma.
+|-
+!Condición Final de Fallo
+|No Aplica
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Estado de Facturas” → “Alertas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Estado de Facturas” → “Alertas”.
+# El sistema despliega una nueva pantalla que muestra los datos de los responsables asociados a aquellas facturas cuyo estatus actual es “Vencida”, con la finalidad de poderlos contactar para recordarles que deben realizar su pago.
+|-
+|}
+
 ==Modulo 9==
 ==Modulo 10==
