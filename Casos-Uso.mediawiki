@@ -164,7 +164,7 @@ No existen extensiones para este caso de uso.
 |}
 ==Modulo 5==
 ==Modulo 6==
-=== Módulo para la gestión de propuestas por compañíass. ===
+=== Módulo para la gestión de propuestas por compañías. ===
 Este módulo se encarga de la gestión de propuestas por compañías
 
 {|
