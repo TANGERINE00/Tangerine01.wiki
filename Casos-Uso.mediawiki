@@ -1,0 +1,357 @@
+__NOTOC__
+
+A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
+
+==Modulo 1==
+=== Módulo de ingreso, seguridad y Dashboard inicia===
+Este módulo se encarga......
+
+{|
+!Caso de Uso
+|TGE_CU_1_1 
+|-
+!Precondición
+|
+|-
+!
+| 
+|-
+!
+|
+|-
+!Actor Primario
+|
+
+|-
+!Disparador 
+|
+|-
+!colspan="2"|
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+
+==Modulo 2==
+===Módulo de usuarios y roles.===
+Este módulo se encarga de .......
+
+
+{|
+!Caso de Uso
+|TGE_CU_2_1  
+|-
+!Precondición
+| 
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+<br>
+
+==Modulo 3==
+===Módulo para la gestión de leads===
+Este módulo se encarga de ......
+
+{|
+!Caso de Uso
+|TGE_CU_3_1  
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+
+==Modulo 4==
+===Módulo para la gestión de compañías===
+Este módulo se encarga de.....
+{|
+!Caso de Uso
+|TGE_CU_4_1 
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+==Modulo 5==
+
+===Módulo para la gestión de contactos x compañías o por leads.===
+Este módulo se encarga de .......
+
+{|
+!Caso de Uso
+|TGE_CU_5_1  
+|-
+!Precondición
+|
+
+
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+<br>
+
+==Modulo 6==
+===Módulo para la gestión de propuestas por compañías.===
+Este módulo se encarga de .....
+
+{|
+!Caso de Uso
+|TGE_CU_6_1 Crear Propuesta
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+#El sistema registra el caso de uso. Volver paso 2. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+
+
+==Modulo 7==
+===Módulo para la gestión de proyectos por compañías===
+Este módulo se encarga ......
+{|
+!Caso de Uso
+| TGE_CU_7_1 
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+==Modulo 8==
+===Módulo para la gestión de facturas por proyectos===
+Este módulo se encarga se encarga de .....
+
+{|
+!Caso de Uso
+|TGE_CU_8_1  
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+==Modulo 9==
+===Módulo para la gestión de pagos por facturas===
+Este módulo se encarga se encarga de .....
+
+{|
+!Caso de Uso
+|TGE_CU_9_1  
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+==Modulo 10==
+===Módulo para la gestión de empleados (cargos, pagos, vacaciones)===
+Este módulo se encarga se encarga de .....
+
+{|
+!Caso de Uso
+|TGE_CU_10_1  
+|-
+!Precondición
+|
+|-
+!Condición Final de Éxito
+|
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+|-
+!Disparador
+|
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
