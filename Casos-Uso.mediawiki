@@ -6,7 +6,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 
 {|
 !Caso de Uso
-|TGE_CU_4_1 Crear compañía
+|TGE_CU_4_1 Crear Compañía
 |-
 !Precondición
 |*Conexión de red.
@@ -87,7 +87,7 @@ No existen extensiones para este caso de uso
 |}
 {|
 !Caso de Uso 
-|TGE_CU_4_3 Consultar compañía 
+|TGE_CU_4_3 Consultar Compañía 
 |-
 !Precondición
 |*Conexión de red. 
