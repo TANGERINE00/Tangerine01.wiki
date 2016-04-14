@@ -269,18 +269,52 @@ Este módulo se encargará de gestionar lo referente a las compañías potencial
 
 ==Modulo 4==
 === Módulo para la gestión de compañías.===
-Este módulo se encarga.....
+Este módulo se encargará de la gestión de compañías, esto comprende: registro, modificación, consulta, habilitación e inhabilitación de las mismas.
 
 {|
 !ID Requerimiento
 |TGE_RF_4_1
 |-
 !Requerimiento
-|
+|El sistema permitirá el registro de compañías con sus datos correspondientes (RIF, NOMBRE, ACRÓNIMO, TELÉFONOS Y EMAIL) en la base de datos. El sistema deberá validar que la nueva empresa a registrar no haya sido registrada anteriormente.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
 |}
+
+{|
+!ID Requerimiento
+|TGE_RF_4_2
+|-
+!Requerimiento
+|El sistema permitirá la modificación de los datos de las compañías registradas en la base de datos. Permitirá modificar sólo los datos que no interfieran con la unicidad de la compañía en la base de datos.
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_4_3
+|-
+!Requerimiento
+|El sistema permitirá la consulta de compañías mediante parámetros (RIF, NOMBRE) registradas en la base de datos.
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_4_4
+|-
+!Requerimiento
+|El sistema permitirá habilitar o inhabilitar una compañía previamente registrada en la base de datos.
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
 
 
 =Modulo 5=
