@@ -2,7 +2,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 1
 ###Ingreso, seguridad, dashboard inicial
-[ ![Diagrama de Caso de Uso Modulo 1] (http://imgur.com/pfGQmip) ](http://imgur.com/pfGQmip)
+[ ![Diagrama de Caso de Uso Modulo 1] (http://imgur.com/pfGQmip.png) ](http://imgur.com/pfGQmip.png)
 
 ##Modulo 2
 ###Usuarios y Roles
