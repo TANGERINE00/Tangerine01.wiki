@@ -9,7 +9,7 @@ posean, y del manejo de los roles.
 
 {|
 !Caso de Uso
-|TGE_CU_2_2 Modificando rol de usuario	
+|TGE_CU_2_1 Modificando rol de usuario	
 |-
 !Precondición
 |*El usuario ingresó al sistema e inició sesión.
@@ -47,7 +47,7 @@ No existenextensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|TGE_CU_2_3 Registrando usuario	
+|TGE_CU_2_2 Registrando usuario	
 |-
 !Precondición
 |*La persona no posee cuenta de usuario.
@@ -87,7 +87,7 @@ No existenextensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|TGE_CU_2_4 Verificando datos mínimos de usuario	
+|TGE_CU_2_3 Verificando datos mínimos de usuario	
 |-
 !Precondición
 |*El usuario presionó el boton crear.
@@ -120,7 +120,7 @@ No existenextensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|TGE_CU_2_5 Verificando disponibilidad de nickname	
+|TGE_CU_2_4 Verificando disponibilidad de nickname	
 |-
 !Precondición
 |*El usuario presionó el boton verificar.
@@ -154,7 +154,7 @@ No existenextensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|TGE_CU_2_6 Verificando rol de usuario para permisologías en el sistema.		
+|TGE_CU_2_5 Verificando rol de usuario para permisologías en el sistema.		
 |-
 !Precondición
 |*El usuario ingresó al sistema e inició sesión.
@@ -188,7 +188,7 @@ No existenextensiones para este caso de uso.
 
 {|
 !Caso de Uso
-|TGE_CU_2_7 Verificando permisología para modificar rol de usuario.			
+|TGE_CU_2_6 Verificando permisología para modificar rol de usuario.			
 |-
 !Precondición
 |*El usuario ingresó al sistema e inició sesión.
