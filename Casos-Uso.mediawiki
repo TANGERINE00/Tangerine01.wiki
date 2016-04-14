@@ -560,11 +560,10 @@ No existen extensiones para este caso de uso
 {|
 !Caso de Uso 
 |TGE_CU_3_4_4  Eliminación de cliente potencial 
-|
--!Precondición
+|-
+!Precondición
 |*Conexión de red. 
 * El usuario debe registrarse como administrador 
-
 |-
 !Condición Final de Éxito
 | Eliminación del cliente
@@ -578,7 +577,6 @@ No existen extensiones para este caso de uso
 |-
 !Disparador 
 | Seleccionar la opción “Gestión de Leads” →”Listar” →”presionar el icono de la papelera” 
-
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
@@ -591,9 +589,9 @@ No existen extensiones para este caso de uso
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#2. A La opción (botón) para eliminar el cliente no fue seleccionado
- #2. B. El sistema muestra un mensaje informativo “Por favor seleccione el cliente a eliminar”
-#2 C El sistema muestra el mensaje informativo “Eliminación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+2. A La opción (botón) para eliminar el cliente no fue seleccionado
+ 2. B. El sistema muestra un mensaje informativo “Por favor seleccione el cliente a eliminar”
+2 C El sistema muestra el mensaje informativo “Eliminación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
 |-
 |}
 {|
@@ -606,6 +604,7 @@ No existen extensiones para este caso de uso
 |-
 !Condición Final de Éxito
 | Modificación 
+
 |-
 !Condición Final de Fallo
 | Que no se modifique el cliente y muestre mensaje de error.
@@ -628,9 +627,9 @@ No existen extensiones para este caso de uso
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
- #La opción (botón del lapiz) para modificar no fue seleccionado
- #2. B. El sistema muestra un mensaje informativo “Por favor seleccione la compañía a modificar”. El CU    termina
-#2 C El sistema muestra el mensaje informativo “Modificación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+ La opción (botón del lapiz) para modificar no fue seleccionado
+ 2. B. El sistema muestra un mensaje informativo “Por favor seleccione la compañía a modificar”. El CU    termina
+2 C El sistema muestra el mensaje informativo “Modificación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
 |-
 |}
 {|
@@ -671,6 +670,8 @@ No existen extensiones para este caso de uso
 #2 B El sistema muestra el mensaje informativo “Promoción cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
 |-
 |}
+
+
 
 ==Modulo 4==
 Este módulo se encarga de la gestión de las compañías.
