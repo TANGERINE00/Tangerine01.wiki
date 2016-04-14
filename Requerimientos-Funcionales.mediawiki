@@ -39,17 +39,95 @@ Este módulo se encarga.........
 
 ==Modulo 2==
 ===Módulo de usuarios y roles===
-Este módulo se encarga .....
+Este módulo se encarga del registro de las cuentas de usuario de emleados que no las posean. Además se encarga del manejo de los roles del sistema,
+validando que puede hacer cada uno. Cuenta con la opción de modificar el rol de algún usuario.
 
 {|
 !ID Requerimiento
 |TGE_RF_2_1
 |-
 !Requerimiento
-|
+|  El sistema debe poseer un apartado de registro de usuarios.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_2
+|-
+!Requerimiento
+|  El sistema debe poseer un apartado de modificación de datos de usuario.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_3
+|-
+!Requerimiento
+|  El sistema debe manejar el cambio de rol de usuarios, validando si el usuario, que está realizando este cambio, tiene la permisología necesaria.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_4
+|-
+!Requerimiento
+|  El sistema debe verificar al momento del registro la existencia del login del usuario.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_5
+|-
+!Requerimiento
+|  El sistema debe limitar las acciones de cada usuario en el mismo, dependiendo del rol que cada uno posea.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_6
+|-
+!Requerimiento
+|  El sistema debe manejar las contraseñas con sistemas de seguridad (Encriptación).
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_7
+|-
+!Requerimiento
+|  El sistema debe manejar la siguiente información para el registro de los usuarios: Nombre, Apellido, Nickname, Password, Rol.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_2_8
+|-
+!Requerimiento
+|  EL sistema deberá manejar cuatro tipos de roles (Administrador, Director, Gerente, Programador).
+|-
+!Prioridad del Requerimiento
+|Alta
 |}
 
 ==Módulo 3==
