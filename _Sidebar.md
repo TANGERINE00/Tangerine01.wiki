@@ -12,7 +12,6 @@
    + [Restricciones][restricciones]
    + [Asunciones y Dependencias][asunciones]
 * [Requerimientos Funcionales][requerimientos]
-   + [Especificación de Estándares][estandar]
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
    + [MODULO 3][requerimientosmodulo3]
@@ -24,7 +23,7 @@
    + [MODULO 9][requerimientosmodulo9]
    + [MODULO 10][requerimientosmodulo10]
    
-* [Requerimientos No Funcionales][requerimientosnofuncionales]
+
 * [Casos de uso][casosuso]
    + [MODULO 1][casosusomodulo1]
    + [MODULO 2][casosusomodulo2]
@@ -36,6 +35,8 @@
    + [MODULO 8][casosusomodulo8]
    + [MODULO 9][casosusomodulo9]
    + [MODULO 10][casosusomodulo10]
+
+
 * [Diagramas de Caso de Uso][diagramasuso]
    + [MODULO 1][diagramasusomodulo1]
    + [MODULO 2][diagramasusomodulo2]
@@ -45,9 +46,9 @@
    + [MODULO 6][diagramasusomodulo6]
    + [MODULO 7][diagramasusomodulo7]
    + [MODULO 8][diagramasusomodulo8]
-   + [MODULO 8][diagramasusomodulo9]
-   + [MODULO 8][diagramasusomodulo10]
-* [Manual de Instalación Entrega 2][manual2]
+   + [MODULO 9][diagramasusomodulo9]
+   + [MODULO 10][diagramasusomodulo10]
+
 
 [home]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE
 [proposito]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#pr%C3%B3posito
