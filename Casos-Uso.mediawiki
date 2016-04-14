@@ -2,7 +2,7 @@ __NOTOC__
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
 ==Modulo 4==
-Este módulo se encarga de la gestión de propuestas por compañías
+Este módulo se encarga de la gestión de las compañías.
 
 {|
 !Caso de Uso
