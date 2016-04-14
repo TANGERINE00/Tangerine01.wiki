@@ -625,7 +625,7 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 |TGE_RF_10_1
 |-
 !Requerimiento
-|El sistema debe permitir la creación y consulta de cargos
+|El sistema deberá permitir la creación de un nuevo cargo.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -636,7 +636,7 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 |TGE_RF_10_2
 |-
 !Requerimiento
-|El sistema debe permitir crear, consultar y anular un contrato
+|El sistema deberá permitir consultar un cargo.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -647,7 +647,7 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 |TGE_RF_10_3
 |-
 !Requerimiento
-|El sistema debe permitir agregar, modificar, consultar, activar e inactivar un empleado
+|El sistema deberá permitir la creación de un contrato.
 |-
 !Prioridad del Requerimiento
 |Alta
@@ -658,10 +658,22 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 |TGE_RF_10_4
 |-
 !Requerimiento
-|El sistema debe permitir la asignación de un contrato a un empleado con un cargo
+|El sistema deberá permitir la consulta de un contrato.
 |-
 !Prioridad del Requerimiento
 |Alta
 |}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_4
+|-
+!Requerimiento
+|El sistema deberá permitir la consulta de un contrato.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 
 
