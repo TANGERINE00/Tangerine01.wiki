@@ -87,7 +87,7 @@ No existen extensiones para este caso de uso
 |}
 {|
 !Caso de Uso 
-|TGE_CU_6_3 Consultar compañía 
+|TGE_CU_4_3 Consultar compañía 
 |-
 !Precondición
 |*Conexión de red. 
@@ -124,7 +124,7 @@ No existen extensiones para este caso de uso
 
 {|
 !Caso de Uso 
-|TGE_CU_6_4   Habilitar/Inhabilitar Compañia
+|TGE_CU_4_4   Habilitar/Inhabilitar Compañia
 |-
 !Precondición
 |*Conexión de red. 
