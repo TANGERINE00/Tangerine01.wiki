@@ -96,8 +96,8 @@
 
 [diagramasuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso
 
-[diagramasusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso-Uso#modulo-1
-[diagramasusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso-Uso#modulo-2
+[diagramasusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-1
+[diagramasusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-2
 [diagramasusomodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-3
 [diagramasusomodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-4
 [diagramasusomodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-5
