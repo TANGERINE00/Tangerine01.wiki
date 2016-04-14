@@ -80,97 +80,148 @@ Este módulo se encarga de la gestión de propuestas por compañías
 
 {|
 !Caso de Uso 
-|TOT_CU_1_2_2 Cambio de Contraseña 
+|TGE_CU_6_2 Consultar Propuesta
 |-
 !Precondición
-|El usuario o administrador debe estar en la pantalla de Inicio de Sesión. 
+|#El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
+ #Tener propuestas existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
-|El usuario o administrador realizó el cambio de clave éxitosamente. 
+|Despliegue de la interfaz en donde se muestra toda la información general con respecto a la propuesta consultada 
 |-
 !Condición Final de Fallo
-|El usuario o administrador no pudo realizar el cambio de clave.
+|No existe la propuesta.
 |-
 !Actor Primario
 |*Usuario
 *Administrador
 |-
 !Disparador 
-|El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?
+|Seleccionar la opción Gestión de Propuestas → Propuestas → Lista de Propuestas → Seleccionar Propuesta
 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario o administrador selecciona la opción de ¿Olvidó su contraseña?. 
-# El sistema despliega la pantalla Ingresar Correo.
-# El usuario o administrador ingresa su correo con el que se registró al sistema y presiona el botón de Continuar.
-# El sistema valida el correo ingresado y envía un mensaje a dicho correo.
-# El usuario o administrador selecciona el enlace enviado a su correo.
-# El sistema despliega la pantalla con la pregunta de seguridad.
-# El usuario o administrador ingresa la respuesta de la pregunta formulada y presiona el botón de Continuar.
-# El sistema valida la respuesta ingresada y despliega la pantalla de Cambio de Clave. 
-# El usuario o administrador ingresa la Nueva Clave y su confirmación  y presiona el botón de Continuar. 
-# El sistema valida que ambas claves ingresadas en el punto anterior sean iguales. 
-# El sistema registra en la Base de Datos la nueva clave asociada al usuario. El Caso de Uso termina. 
+#El administrador o el usuario selecciona la opción Gestión de Propuestas → Propuestas → Lista de Propuestas → Seleccionar    Propuesta
+#El sistema despliega una interfaz en donde se muestra toda la información pertinente a la propuesta seleccionada. El caso de uso termina.
+ 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3-A. El usuario o administrador presiona el botón de Cancelar
-:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina. 
-4-A. El correo ingresado no está registrado. 
-:A1. Se despliega el siguiente mensaje de error :"El correo ingresado es inválido o no está registrado". 
-:A2. Volver al paso 3.
-7-A. El usuario o administrador presiona el botón de Cancelar
-:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
-8-A. La respuesta es inválida
-:A1. Se despliega el siguiente mensaje de error: "La respuesta es inválida, consulte a su administrador".
-:A2. Volver al paso 7.
-9-A El usuario o administrador presiona el botón de Cancelar
-:A1. El sistema lo redirecciona a la página de Inicio de Sesión. 
-:A2. CU_1_1_1 Iniciar Sesión.El Caso de Uso termina.  
-10-A. Las claves no son iguales
-:A1. Se despliega el siguiente mensaje de error:"Las claves no coinciden."
-:A2. Volver al paso 9. 
-11-A. El sistema no pudo registrar el cambio de clave en la Base de Datos.
-:A1. Se despliega el siguiente mensaje de error:"Error en la conexión. Intente más tarde."
-:A2. CU_1_1_1 Iniciar Sesion
+2-A. La propuesta no se encuentra en la lista de propuestas del usuario
+:A1. Vuelve al paso 1. El caso de uso termina
+
 |-
 |}
 {|
 !Caso de Uso 
-|TOT_CU_1_3_3 Cerrar Sesión 
+|TGE_CU_6_3 Modificar Propuesta 
 |-
 !Precondición
-|El usuario o administrador debió haber iniciado la sesión.
+|#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
+ #Tener propuestas existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
-|El usuario o administrador cerró la sesión éxitosamente. 
+|Información del Propuesta seleccionado ha sido modificada y guardada en la base de datos correctamente
 |-
 !Condición Final de Fallo
-|El usuario o administrador no pudo cerrar la sesión del sistema.
+|Información de la Propuesta seleccionada no pudo ser modificada exitosamente.
 |-
 !Actor Primario
-|*Usuario
+|
 *Administrador
 |-
 !Disparador 
-|Seleccionar el botón Cerrar sesión
+|Seleccionar la opción Gestión de Propuestas → Propuestas → Lista de Propuestas → Seleccionar Propuesta
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario o administrador selecciona el botón de cerrar sesión. 
-# El sistema despliega la pantalla de Inicio de Sesión del sistema. El Caso de Uso termina
+#El administrador selecciona la opción Gestión de Propuestas → Propuestas → Lista de Propuestas → Seleccionar Propuestas
+#El sistema despliega una interfaz en donde se muestra la propuesta seleccionada.
+#El administrador selecciona la opción de Modificar.
+#El administrador modifica toda la información que se necesite cambiar sobre la propuesta.
+#El administrador selecciona la opción Guardar.
+#El administrador guarda las modificaciones de la propuesta y actualiza la información en la base de datos. El caso de uso termina
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-:2-A. El sistema no pudo cerrar la sesión 
-::A1. Mostrar mensaje de error:"No se pudo cerrar la sesión. Intente nuevamente."
-::A2. Volver al paso 1. 
+
+5-A. El administrador envía el formulario de modificación de propuestas con el campo Objeto del proyecto vacío
+:A1. Se despliega un mensaje de error.
+:A2. Vuelve al paso 2.
+5-B. El administrador envía el formulario de modificación de propuestas con el campo Alcance del proyecto vacío
+:B1. Se despliega un mensaje de error.
+:B2. Vuelve al paso 2.
+5-C. E El administrador envía el formulario de modificación de propuestas con el campo Duración del  vacío
+:C1. Se despliega un mensaje de error.
+:C2. Vuelve al paso 2.
+5-D. El administrador envía el formulario de modificación de propuestas con el campo Estatus  vacío
+:D1. Se despliega un mensaje de error.
+:D2. Vuelve al paso 2.
+5-E. El administrador envía el formulario de creación de propuestas con el campo Moneda vacío
+:E1. Se despliega un mensaje de error.
+:E2. Vuelve al paso 2.
+5-F. El administrador envía el formulario de modificación de propuestas con el campo Valor vacío
+:F1. Se despliega un mensaje de error.
+:F2. Vuelve al paso 2.
+5-G. El administrador envía el formulario de modificación de propuestas con el campo Método de pago vacío
+:G1. Se despliega un mensaje de error.
+:G2. Vuelve al paso 2.
+5-H. El administrador envía el formulario de modificación de propuestas con el campo horas ejecutadas vacío
+:H1. Se despliega un mensaje de error.
+:H2. Vuelve al paso 2.
+5-I. I El administrador guarda los cambios del proyecto con un campo vacío
+:I1. Se despliega un mensaje de error.
+:I2. Vuelve al paso 2.
+5-J. El administrador presiona el botón cancelar
+:J1. Se despliega un mensaje de error.
+:J2. Vuelve al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_6_4   Eliminar Propuesta
+|-
+!Precondición
+|#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
+ #Tener propuestas existentes asociadas a su cuenta.
+|-
+!Condición Final de Éxito
+|Propuesta eliminada de la lista de propuestas de todos los usuarios que lo posean y de la base de datos.
+|-
+!Condición Final de Fallo
+|Eliminación de propuesta no exitosa
+|-
+!Actor Primario
+|
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción Gestión de Propuesta → Propuestas → Lista de Propuestas → Seleccionar Propuesta
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El administrador selecciona una propuesta existente en su listado de propuestas
+#El sistema despliega una interfaz en donde se muestra la propuesta seleccionada.
+#El administrador selecciona la opción de Eliminar.
+#Se muestra un mensaje de confirmación de eliminación. El administrador selecciona la opción aceptar.
+#El sistema elimina la propuesta de la lista de propuestas de todos los usuarios que participen en él y elimina en la base de datos.
+#El sistema muestra mensaje de éxito al eliminar la propuesta. El caso de uso termina
+ 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. El administrador presiona el botón cancelar
+:A1. Vuelve al paso 1. El caso de uso termina
+
 |-
 |}
