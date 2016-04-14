@@ -46,7 +46,7 @@
 
 
 
-[home]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n
+[home]: https://github.com/roseregnault/tangerine/wiki/Introducci%C3%B3n
 [proposito]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#pr%C3%B3posito
 [alcance]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#alcance
 [personal]: https://github.com/jafuentest/totem/wiki/Introducci%C3%B3n#personal-involucrado 
