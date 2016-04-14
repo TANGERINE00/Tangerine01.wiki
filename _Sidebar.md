@@ -22,8 +22,7 @@
    + [MODULO 8][requerimientosmodulo8]
    + [MODULO 9][requerimientosmodulo9]
    + [MODULO 10][requerimientosmodulo10]
-   
-
+   * [Requerimientos No Funcionales][requerimientosnofuncionales]
 * [Casos de uso][casosuso]
    + [MODULO 1][casosusomodulo1]
    + [MODULO 2][casosusomodulo2]
