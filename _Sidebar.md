@@ -76,7 +76,9 @@
 [requerimientosmodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-7
 [requerimientosmodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-8
 [requerimientosmodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-9
-[requerimientosmodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-10
+[requerimientosmodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales#modulo-10:
+
+[requerimientosnofuncionales]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-no-Funcionales
 
 [casosuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso
 
