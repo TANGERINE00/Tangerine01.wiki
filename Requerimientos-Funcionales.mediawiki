@@ -488,18 +488,64 @@ Este módulo se encarga de la creación, modificación, consultas y anulación d
 
 ==Modulo 9==
 ===Módulo para la gestión de pagos por facturas===
-El presente módulo se encarga de .....
-
+El presente módulo se encargá de gestionar los pagos de las facturas de un proyecto.
 {|
 !ID Requerimiento
 |TGE_RF_9_1
 |-
 !Requerimiento
-|
+|  El sistema permitirá la selección de la factura a pagar.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
 |}
+
+
+{|
+!ID Requerimiento
+|TGE_RF_9_2
+|-
+!Requerimiento
+|  El sistema permitirá el registro de pagos con cheques y/o transferencias.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+{|
+!ID Requerimiento
+|TGE_RF_9_3
+|-
+!Requerimiento
+|  El sistema permitirá el registro de pagos parciales.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+!ID Requerimiento
+|TGE_RF_9_4
+|-
+!Requerimiento
+|  El sistema permitirá el registro del pago por el monto de la factura asociada.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
+!ID Requerimiento
+|TGE_RF_9_5
+|-
+!Requerimiento
+|  El sistema permitirá el registro del estado de la factura una vez que haya sido pagada.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 
 ==Modulo 10==
 ===Módulo para la gestión de empleados (cargos, pagos, vacaciones)===
