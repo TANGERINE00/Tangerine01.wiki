@@ -21,6 +21,9 @@
    + [MODULO 6][requerimientosmodulo6]
    + [MODULO 7][requerimientosmodulo7]
    + [MODULO 8][requerimientosmodulo8]
+   + [MODULO 9][requerimientosmodulo9]
+   + [MODULO 10][requerimientosmodulo10]
+   
 * [Requerimientos No Funcionales][requerimientosnofuncionales]
 * [Casos de uso][casosuso]
    + [MODULO 1][casosusomodulo1]
@@ -48,8 +51,21 @@
 [definiciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
 [referencia]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#referencias
 [resumen]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#resumen
+
+
+
 [descripcion]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General
 [funciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#funciones-del-producto
 [caracteristicas]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario
 [restricciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#restricciones
 [asunciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#asunciones-y-dependencias
+
+
+[requerimientos]:https://github.com/TANGERINE00/Tangerine01/wiki/Requerimientos-Funcionales
+
+[requerimientosmodulo1]:
+[requerimientosmodulo1]:
+[requerimientosmodulo1]:
+[requerimientosmodulo1]:
+[requerimientosmodulo1]:
+[requerimientosmodulo1]:
