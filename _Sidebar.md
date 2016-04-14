@@ -7,7 +7,6 @@
    + [Referencias][referencia]
    + [Resumen][resumen]
 * [Descripción][descripcion]
-   + [Perspectiva del Producto][perspectiva]
    + [Funciones del Producto][funciones]
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
