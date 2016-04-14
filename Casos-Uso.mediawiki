@@ -205,12 +205,9 @@ Este módulo se encarga de .....
 |-1.	El Administrador selecciona la opción Gestión de Propuestas → Propuestas → Crear Propuesta
 2.	El sistema despliega la interfaz de creación de propuestas.
 3.	El Administrador ingresa los datos para crear la propuesta (Número o referencia del contrato, cliente, alcance del proyecto, duración, estado (aprobado, en ejecución, cerrado), moneda, valor, método de pago, horas ejecutadas).
-4.	El administrador presiona el botón enviar, el sistema valida que todos los campos del formulario están llenos, genera el código de la propuesta el cual el administrador podrá editarlo, se registra la propuesta  en la base de datos y lo guarda en el listado de propuestas del usuario. El caso de uso termina
-
-|colspan="2"|
-
-
+4.	El administrador presiona el botón enviar, el sistema valida que todos los campos del formulario están llenos, genera el código de la propuesta el cual el administrador podrá editarlo, se registra la propuesta  en la base de datos y lo guarda en el listado de propuestas del usuario. El caso de uso termina.
 |-
+
 !colspan="2"|Extensiones
 |-3-A El administrador envía el formulario de creación de propuestas con el campo de numero o referencia del contrato vacío
 A1 Se despliega un mensaje de error.
