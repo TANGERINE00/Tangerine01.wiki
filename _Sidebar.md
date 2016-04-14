@@ -92,15 +92,15 @@
 [casosusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Casos-Uso#modulo-10
 
 
-[diagramasuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso
+[diagramasuso]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso
 
-[diagramasusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso-Uso#modulo-1
-[diagramasusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso-Uso#modulo-2
-[diagramasusomodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-3
-[diagramasusomodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-4
-[diagramasusomodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-5
-[diagramasusomodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-6
-[diagramasusomodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-7
-[diagramasusomodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-8
-[diagramasusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-9
-[diagramasusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Caso-de-Uso#modulo-10
+[diagramasusomodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso-Uso#modulo-1
+[diagramasusomodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso-Uso#modulo-2
+[diagramasusomodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-3
+[diagramasusomodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-4
+[diagramasusomodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-5
+[diagramasusomodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-6
+[diagramasusomodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-7
+[diagramasusomodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-8
+[diagramasusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-9
+[diagramasusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-10
