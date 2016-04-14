@@ -418,17 +418,72 @@ Este módulo se encarga de .....
 
 ==Modulo 8==
 ===Módulo para la gestión de facturas por proyectos===
-El presente módulo se encarga de .....
+Este módulo se encarga de la creación, modificación, consultas y anulación de todas las facturas de los proyectos que han sido cotizados.
 
 {|
 !ID Requerimiento
 |TGE_RF_8_1
 |-
 !Requerimiento
-|
+|  Los actores responsables podrán crear o generar facturas correspondientes al proyecto que va a ser cotizado. El sistema permitirá agregar los datos necesarios para la creación de dicha factura.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_8_2
+|-
+!Requerimiento
+|  Los actores responsables podrán modificar las facturas para cambiar los datos del responsable, montos, fechas de pago, y cualquier otro dato que sea almacenado en el proceso de facturación.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_8_3
+|-
+!Requerimiento
+|  Los actores responsables podrán consultar las facturas que se encuentran almacenadas en el sistema para verificar los datos del responsable, si ya fueron pagadas, las que faltan por pagar, o un simple historial que muestre, según cada factura, los proyectos que han sido cotizados.
+|-
+!Prioridad del Requerimiento
+|Media
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_8_4
+|-
+!Requerimiento
+|  Los actores responsables podrán anular las facturas que ya no se deseen almacenar.
+|-
+!Prioridad del Requerimiento
+|Baja
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_8_5
+|-
+!Requerimiento
+|  El sistema sera capaz de mostrar, para la fecha, el estatus de las facturas que se encuentran registradas. Así mismo, el sistema sera capaz de generar un mensaje mostrando los datos de los responsables, como por ejemplo: el teléfono de contacto, para aquellas facturas en las cuales el estatus actual sea “Vencida”. Esto con la finalidad de poder contactar al responsable y avisarle que la fecha de pago de su factura ya venció y que debe realizar el pago de la misma.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_8_6
+|-
+!Requerimiento
+|  El sistema dividirá el pago de la factura en dos: un primer pago con el 40% del monto para empezar el trabajo y otro pago del 60% que se dividirá a lo largo de 6 meses, realizando pagos mensuales hasta completar el monto cotizado.
+|-
+!Prioridad del Requerimiento
+|Media
 |}
 
 ==Modulo 9==
