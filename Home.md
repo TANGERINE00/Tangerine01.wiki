@@ -15,9 +15,9 @@
 | Javier Merchán   | Módulo para la gestión de compañias.  |  4|
 | Alan Muñoz | Módulo para la gestión de compañias.  |    4|
 | Fernando Silva|  Módulo para la gestión de compañias.    |     4|
-|Nombre Apellido| Módulo para la gestión de contactos x compañias o por leads. |  5|
-|Nombre Apellido |  Módulo para la gestión de contactos x compañias o por leads.  |    5|
-|Nombre Apellido |   Módulo para la gestión de contactos x compañias o por leads.   |     5|
+|Daniel Goncalves | Módulo para la gestión de contactos x compañias o por leads. |  5|
+|Cesar Rodriguez|  Módulo para la gestión de contactos x compañias o por leads.  |    5|
+|Istvan Bokor |   Módulo para la gestión de contactos x compañias o por leads.   |     5|
 |Rose Gómez | Módulo para la gestión de propuestas por compañias.|  6|
 |Leopoldo Mirabal | Módulo para la gestión de propuestas por compañias. |    6|
 |  Eduardo Pacheco | Módulo para la gestión de propuestas por compañias.   |     6|
