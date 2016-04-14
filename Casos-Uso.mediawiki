@@ -1,7 +1,225 @@
 __NOTOC__
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
-==Modulo 1==
+
+==Módulo 1==
+=== Módulo de ingreso, seguridad, Dashboard inicial  ===
+Este módulo se encargará del ingreso al sistema y seguridad por medio de un Login para acceder al dashboard inicial y los distintos módulos. 
+
+{|
+!Caso de Uso
+|TGE_CU_1_1_1 Inicio de sesión.
+
+|-
+!Precondición
+|
+*Conexión de red.
+
+|-
+!Condición Final de Éxito
+|Ingreso del usuario al sistema.
+|-
+!Condición Final de Fallo
+|Que el usuario no logre ingresar al sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Introduce su “Usuario” y “Password” y luego selecciona la opción “Aceptar”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario introduce su Usuario y Password y luego selecciona la opción Aceptar.
+# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El Usuario o el Password introducido es incorrecto.
+:A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_1_3_2 Verificar Usuario.
+
+|-
+!Precondición
+|
+*Obtención de “Usuario” y “Password” introducidos por el usuario.
+
+|-
+!Condición Final de Éxito
+|Usuario verificado.
+|-
+!Condición Final de Fallo
+|El usuario no es verificado en el sistema.
+|-
+!Actor Primario
+|
+*Sistema.
+|-
+!Disparador 
+|El sistema recibe el  “Usuario” y “Password” de un usuario determinado.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema recibe el Usuario y Password de un usuario del sistema.
+# El sistema verifica que el usuario existe.
+# El sistema verifica que el password corresponde al usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El Usuario no existe en el sistema o el Password recibido es incorrecto.
+:A1.  El sistema no autoriza el ingreso del usuario al sistema.
+
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_1_4_4 Recuperación de Contraseña.
+
+|-
+!Precondición
+|
+*Conexión de Red.
+*Usuario registrado en el sistema.
+
+|-
+!Condición Final de Éxito
+|El usuario cambia su Password.
+|-
+!Condición Final de Fallo
+| El Password del usuario no logra modificarse.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Introducir “Usuario” y seleccionar la opción “Recuperar contraseña”
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario introduce su nombre de Usuario y selecciona la opción “Recuperar contraseña”.
+# El sistema despliega un formulario donde debe introducir su “Correo” y un código de “Activación”.
+# El usuario presiona la opción “Aceptar”.
+# El sistema despliega un formulario donde debe introducir su nuevo “Password” y confirmarlo.
+# El usuario introduce la nueva contraseña y selecciona la opción “Aceptar”
+# El sistema despliega nuevamente la el formulario de “Inicio de Sesión”. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no introduce su nombre de Usuario
+:A1.  El sistema muestra un mensaje informativo “Por favor introduzca su nombre de usuario para recuperar su contraseña”.
+2-A. El nombre de usuario introducido no está registrado en la base de datos del sistema
+:A2.   El sistema muestra un mensaje informativo “El nombre de usuario introducido no se encuentra registrado en el sistema”.
+3-A. El código de activación o el correo introducido no son los correctos.
+:A3.   El sistema muestra un mensaje informativo “Los datos introducidos son incorrectos”.
+4-A. La confirmación del nuevo Password es distinto
+:A3.   El sistema muestra un mensaje informativo “Por favor introduzca nuevamente la contraseña”. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+| TGE_CU_1_7_3 Gestionar aplicación.
+
+|-
+!Precondición
+|
+*Conexión de Red
+*Usuario verificado.
+
+|-
+!Condición Final de Éxito
+|Acceso del usuario a los módulos correspondientes del sistema.
+|-
+!Condición Final de Fallo
+|El usuario no tiene accesos a los módulos del sistema.
+|-
+!Actor Primario
+|
+*Sistema.
+|-
+!Disparador 
+|Verificación de usuario.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema verifica al usuario para que pueda ingresar al sistema.
+# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos del mismo.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El Usuario no tiene acceso a los diferentes módulos del sistema.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+| TGE_CU_1_2_4 Cierre de sesión
+
+|-
+!Precondición
+|
+*Conexión de Red
+*Sesión del usuario iniciada.
+
+|-
+!Condición Final de Éxito
+|Sesión de usuario cerrada.
+|-
+!Condición Final de Fallo
+|No se logró realizar el cierre de sesión.
+|-
+!Actor Primario
+|
+*Usuario
+|-
+!Disparador 
+|El usuario selecciona la opción “Cerrar Sesión”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Cerrar Sesión”.
+# El sistema cierra la sesión del usuario..
+# El sistema muestra un mensaje informativo “Sesión Cerrada”. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.
+
+|-
+|}
+
 ==Módulo 2==
 === Módulo para la gestión de usuarios y roles. ===
 Este módulo se encarga del registro de cuentas de usuarios de empleads que no lo 
