@@ -8,7 +8,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 4
 ###Gestión de compañías
-[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9F) ](http://imgur.com/182lZ9F) 
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9F.jpg) ](http://imgur.com/182lZ9F.jpg) 
 
 ##Modulo 6
 ###Gestión de Usuarios y Roles
