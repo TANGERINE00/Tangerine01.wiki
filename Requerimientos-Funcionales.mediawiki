@@ -52,21 +52,77 @@ Este módulo se encarga .....
 |
 |}
 
-
-==Modulo 3==
-===Módulo para la gestión de leads (clientes potenciales)===
-Este módulo se encarga .......
+==Módulo 3==
+===Módulo para la gestión de compañías potenciales.===
+Este módulo se encargará de gestionar lo referente a las compañías potenciales a contratar para clientes fijos.
 
 {|
 !ID Requerimiento
-|TGE_RF_3_1
+| TGE_RF_3_1
 |-
 !Requerimiento
-|
+| El Sistema proporcionará un menú inicial donde se encuentre el listado de todos los clientes potenciales registrados en el sistema.
 |-
 !Prioridad del Requerimiento
-|
+|Alta
 |}
+
+{|
+!ID Requerimiento
+| TGE _RF_3_2
+|-
+!Requerimiento
+| El Sistema proporcionara un formulario donde se mostrara la información correspondiente al cliente potencial seleccionado detallando el RIF,  nombre, la dirección base, teléfono, email, presupuesto anual de inversión, nombre de contacto , teléfono de contacto .
+
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+| TGE_RF_3_3
+|-
+!Requerimiento
+| El Sistema deberá permitir al administrador la agregación de clientes potenciales 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+| TGE_RF_3_4
+|-
+!Requerimiento
+| El Sistema deberá permitir al administrador la eliminación de clientes potenciales
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+{|
+!ID Requerimiento
+| TGE_RF_3_5
+|-
+!Requerimiento
+| El Sistema deberá permitir al administrador la modificación de los datos clientes potenciales 
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+| TGE_RF_3_6
+|-
+!Requerimiento
+| El Sistema deberá permitir al administrador la posibilidad de promover al cliente potencial a un cliente fijo, y por consecuencia eliminar a la misma del listado actual.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
 
 
 ==Modulo 4==
