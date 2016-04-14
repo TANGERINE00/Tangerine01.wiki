@@ -9,9 +9,9 @@
 | Nombre Apellido  | Módulo de usuarios y roles.  |  2|
 |  Nombre Apellido  |  Módulo de usuarios y roles.  |    2|
 | Nombre Apellido|  Módulo de usuarios y roles.   |     2|
-|Nombre Apellido  |  Módulo para la gestión de leads (clientes potenciales). |  3|
-|Nombre Apellido |   Módulo para la gestión de leads (clientes potenciales).  |    3|
-|Nombre Apellido| Módulo para la gestión de leads (clientes potenciales).  |     3|
+|Diana Moreno  |  Módulo para la gestión de leads (clientes potenciales). |  3|
+|Katherine Lindo |   Módulo para la gestión de leads (clientes potenciales).  |    3|
+|José León| Módulo para la gestión de leads (clientes potenciales).  |     3|
 | Javier Merchán   | Módulo para la gestión de compañias.  |  4|
 | Alan Muñoz | Módulo para la gestión de compañias.  |    4|
 | Fernando Silva|  Módulo para la gestión de compañias.    |     4|
