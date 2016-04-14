@@ -1,7 +1,166 @@
 __NOTOC__
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
+==Modulo 4==
+Este módulo se encarga de la gestión de propuestas por compañías
 
+{|
+!Caso de Uso
+|TGE_CU_4_1 Crear compañía
+|-
+!Precondición
+|
+*Conexión de red.
+*Inicio de sesión en el sistema.	
+
+|-
+!Condición Final de Éxito
+|Registro de la compañía en la base de datos.	
+|-
+!Condición Final de Fallo
+|No se registra la compañía.
+|-
+!Actor Primario
+|
+*Administrador, Gerente.
+|-
+!Disparador 
+|Seleccionar la opción “Compañías” → ”Registrar Compañía”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El usuario selecciona la opción “Compañías”→”Registrar Compañía”. 
+#2.El sistema despliega un formulario para el ingreso de datos de la compañía.
+#3.El usuario ingresa exitosamente datos validos de la compañía a crear.
+# 4.El sistema notifica que el registro fue exitoso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+
+|-
+|}
+
+
+
+
+
+{|
+!Caso de Uso 
+|TGE_CU_4_2 Modificar Compañia
+|-
+!Precondición
+|*Conexión de red.
+|*La compañía a modificar debe estar registrada en el sistema.
+
+|-
+
+!Condición Final de Éxito
+|Registro de los nuevos datos de la compañía en la base de datos.
+|-
+!Condición Final de Fallo
+|No se modifican los datos de la compañia.
+|-
+!Actor Primario
+|*Usuario
+*Administrador, Gerente.
+|-
+!Disparador 
+|Seleccionar la opción “Compañías”→”Modificar Compañía”. 
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El usuario Selecciona la opción “Compañías”→”Modificar Compañía”.
+#2.El sistema despliega una lista con las compañías registradas.
+#3.El usuario selecciona la compañía a modificar.
+#4.El sistema despliega un formulario para la modificación de datos de la compañía.
+#5.El sistema notifica que la modificación fue exitosa. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+
+|-
+|}
+{|
+!Caso de Uso 
+|TGE_CU_6_3 Consultar compañía 
+|-
+!Precondición
+*Conexión de red. 
+*La compañía a consultar debe estar registrada en el sistema.
+|-
+!Condición Final de Éxito
+Visualización de la/las compañía/s.
+|-
+!Condición Final de Fallo
+|No se muestran los datos de la compañía
+|-
+!Actor Primario
+|
+*Administrador, Gerente, Director, Programador.
+|-
+!Disparador 
+|Seleccionar la opción “Compañías”→”Consultar Compañía”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El usuario selecciona la opción “Compañías”→”Consultar Compañía”.
+#2.El sistema despliega una lista con las compañías registradas.
+#3.El usuario selecciona la compañía a consultar.4.El sistema muestra los datos de la compañía. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+|-
+|}
+
+
+
+{|
+!Caso de Uso 
+|TGE_CU_6_4   Habilitar/Inhabilitar Compañia
+|-
+!Precondición
+|Conexión de red. 
+|La compañía a habilitar/inhabilitar debe estar registrada en el sistema.  
+|-
+!Condición Final de Éxito
+|Cambio de status de la compañía seleccionada 
+|-
+!Condición Final de Fallo
+|No se modifican los datos de la compañía
+|-
+!Actor Primario
+|
+*Administrador, Gerente.
+|-
+!Disparador 
+| Seleccionar la opción “Compañías”→”Status de compañías”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1.El usuario selecciona la opción “Compañías”→”Status de Compañías”.
+#2.El sistema despliega una lista con las compañías registradas.
+#3.El usuario selecciona la compañía a modificar su status.
+#4.El sistema despliega las opciones para habilitar o inhabilitar la compañía.
+#5.El sistema notifica que la modificación fue exitosa.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.
+|-
+|}
 ==Modulo 6==
 === Módulo para la gestión de propuestas por compañíass. ===
 Este módulo se encarga de la gestión de propuestas por compañías
