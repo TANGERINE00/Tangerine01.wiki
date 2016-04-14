@@ -49,7 +49,7 @@
 [referencia]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#referencias
 [resumen]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#resumen
 [descripcion]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General
-[funciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Descripci%C3%B3n-General#funciones-del-producto
-[caracteristicas]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario
-[restricciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Descripci%C3%B3n-General#restricciones
-[asunciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Descripci%C3%B3n-General#asunciones-y-dependencias
+[funciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#funciones-del-producto
+[caracteristicas]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario
+[restricciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#restricciones
+[asunciones]:https://github.com/TANGERINE00/Tangerine01/wiki/Descripci%C3%B3n-General#asunciones-y-dependencias
