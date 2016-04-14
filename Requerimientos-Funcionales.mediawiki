@@ -587,7 +587,18 @@ El presente módulo se encargá de gestionar los pagos de las facturas de un pro
 |TGE_RF_9_5
 |-
 !Requerimiento
-|  El sistema permitirá el registro del estado de la factura una vez que haya sido pagada.
+|  El sistema modificará el estado de la factura una vez que haya sido pagada.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_9_6
+|-
+!Requerimiento
+|  El sistema permitirá el registro del comprobante de pago.
 |-
 !Prioridad del Requerimiento
 |Alta
