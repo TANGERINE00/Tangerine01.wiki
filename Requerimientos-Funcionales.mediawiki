@@ -476,7 +476,7 @@ Este módulo se encarga de gestionar los proyectos que fueron aprobados a partir
 
 ==Modulo 8==
 ===Módulo para la gestión de facturas por proyectos===
-Este módulo se encarga de la creación, modificación, consultas y anulación de todas las facturas de los proyectos que han sido cotizados.
+Este módulo se encarga de la realización de acciones como la creación, modificación, consultas y anulación para las facturas de los proyectos que han sido cotizados.
 
 {|
 !ID Requerimiento
