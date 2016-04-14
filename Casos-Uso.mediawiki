@@ -85,9 +85,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |TGE_CU_6_2 Consultar Propuesta
 |-
 !Precondición
-|
- *El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
- *Tener propuestas existentes asociados a su cuenta.
+|El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
 |-
 
 !Condición Final de Éxito
