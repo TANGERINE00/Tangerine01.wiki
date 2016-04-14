@@ -44,4 +44,5 @@
 * [Manual de Instalación Entrega 2][manual2]
 
 [home]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE
+[proposito]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#pr%C3%B3posito
 
