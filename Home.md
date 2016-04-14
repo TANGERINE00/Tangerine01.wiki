@@ -12,9 +12,9 @@
 |Nombre Apellido  |  Módulo para la gestión de leads (clientes potenciales). |  3|
 |Nombre Apellido |   Módulo para la gestión de leads (clientes potenciales).  |    3|
 |Nombre Apellido| Módulo para la gestión de leads (clientes potenciales).  |     3|
-| Nombre Apellido   | Módulo para la gestión de compañias.  |  4|
-| Nombre Apellido | Módulo para la gestión de compañias.  |    4|
-| Nombre Apellido|  Módulo para la gestión de compañias.    |     4|
+| Javier Merchán   | Módulo para la gestión de compañias.  |  4|
+| Alan Muñoz | Módulo para la gestión de compañias.  |    4|
+| Fernando Silva|  Módulo para la gestión de compañias.    |     4|
 |Nombre Apellido| Módulo para la gestión de contactos x compañias o por leads. |  5|
 |Nombre Apellido |  Módulo para la gestión de contactos x compañias o por leads.  |    5|
 |Nombre Apellido |   Módulo para la gestión de contactos x compañias o por leads.   |     5|
