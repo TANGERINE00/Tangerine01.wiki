@@ -13,7 +13,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 !Precondición
 |
 *El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
-*Tener propuestas existentes asociados a su cuenta.
+
 |-
 !Condición Final de Éxito
 |Propuesta creada. Se guarda en la base de datos y en el listado de propuestas del usuario que lo creo 
@@ -85,7 +85,9 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |TGE_CU_6_2 Consultar Propuesta
 |-
 !Precondición
-|#El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
+|
+ *El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
+ *Tener propuestas existentes asociados a su cuenta.
 |-
 
 !Condición Final de Éxito
