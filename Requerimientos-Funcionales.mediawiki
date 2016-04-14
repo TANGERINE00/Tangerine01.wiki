@@ -414,15 +414,50 @@ El presente módulo se encarga de .....
 
 ==Modulo 10==
 ===Módulo para la gestión de empleados (cargos, pagos, vacaciones)===
-El presente módulo se encarga de .....
+El presente módulo se encargará de gestionar los empleados en cuanto a nómina.
 
 {|
 !ID Requerimiento
 |TGE_RF_10_1
 |-
 !Requerimiento
-|
+|El sistema debe permitir la creación y consulta de cargos
 |-
 !Prioridad del Requerimiento
-|
+|Alta
 |}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_2
+|-
+!Requerimiento
+|El sistema debe permitir crear, consultar y anular un contrato
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_3
+|-
+!Requerimiento
+|El sistema debe permitir agregar, modificar, consultar, activar e inactivar un empleado
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_10_4
+|-
+!Requerimiento
+|El sistema debe permitir la asignación de un contrato a un empleado con un cargo
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+
