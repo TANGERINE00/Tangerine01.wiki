@@ -6,9 +6,9 @@
 | Edgar Landaeta |Módulo de ingreso, seguridad y Dashboard inicial |  1| 
 | Antonio García| Módulo de ingreso, seguridad y Dashboard inicial   |    1| 
 | Daniela Hernández| Módulo de ingreso, seguridad y Dashboard inicial    |     1|
-| Nombre Apellido  | Módulo de usuarios y roles.  |  2|
-|  Nombre Apellido  |  Módulo de usuarios y roles.  |    2|
-| Nombre Apellido|  Módulo de usuarios y roles.   |     2|
+| Luis Rodríguez  | Módulo de usuarios y roles.  |  2|
+|  Gerardo Astone  |  Módulo de usuarios y roles.  |    2|
+| Carlos Lozano |  Módulo de usuarios y roles.   |     2|
 |Diana Moreno  |  Módulo para la gestión de leads (clientes potenciales). |  3|
 |Katherine Lindo |   Módulo para la gestión de leads (clientes potenciales).  |    3|
 |José León| Módulo para la gestión de leads (clientes potenciales).  |     3|
