@@ -80,7 +80,7 @@ validando que puede hacer cada uno. Cuenta con la opción de modificar el rol de
 |TGE_RF_2_4
 |-
 !Requerimiento
-|  El sistema debe verificar al momento del registro la existencia del login del usuario.
+|  El sistema debe verificar al momento del registro la existencia del nickname del usuario.
 |-
 !Prioridad del Requerimiento
 |Alta
