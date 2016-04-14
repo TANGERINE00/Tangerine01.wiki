@@ -9,7 +9,6 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |TGE_CU_4_1 Crear compañía
 |-
 !Precondición
-|
 |*Conexión de red.
 *Inicio de sesión en el sistema.
 |-
@@ -52,7 +51,7 @@ No existen extensiones para este caso de uso
 |-
 !Precondición
 |*Conexión de red.
-|*La compañía a modificar debe estar registrada en el sistema.
+*La compañía a modificar debe estar registrada en el sistema.
 
 |-
 
@@ -88,10 +87,10 @@ No existen extensiones para este caso de uso
 |}
 {|
 !Caso de Uso 
-|TGE_CU_4_3 Consultar compañía 
+|TGE_CU_6_3 Consultar compañía 
 |-
 !Precondición
-*Conexión de red. 
+|*Conexión de red. 
 *La compañía a consultar debe estar registrada en el sistema.
 |-
 !Condición Final de Éxito
@@ -125,11 +124,11 @@ No existen extensiones para este caso de uso
 
 {|
 !Caso de Uso 
-|TGE_CU_4_4   Habilitar/Inhabilitar Compañia
+|TGE_CU_6_4   Habilitar/Inhabilitar Compañia
 |-
 !Precondición
-|Conexión de red. 
-|La compañía a habilitar/inhabilitar debe estar registrada en el sistema.  
+|*Conexión de red. 
+*La compañía a habilitar/inhabilitar debe estar registrada en el sistema.  
 |-
 !Condición Final de Éxito
 |Cambio de status de la compañía seleccionada 
