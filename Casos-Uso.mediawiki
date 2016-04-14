@@ -84,7 +84,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |-
 !Precondición
 |#El usuario tiene que estar registrado en el sistema y tener que haber iniciado sesión en el sistema.
- #Tener propuestas existentes asociados a su cuenta.
+ Tener propuestas existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
 |Despliegue de la interfaz en donde se muestra toda la información general con respecto a la propuesta consultada 
@@ -121,7 +121,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |-
 !Precondición
 |#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
- #Tener propuestas existentes asociados a su cuenta.
+ Tener propuestas existentes asociados a su cuenta.
 |-
 !Condición Final de Éxito
 |Información del Propuesta seleccionado ha sido modificada y guardada en la base de datos correctamente
@@ -190,7 +190,7 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |-
 !Precondición
 |#El usuario tiene que estar registrado en el sistema como administrador y tener que haber ingresado al mismo.
- #Tener propuestas existentes asociadas a su cuenta.
+ Tener propuestas existentes asociadas a su cuenta.
 |-
 !Condición Final de Éxito
 |Propuesta eliminada de la lista de propuestas de todos los usuarios que lo posean y de la base de datos.
