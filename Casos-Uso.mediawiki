@@ -439,7 +439,243 @@ No existenextensiones para este caso de uso.
 |-
 |}
 
+
+
 ==Modulo 3==
+Este módulo se encarga de la gestión de las compañías potenciales (leads).
+
+{|
+!Caso de Uso
+| TGE_CU_3_1_1 Selección de la Cliente potencial 
+|-!Precondición
+|*Conexión de red.
+* Registro previo de clientes potenciales
+|-
+!Condición Final de Éxito
+| visualización de todos los clientes potenciales registrados.
+	
+|-
+!Condición Final de Fallo
+| no se muestran los clientes potenciales..
+|-
+!Actor Primario
+|
+* Administrador
+* Usuario(empleados).
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Leads” 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El Seleccionar la opción “Gestión de Leads” 
+# El sistema despliega los nombres de todas los clientes potenciales registradas en el sistema. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+A. La base de datos aún no tiene clientes potenciales registrados
+A1. El sistema muestra un mensaje informativo “No hay clientes potenciales registradas hasta el momento”. El CU Termina.
+
+|-
+|}
+{|
+!Caso de Uso 
+| TGE_CU_3_2_2  Visualización/consulta a detalle datos del cliente potencial.
+|-
+!Precondición
+|*Conexión de red.
+* Previa selección del cliente potencial.
+
+|-
+
+!Condición Final de Éxito
+| visualización de la información detallada del cliente potencial seleccionado.
+|-
+!Condición Final de Fallo
+| no se muestre la información completa del cliente.
+|-
+!Actor Primario
+|*Usuario ( empleado)
+*Administrador, Gerente.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Leads” →”Listar”->”Consultar Lead (icono de la lupa)”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario seleccionar la opción “Gestión de Leads” →"Listar” →Consultar Lead (icono de la lupa)”, cliente seleccionado, entre ellos su nombre, dirección, teléfono, email,  persona de contacto. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso
+
+|-
+|}
+{|
+!Caso de Uso 
+| TGE_CU_3_3_3  Agregación de cliente potencial
+
+|-
+!Precondición
+|*Conexión de red. 
+* El usuario debe registrarse como administrador 
+
+|-
+!Condición Final de Éxito
+| Agregación del nuevo cliente potencial
+
+|-
+!Condición Final de Fallo
+| Que no se agregue el nuevo cliente potencial.
+
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+| Disparador: Seleccionar la opción en el menú: “Gestión de Leads” →”Opción de Listar” →”Botón/Icono “+” ”
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Seleccionar la opción ”Registrase como administrador” → “Opción Gestión de Leads” →” Listar→ Agregar compañía” 
+# El sistema despliega el formulario con los datos concernientes para agregar una nueva compañía (nombre, RIF, dirección, email, teléfono, presupuesto de inversión, entre otros). 
+# El administrador completa todos los datos del formulario y presiona aceptar.
+# El sistema muestra un mensaje de “agregado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2. A Los campos del formulario no fueron llenados completamente.
+# 2. B. El sistema muestra un mensaje informativo “Por favor completar todos los campos del formulario”. El CU termina.
+#2 C El sistema muestra el mensaje informativo “Agregación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+|-
+|}
+{|
+!Caso de Uso 
+|_CU_3_4_4  Eliminación de cliente potencial 
+|-!Precondición
+|*Conexión de red. 
+|* El usuario debe registrarse como administrador 
+
+|-
+!Condición Final de Éxito
+| Eliminación del cliente
+|-
+!Condición Final de Fallo
+|Que no se elimine el cliente y se muestre mensaje de error
+|-
+!Actor Primario
+|
+*Administrador.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Leads” →”Listar” →”presionar el icono de la papelera” 
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Seleccionar la opción ”Registrase como administrador” → “Gestión de Leads” →” Listar” 
+# El sistema muestra un botón de eliminación, al lado de cada cliente para especificar al que se desea borrar.
+# El administrador confirma que desea eliminar al cliente seleccionado al presionar aceptar.
+# El sistema muestra un mensaje de “Eliminado Exitosamente” .El CU termina
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#2. A La opción (botón) para eliminar el cliente no fue seleccionado
+ #2. B. El sistema muestra un mensaje informativo “Por favor seleccione el cliente a eliminar”
+#2 C El sistema muestra el mensaje informativo “Eliminación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+|-
+|}
+{|
+!Caso de Uso 
+| TGE_CU_3_5_5  Modificar cliente Potencial 
+|-
+!Precondición
+|*Conexión de red.
+* El usuario debe registrarse como administrador
+
+|-
+
+!Condición Final de Éxito
+| Modificación 
+|-
+!Condición Final de Fallo
+| Que no se modifique el cliente y muestre mensaje de error.
+|-
+!Actor Primario
+|* Administrador
+ |-
+!Disparador 
+| Seleccionar la opción “Gestión de Leads” →”Listar” →”Icono del lápiz”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Seleccionar la opción ”Registrase como administrador” → “Gestión de Leads” →” Listar” → “Icono del lapiz”
+# El sistema despliega una pantalla de modificación, donde se seleccionara al cliente a modificar.
+# Se procede a modificar algunos de los campos de la pantalla de cambios
+# El administrador confirma que desea modificar  al cliente seleccionado al presionar aceptar.
+# El sistema muestra un mensaje de “Modificado Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+     La opción (botón del lapiz) para modificar no fue seleccionado
+    2. B. El sistema muestra un mensaje informativo “Por favor seleccione la compañía a modificar”. El CU    termina
+2 C El sistema muestra el mensaje informativo “Modificación cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+|-
+|}
+{|
+!Caso de Uso 
+| TGE_CU_3_6_6  Promover Cliente potencial
+|-
+!Precondición
+|*Conexión de red.
+* El usuario debe registrarse como administrador 
+|-
+!Condición Final de Éxito
+| Compañía potencial se encuentre eliminada del listado de Clientes potenciales.
+  Compañía Potencial se encuentre en el listado de Clientes Fijos.
+|-
+!Condición Final de Fallo
+| Que no se elimine/ añada a cualquiera de los listados.
+|-
+!Actor Primario
+|* Administrador
+ |-
+!Disparador 
+| Seleccionar la opción “Gestión de Leads” →”Listar” →”Seleccionar el icono de promover (una imagen de una flecha hacia arriba)” 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Seleccionar la opción ”Registrase como administrador” → “Gestión de Leads” →” Listar” →Icono de promover
+# El sistema despliega una pantalla de selección, donde se seleccionara opción (botón) para promover al cliente/s.
+# El sistema despliega una pantalla de confirmación ( “Aceptar” o “cancelar”)
+# El administrador confirma que desea promover  al cliente seleccionado al presionar aceptar.
+# El sistema muestra un mensaje de “Promovido Exitosamente” .El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2. Ninguna Compañía fue seleccionada en los check
+ 2. A. El sistema muestra un mensaje informativo “Por favor seleccione cliente a promover”
+2 B El sistema muestra el mensaje informativo “Promoción cancelada, luego que el usuario cancelara la acción en el mensaje de confirmación “. El CU termina.
+
+|-
+|}
+
+
+
 ==Modulo 4==
 Este módulo se encarga de la gestión de las compañías.
 
