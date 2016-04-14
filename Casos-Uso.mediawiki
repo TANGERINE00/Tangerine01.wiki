@@ -2,7 +2,225 @@ __NOTOC__
 
 A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
 ==Modulo 1==
-==Modulo 2==
+==Módulo 2==
+=== Módulo para la gestión de usuarios y roles. ===
+Este módulo se encarga del registro de cuentas de usuarios de empleads que no lo 
+posean, y del manejo de los roles.
+
+{|
+!Caso de Uso
+|TGE_CU_2_2 Modificando rol de usuario	
+|-
+!Precondición
+|*El usuario ingresó al sistema e inició sesión.
+*El usuario seleccionó la opción para modificar roles de usuarios.
+|-
+!Condición Final de Éxito
+|Se ha modificado el rol. Vuelve al dashboard inicial.	
+|-
+!Condición Final de Fallo
+|No se modificó el rol.
+|-
+!Actor Primario
+|
+*Usuario del sistema.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de usuarios” → ”Modificar rol de usuario”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa el username del usuario al que desea cambiarle el rol
+#El sistema carga los roles disponibles en un combobox (lista desplegable), pero se encuentra seleccionado el rol actual del usuario a modificar.
+#El usuario edita el campo de texto y modifica el rol.
+#El usuario selecciona el nuevo rol.
+#El usuario selecciona la opción de guardar modificación.
+#El sistema almacena la modificación del rol en la base de datos.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existenextensiones para este caso de uso.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_2_3 Registrando usuario	
+|-
+!Precondición
+|*La persona no posee cuenta de usuario.
+*El usuario seleccionó la opción de registrar usuario.
+|-
+!Condición Final de Éxito
+|Se ha registrado una cuenta de usuario. Esta persona ya puede acceder al Dashboard inicial del sistema.
+|-
+!Condición Final de Fallo
+|No se ha registrado cuenta de usuario.
+|-
+!Actor Primario
+|
+*Usuario del sistema con privilegios para registrar usuarios.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de usuarios” → ”Registrar usuario”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el empleado al que se le quiere crear una cuenta de usuario.
+# El usuario llena los campos que le solicita el sistema.                                                                                     
+# Al ingresar su nuevo nickname, el usuario debe verificar, mediante un boton, la disponibilidad del mismo. 
+# El usuario selecciona el boton de crear.    
+# El sistema realiza la encriptacion de la contraseña, para mayor seguridad.   
+# Se almacenan los datos ingresados por la persona junto con la contraseña encriptada.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Si el username esta en uso, debe ingresar uno nuevo y volver a intentar.
+3-A. Si el usuario no llenó todos los campos obligatorios, el sistema le indicará que debe completar los campos incompletos y volver a intentarlo.                        
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_2_4 Verificando datos mínimos de usuario	
+|-
+!Precondición
+|*El usuario presionó el boton crear.
+|-
+!Condición Final de Éxito
+|Campos obligatorios completos.
+|-
+!Condición Final de Fallo
+|Faltan campos por llenar.
+|-
+!Actor Primario
+|
+*El sistema.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de usuarios” → ”Registrar usuario” → ”Selección de emleado” → ”Crear”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema verifica campo por campo que aquellos marcados con el asterisco no esten vacios.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. Si estan llenos, el sistema devuelve el aceptado y se realizar el siguiente paso que es registrar el usuario en la base de datos.                 
+1-B. Si no estan llenos, se le indica al usuario que debe llenar todos los campos obligatorios.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_2_5 Verificando disponibilidad de nickname	
+|-
+!Precondición
+|*El usuario presionó el boton verificar.
+|-
+!Condición Final de Éxito
+|Nickname disponible, continuar con el registro.
+|-
+!Condición Final de Fallo
+|Nickname en uso, probar con otro nickname.
+|-
+!Actor Primario
+|
+*El sistema.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de usuarios” → ”Registrar usuario” → ”Selección de emleado” → ”Verificar”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Escribir username deseado en el campo de username.
+# Presionar el boton verificar.
+# El sistema informa que el usuario esta disponible.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Si el user name ya esta en uso, escribir otro username deseado e intentar de nuevo.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_2_6 Verificando rol de usuario para permisologías en el sistema.		
+|-
+!Precondición
+|*El usuario ingresó al sistema e inició sesión.
+|-
+!Condición Final de Éxito
+|Se muestra el dashboard inicial con la acciones que puede hacer el usuario.	
+|-
+!Condición Final de Fallo
+|
+|-
+!Actor Primario
+|
+*El sistema.
+|-
+!Disparador 
+|Al iniciar sesión
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El sistema, mediante el username del usuario, consulta el rol que posee éste.
+#El sistema obtiene el rol.
+#El sistema muestra solo las acciones que puede hacer el usuario.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_2_7 Verificando permisología para modificar rol de usuario.			
+|-
+!Precondición
+|*El usuario ingresó al sistema e inició sesión.
+*El usuario seleccionó la opción para modificar roles de usuarios.
+|-
+!Condición Final de Éxito
+|Si el usuario posee la permisología necesaria, le aparecerá en el sistema la opción para modificar roles	
+|-
+!Condición Final de Fallo
+|Si el usuario no posee la permisología necesaria, no le aparecerá la opción para modificar roles.
+|-
+!Actor Primario
+|
+*El sistema.
+|-
+!Disparador 
+|Al iniciar sesión
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario ingresa al sistema.
+#El sistema realiza la consulta del rol del usuario.
+#El sistema obtiene el rol del usuario.
+#El sistema verifica si el usuario puede modificar roles.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+|-
+|}
+
 ==Modulo 3==
 ==Modulo 4==
 Este módulo se encarga de la gestión de las compañías.
