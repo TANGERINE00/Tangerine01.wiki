@@ -653,10 +653,10 @@ A1. El sistema muestra un mensaje informativo “No hay clientes potenciales reg
 | Que no se elimine/ añada a cualquiera de los listados.
 |-
 !Actor Primario
-|* Administrador
- |-
+|*Administrador.
+|-
 !Disparador 
-| Seleccionar la opción “Gestión de Leads” →”Listar” →”Seleccionar el icono de promover (una imagen de una flecha hacia arriba)” 
+| *Seleccionar la opción “Gestión de Leads” →”Listar” →”Seleccionar el icono de promover (una imagen de una flecha hacia arriba)” 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
