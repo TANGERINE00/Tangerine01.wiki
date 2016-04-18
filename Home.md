@@ -21,9 +21,9 @@
 |Rose Gómez | Módulo para la gestión de propuestas por compañias.|  6|
 |Leopoldo Mirabal | Módulo para la gestión de propuestas por compañias. |    6|
 |  Eduardo Pacheco | Módulo para la gestión de propuestas por compañias.   |     6|
-|Nombre Apellido|  Módulo para la gestión de proyectos por compañias.   |    7|
-| Nombre Apellido   | Módulo para la gestión de proyectos por compañias.  |  7|
-| Nombre Apellido |Módulo para la gestión de proyectos por compañias.   |    7|
+|Daniel Da Mata|  Módulo para la gestión de proyectos por compañias.   |    7|
+| Oscar Figueira  | Módulo para la gestión de proyectos por compañias.  |  7|
+| Juan Rodriguez |Módulo para la gestión de proyectos por compañias.   |    7|
 | Gianfranco Berlino | Módulo para la gestión de facturas por proyectos.|  8|
 | Jose Dieguez | Módulo para la gestión de facturas por proyectos. |    8|
 | Daniel Lorente | Módulo para la gestión de facturas por proyectos.   |     8|
