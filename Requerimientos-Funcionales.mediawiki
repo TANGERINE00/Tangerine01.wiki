@@ -474,6 +474,28 @@ Este módulo se encarga de gestionar los proyectos que fueron aprobados a partir
 |Alta
 |}
 
+{|
+!ID Requerimiento
+|TGE_RF_7_6
+|-
+!Requerimiento
+|Mostrar las facturas de pago que posee un proyecto en curso o que haya sido finalizado.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
+{|
+!ID Requerimiento
+|TGE_RF_7_7
+|-
+!Requerimiento
+|Poder cancelar un proyecto con su debida justificacion y observaciones.
+|-
+!Prioridad del Requerimiento
+|Alta
+|}
+
 ==Modulo 8==
 ===Módulo para la gestión de facturas por proyectos===
 Este módulo se encarga de la realización de acciones como la creación, modificación, consultas y anulación para las facturas de los proyectos que han sido cotizados.
@@ -740,6 +762,5 @@ El presente módulo se encargará de gestionar los empleados en cuanto a nómina
 !Prioridad del Requerimiento
 |Alta
 |}
-
 
 
