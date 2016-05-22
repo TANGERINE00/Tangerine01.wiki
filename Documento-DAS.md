@@ -1,10 +1,10 @@
 * [Introducción][home]
    + [Próposito][proposito]
-   + [Alcance][alcance]
-   + [Personal Involucrado][personal]
+   + [Alcance][alcance]   + 
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
    + [Resumen][resumen]
 * [Representación Arquitectónica](https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
+* [Metas de la Arquitectura y Restricciones](https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones)
    + [Funciones del Producto][funciones]
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
