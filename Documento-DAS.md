@@ -7,6 +7,7 @@
 * [Metas de la Arquitectura y Restricciones](https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista Lógica](https://github.com/TANGERINE00/Tangerine01/wiki/Vista-L%C3%B3gica)
 * [Vista de Implementación](https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Implementaci%C3%B3n)
+* [Vista de Seguridad](https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad)
 * [Requerimientos Funcionales][requerimientos]
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
