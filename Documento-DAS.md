@@ -1,6 +1,6 @@
 * [Introducción](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE)
    + [Proposito](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE#pr%C3%B3posito)
-   + [alcance](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE#alcance)
+   + [Alcance](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE#alcance)
    + [Definiciones, Acrónimos y Abreviaciones](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE#definiciones-acr%C3%B3nimos-y-abreviaciones)
    + [Resumen](https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE#resumen)
 * [Representación Arquitectónica](https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
