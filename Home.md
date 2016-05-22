@@ -35,4 +35,4 @@
 | Daniela Hernández |Módulo para la gestión de empleados (cargos, pagos, vacaciones).  |    1|
 
 #### Entrega 2
-### Documento DAS
+### [Documento DAS](https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS)
