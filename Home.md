@@ -33,3 +33,6 @@
 |Edgar Landaeta| Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
 | Antonio García   |Módulo para la gestión de empleados (cargos, pagos, vacaciones). |  1|
 | Daniela Hernández |Módulo para la gestión de empleados (cargos, pagos, vacaciones).  |    1|
+
+#### Entrega 2
+### Documento DAS
