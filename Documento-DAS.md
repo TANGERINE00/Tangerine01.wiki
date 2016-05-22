@@ -5,10 +5,7 @@
    + [Resumen][resumen]
 * [Representación Arquitectónica](https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones)
-   + [Funciones del Producto][funciones]
-   + [Características del Usuario][caracteristicas]
-   + [Restricciones][restricciones]
-   + [Asunciones y Dependencias][asunciones]
+
 * [Requerimientos Funcionales][requerimientos]
    + [MODULO 1][requerimientosmodulo1]
    + [MODULO 2][requerimientosmodulo2]
