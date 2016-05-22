@@ -4,7 +4,7 @@
    + [Personal Involucrado][personal]
    + [Definiciones, Acrónimos y Abreviaciones][definiciones]
    + [Resumen][resumen]
-* [Representación Arquitectónica][representacion]
+* [Representación Arquitectónica](https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica)
    + [Funciones del Producto][funciones]
    + [Características del Usuario][caracteristicas]
    + [Restricciones][restricciones]
