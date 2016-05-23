@@ -1887,6 +1887,137 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |}
 
 ==Modulo 9==
+=== Módulo de Pago de Facturas  ===
+Este módulo se encargará del registro de los pagos de cada una de las facturas asociadas al proyecto que se le ofrece a una compañia. 
+
+
+{|
+!Caso de Uso
+|TGE_CU_9_1 Seleccionar Factura.
+
+|-
+!Precondición
+|
+*Conexión de red.
+*Ingreso a la sección de pago.
+*Seleccionar una empresa.
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permita ver los datos correspondientes a la factura de un proyecto.
+|-
+!Condición Final de Fallo
+|Imposible conectar con la Base de Datos.
+|-
+!Actor Primario
+|
+*Gerente.
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción “Cargar Pago” y seleccionar una compañia.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Cargar Pago” y seleccionar una compañia.
+#El sistema despliega una nueva pantalla que muestra todas las facturas sin pagar de una empresa.
+#El usuario selecciona una fatura.
+
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. La compañia seleccionada no posee facturas pendientes por pagar.
+A1. El sistema muestra un mensaje de que no hay facturas pendientes por pagar.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TGE_CU_9_2 Registrar pago de factura.
+
+|-
+!Precondición
+|
+*Conexión de red.
+*Ingreso a la sección de pago.
+*Seleccionar una empresa.
+*Seleccionar una factura.
+
+|-
+!Condición Final de Éxito
+|Registro en el sistema del pago de la factura.
+|-
+!Condición Final de Fallo
+|No se registra el pago de la factura en el sistema.
+|-
+!Actor Primario
+|
+*Gerente.
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción “Cargar Pago”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Cargar Pago” y seleccionar una compañia.
+#El sistema despliega una nueva pantalla que muestra todas las facturas sin pagar de una empresa.
+#El usuario selecciona una fatura.
+#El usuario selecciona la forma de pago e introduce un código de aprobación.
+#El sistema cambia el estatus de la factura a "pagado".
+
+|}
+
+
+
+{|
+!Caso de Uso
+|TGE_CU_9_3 Consultar pago.
+
+|-
+!Precondición
+|
+*Conexión de red.
+*Ingreso a la sección de pago.
+*Seleccionar una empresa.
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permita ver los datos correspondientes al pago de una factura de un proyecto.
+|-
+!Condición Final de Fallo
+|Imposible conectar con la Base de Datos.
+|-
+!Actor Primario
+|
+*Gerente.
+*Administrador.
+
+|-
+!Disparador 
+|Seleccionar la opción “Consultar Pago”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Consultar Pago” y seleccionar una compañia.
+#El sistema despliega una nueva pantalla que muestra todos los pagos de una empresa.
+
+
+|}
+
+
 ==Módulo 10==
 === Módulo para la gestión de empleados (cargos, pagos, vacaciones) ===
 Este módulo se encargará de gestionar los empleados en cuanto a nómina.
