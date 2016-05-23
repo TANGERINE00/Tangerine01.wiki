@@ -1,8 +1,13 @@
 # Diagramas de Clases
-
+##Modulo 1
+##Modulo 2
+##Modulo 3
 ##Modulo 4
 ###Gestión de compañías
 [ ![Diagrama de Clases Modulo 4](http://imgur.com/ebWEq81.jpg) ](http://imgur.com/ebWEq81.jpg) 
-
+##Modulo 5
+##Modulo 6
+##Modulo 7
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
+##Modulo 9
