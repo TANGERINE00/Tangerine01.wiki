@@ -18,3 +18,7 @@ Control de Roles
 [ ![Diagrama de Secuencia - Agregar Proyecto] (http://i.imgur.com/ZFu66v1.jpg) ](http://i.imgur.com/ZFu66v1.jpg)
 
 [ ![Diagrama de Secuencia - Calcular Pago] (http://i.imgur.com/KsfH9WY.jpg) ](http://i.imgur.com/KsfH9WY.jpg)
+
+[ ![Diagrama de Secuencia - Calcular Pago Mensual] (http://i.imgur.com/lVPHV7M.jpg) ](http://i.imgur.com/lVPHV7M.jpg)
+
+[ ![Diagrama de Secuencia - Consultar acuerdo Pago mensual] (http://i.imgur.com/IHWAcGN.jpg) ](http://i.imgur.com/IHWAcGN.jpg)
