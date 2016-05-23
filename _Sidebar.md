@@ -109,7 +109,7 @@
 [diagramasusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-10
 
 ## Documento DAS
-* [Introducción][home]
+* [Introducción][homedas]
    + [Próposito][propositodas]
    + [Alcance][alcancedas]
    + [Definiciones, Acrónimos y Abreviaciones][definicionesdas]
@@ -122,3 +122,10 @@
 * [Vista de Implementación][vistaimplementaciondas]
 * [Vista de de Seguridad][vistaseguridaddas]
 * [Calidad][vistacasosdeusodas]
+
+[representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
+[metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
+[alcance]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#alcance
+[definiciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
+[referencia]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#referencias
+[resumen]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#resumen
