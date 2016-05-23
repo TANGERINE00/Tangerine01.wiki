@@ -139,6 +139,16 @@
    + [MODULO 9][diagramaclasemodulo9]
    + [MODULO 10][diagramaclasemodulo10]
 * [Diagrama de Secuencia][diagramasecuenciadas]
+   + [MODULO 1][diagramasecuenciamodulo1]
+   + [MODULO 2][diagramasecuenciamodulo2]
+   + [MODULO 3][diagramasecuenciamodulo3]
+   + [MODULO 4][diagramasecuenciamodulo4]
+   + [MODULO 5][diagramasecuenciamodulo5]
+   + [MODULO 6][diagramasecuenciamodulo6]
+   + [MODULO 7][diagramasecuenciamodulo7]
+   + [MODULO 8][diagramasecuenciamodulo8]
+   + [MODULO 9][diagramasecuenciamodulo9]
+   + [MODULO 10][diagramasecuenciamodulo10]
 
 [representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
@@ -172,3 +182,14 @@
 [diagramaclasemodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-8
 [diagramaclasemodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-9
 [diagramaclasemodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-10
+
+[diagramasecuenciamodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-1
+[diagramasecuenciamodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-2
+[diagramasecuenciamodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-3
+[diagramasecuenciamodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-4
+[diagramasecuenciamodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-5
+[diagramasecuenciamodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-6
+[diagramasecuenciamodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-7
+[diagramasecuenciamodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-8
+[diagramasecuenciamodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-9
+[diagramasecuenciamodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-10
