@@ -113,6 +113,18 @@
 * [Metas de la Arquitectura y Restricciones][metasarquitectura]
 * [Vista Lógica][vistalogicadas]
 * [Vista de Casos de Uso][vistacasosdeusodas]
+* [Casos de Uso][vistacasosdeusodas]
+   + [MODULO 1][casosusodasmodulo1]
+   + [MODULO 2][casosusodasmodulo2]
+   + [MODULO 3][casosusodasmodulo3]
+   + [MODULO 4][casosusodasmodulo4]
+   + [MODULO 5][casosusodasmodulo5]
+   + [MODULO 6][casosusodasmodulo6]
+   + [MODULO 7][casosusodasmodulo7]
+   + [MODULO 8][casosusodasmodulo8]
+   + [MODULO 9][casosusodasmodulo9]
+   + [MODULO 10][casosusodasmodulo10]
+* [Diagramas de Casos de Uso][vistacasosdeusodas]
    + [MODULO 1][diagramasusodasmodulo1]
    + [MODULO 2][diagramasusodasmodulo2]
    + [MODULO 3][diagramasusodasmodulo3]
@@ -165,7 +177,19 @@
 [diagramaclasedas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
 [diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
 
-[diagramasusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
+
+[casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+[casosusodasmodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#casos-de-uso
+
+[casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
 [diagramasusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
 [diagramasusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-3
 [diagramasusodasmodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-4
