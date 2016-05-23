@@ -165,7 +165,7 @@
 [diagramaclasedas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
 [diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
 
-[diagramascasodeusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
+[diagramasusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
 [diagramasusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
 [diagramasusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-3
 [diagramasusodasmodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-4
