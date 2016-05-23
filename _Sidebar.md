@@ -109,23 +109,24 @@
 [diagramasusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagramas-de-Caso-de-Uso#modulo-10
 
 ## Documento DAS
-* [Introducción][homedas]
-   + [Próposito][propositodas]
-   + [Alcance][alcancedas]
-   + [Definiciones, Acrónimos y Abreviaciones][definicionesdas]
-   + [Referencias][referenciadas]
-   + [Resumen][resumendas]
-* [Representacion Arquitectónica][representacionarquitectonica]
+* [Representación Arquitectónica][representacionarquitectonica]
 * [Metas de la Arquitectura y Restricciones][metasarquitectura]
 * [Vista Lógica][vistalogicadas]
 * [Vista Caso de Uso][vistacasosdeusodas]
 * [Vista de Implementación][vistaimplementaciondas]
 * [Vista de de Seguridad][vistaseguridaddas]
-* [Calidad][vistacasosdeusodas]
+* [Calidad][calidad]
+* [Diagrama-ER][diagramaerdas]
+* [Diagrama de Clases][diagramaclasedas]
+* [Diagrama de Secuencia][diagramasecuenciadas]
 
 [representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
-[alcance]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#alcance
-[definiciones]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#definiciones-acr%C3%B3nimos-y-abreviaciones
-[referencia]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#referencias
-[resumen]:https://github.com/TANGERINE00/Tangerine01/wiki/TANGERINE/Introducci%C3%B3n#resumen
+[vistalogicadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-L%C3%B3gica
+[vistacasodeusodas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
+[vistaimplementaciondas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Implementaci%C3%B3n
+[vistaseguridaddas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad
+[calidad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad
+[diagramaerdas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER
+[diagramaclasedas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
+[diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
