@@ -3,6 +3,10 @@
 
 # Diagramas de Caso de Uso
 
+##Modulo 4
+###Gestión de compañías
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9F.jpg) ](http://imgur.com/182lZ9F.jpg) 
+
 ##Modulo 7
 ###Gestión de Proyecto
 [ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/bHu78mP.png) ](http://imgur.com/bHu78mP.png) 
