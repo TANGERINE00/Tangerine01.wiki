@@ -24,4 +24,4 @@
 
 ##Modulo 9
 ##Gestión de Pagos
-![http://imgur.com/08SubAt](http://imgur.com/08SubAt)
+![http://i.imgur.com/08SubAt.png](http://i.imgur.com/08SubAt.png)
