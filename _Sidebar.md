@@ -128,7 +128,7 @@
 * [Calidad][calidad]
 * [Diagrama-ER][diagramaerdas]
 * [Diagrama de Clases][diagramaclasedas]
-   + [MODULO 1][diagramasclasemodulo1]
+   + [MODULO 1][diagramaclasemodulo1]
    + [MODULO 2][diagramaclasemodulo2]
    + [MODULO 3][diagramaclasemodulo3]
    + [MODULO 4][diagramaclasemodulo4]
