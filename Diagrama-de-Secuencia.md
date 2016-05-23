@@ -21,7 +21,7 @@ Control de Roles
 
 ##Modulo 8
 Agregar Factura
-[ ![Diagrama de Secuencia - Agregar Factura] (http://imgur.com/ExcyNSD.jpg) ](http://imgur.com/ExcyNSD.jpg)
+[ ![Diagrama de Secuencia - Agregar Factura] (http://imgur.com/ExcyNSD.png) ](http://imgur.com/ExcyNSD.png)
 
 Modificar Factura
 [ ![Diagrama de Secuencia - Modificar Factura] (http://imgur.com/hWjbGFa.jpg) ](http://imgur.com/hWjbGFa.jpg)
