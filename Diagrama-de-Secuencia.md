@@ -22,7 +22,7 @@ Consult Company
 
 
 Consult Last Company-id
-[ ![Diagrama de Secuencia - Consult Last Company-id]  (http://i.imgur.com/N753FpX.png?1) ](http://i.imgur.com/N753FpX.png?1)
+[ ![Diagrama de Secuencia - Consult Last Company-id] (http://i.imgur.com/N753FpX.png?1)](http://i.imgur.com/N753FpX.png?1)
 
 
 Delete Company
