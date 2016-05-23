@@ -24,4 +24,4 @@
 
 ##Modulo 9
 ##Gestión de Pagos
-[ ![Diagrama de Caso de Uso Modulo 9](http://imgur.com/08SubAt) ](http://imgur.com/08SubAt)
+![http://imgur.com/08SubAt](http://imgur.com/08SubAt)
