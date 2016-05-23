@@ -6,7 +6,7 @@ El propósito de este wiki es informar y documentar las funcionalidades, requisi
 ###Alcance
 ====
 
-El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un sistema que pretende automatizar toda la gestión de clientes de cualquier compañía de desarrollo de software customizado. El sistema se encargara gestionar todo lo que tenga que ver con propuestas, proyectos, facturas, pagos, leads y todo lo que involucre el desarrollo del producto.
+El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un sistema que pretende automatizar toda la gestión de clientes de cualquier compañía de desarrollo de software personalizado. El sistema se encargara gestionar todo lo que tenga que ver con propuestas, proyectos, facturas, pagos, leads y todo lo que involucre el desarrollo del producto.
 
 
 
@@ -23,11 +23,11 @@ El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un 
 
 **Factura:** Una impresión de la cantidad de dinero que debe pagar el cliente de cierta empresa dependiendo del avance del proyecto
 
-**ERS(Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
+**ERS (Especificación de Requisitos de Software):** Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
 
 **Proyecto:** Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
 
-**Minuta:** Apuntación que por escrito se hace de algo para tenerlo presente.
+**Minuta:** Registro escrito que se realiza de información que es importante tener presente. Sea resultado de una reunión o un acuerdo.
 
 **Caso de uso:** Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
 
