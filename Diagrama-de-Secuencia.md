@@ -1,5 +1,7 @@
 #Diagrama de Secuencia
+##Modulo 4
 
+[ ![Diagrama de Secuencia - Add Company]  (http://imgur.com/RQMGINt) ](http://imgur.com/RQMGINt)
 ##Modulo 2
 Registrar Usuario
 [ ![Diagrama de Secuencia - Registrar Usuario] (http://i.imgur.com/1VCL7Zm.png?1) ](http://i.imgur.com/1VCL7Zm.png?1)
