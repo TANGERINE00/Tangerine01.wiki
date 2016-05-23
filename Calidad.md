@@ -6,7 +6,7 @@ La aplicación garantizará que los usuarios tendrán una eficiencia de un 98% a
 
 La arquitectura de desarrollo planteada para el sistema fue de N capas, brindando así mas seguridad.
 
-El sistema tiene implementadas medidas de seguridad que lo protegen contra ataques comunes al mismo. Encriptatacíon de datos, limitaciones de escritura en campos de texto, injección de codigo html, sql, etc; son algunas de las medidas de seguridad. 
+El sistema tiene implementadas medidas de seguridad que lo protegen contra ataques comunes al mismo. Encriptacíon de datos, limitaciones de escritura en campos de texto, injección de codigo html, sql, etc; son algunas de las medidas de seguridad. 
 
 ## Robustez
 
