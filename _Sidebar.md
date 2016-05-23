@@ -162,7 +162,7 @@
 [casosusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-9
 [casosusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-10
 
-[diagramasclasemodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-1
+[diagramasclasemodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
 [diagramasclasemodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-2
 [diagramasclasemodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-3
 [diagramasclasemodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-4
