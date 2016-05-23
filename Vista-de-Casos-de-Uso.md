@@ -21,3 +21,7 @@
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
 [ ![Diagrama de Caso de Uso Modulo 8](http://imgur.com/lTBM6cv.png) ](http://imgur.com/lTBM6cv.png)
+
+##Modulo 9
+##Gestión de Pagos
+[ ![Diagrama de Caso de Uso Modulo 9](http://imgur.com/08SubAt) ](http://imgur.com/08SubAt)
