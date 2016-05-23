@@ -112,7 +112,7 @@
 * [Representación Arquitectónica][representacionarquitectonica]
 * [Metas de la Arquitectura y Restricciones][metasarquitectura]
 * [Vista Lógica][vistalogicadas]
-* [Vista Caso de Uso][vistacasosdeusodas]
+* [Vista de Casos de Uso][vistacasosdeusodas]
 * [Vista de Implementación][vistaimplementaciondas]
 * [Vista de de Seguridad][vistaseguridaddas]
 * [Calidad][calidad]
