@@ -11,3 +11,6 @@ Cambiar Rol
 Control de Roles
 
 [ ![Diagrama de Secuencia - Control de Roles] (http://i.imgur.com/tTjOQaW.png?1) ](http://i.imgur.com/tTjOQaW.png?1)
+
+##Modulo 7
+[ ![Diagrama de Secuencia - Agregar Proyecto] (http://i.imgur.com/ZFu66v1.jpg) ](http://i.imgur.com/ZFu66v1.jpg)
