@@ -19,6 +19,12 @@ Control de Roles
 
 [ ![Diagrama de Secuencia - Calcular Pago] (http://i.imgur.com/KsfH9WY.jpg) ](http://i.imgur.com/KsfH9WY.jpg)
 
-[ ![Diagrama de Secuencia - Calcular Pago Mensual] (http://i.imgur.com/lVPHV7M.jpg) ](http://i.imgur.com/lVPHV7M.jpg)
+##Modulo 8
+Agregar Factura
+[ ![Diagrama de Secuencia - Agregar Factura] (http://imgur.com/ExcyNSD.jpg) ](http://imgur.com/ExcyNSD.jpg)
 
-[ ![Diagrama de Secuencia - Consultar acuerdo Pago mensual] (http://i.imgur.com/IHWAcGN.jpg) ](http://i.imgur.com/IHWAcGN.jpg)
+Modificar Factura
+[ ![Diagrama de Secuencia - Modificar Factura] (http://imgur.com/hWjbGFa.jpg) ](http://imgur.com/hWjbGFa.jpg)
+
+Anular Factura
+[ ![Diagrama de Secuencia - Anular Factura] (http://imgur.com/SfcE9DF.jpg) ](http://imgur.com/SfcE9DF.jpg)
