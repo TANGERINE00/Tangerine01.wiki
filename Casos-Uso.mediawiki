@@ -837,6 +837,55 @@ No existen extensiones para este caso de uso.
 |-
 |}
 ==Modulo 5==
+=== Módulo para la gestión de contactos. ===
+Este módulo se encarga de la gestión de contactos de compañías y clientes potenciales
+
+{|
+!Caso de Uso
+|TGE_CU_5_1 Crear Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa a la que se va a agregar el contacto.
+
+|-
+!Condición Final de Éxito
+|El contacto se crea y se guarda. 
+|-
+!Condición Final de Fallo
+|No se crea el nuevo contacto
+|-
+!Actor Primario
+|
+*Administrador
+*Usuario
+|-
+!Disparador 
+|Seleccionar el botón Nuevo Contacto en la ventana de Consultar Contacto
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra los campos a llenar.
+# El usuario introduce los valores y presiona el botón Agregar.
+# El sistema valida los datos introducidos.
+# El sistema muestra un mensaje de confirmación.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario presiona el botón Cancelar. El caso de uso termina.
+3-A. El usuario no introduce un campo obligatorio.
+:A1. Se despliega un mensaje de error.
+:A2. Vuelve al paso 2.
+3-B. El usuario introduce un valor incorrecto
+:B1. Se despliega un mensaje de error.
+:B2. Vuelve al paso 2.
+
+|-
+|}
+
 ==Modulo 6==
 === Módulo para la gestión de propuestas por compañías. ===
 Este módulo se encarga de la gestión de propuestas por compañías
@@ -1887,137 +1936,6 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |}
 
 ==Modulo 9==
-=== Módulo de Pago de Facturas  ===
-Este módulo se encargará del registro de los pagos de cada una de las facturas asociadas al proyecto que se le ofrece a una compañia. 
-
-
-{|
-!Caso de Uso
-|TGE_CU_9_1 Seleccionar Factura.
-
-|-
-!Precondición
-|
-*Conexión de red.
-*Ingreso a la sección de pago.
-*Seleccionar una empresa.
-
-|-
-!Condición Final de Éxito
-|Consulta en el sistema que permita ver los datos correspondientes a la factura de un proyecto.
-|-
-!Condición Final de Fallo
-|Imposible conectar con la Base de Datos.
-|-
-!Actor Primario
-|
-*Gerente.
-*Administrador.
-
-|-
-!Disparador 
-|Seleccionar la opción “Cargar Pago” y seleccionar una compañia.
-
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario selecciona la opción “Cargar Pago” y seleccionar una compañia.
-#El sistema despliega una nueva pantalla que muestra todas las facturas sin pagar de una empresa.
-#El usuario selecciona una fatura.
-
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1-A. La compañia seleccionada no posee facturas pendientes por pagar.
-A1. El sistema muestra un mensaje de que no hay facturas pendientes por pagar.
-
-|-
-|}
-
-
-{|
-!Caso de Uso
-|TGE_CU_9_2 Registrar pago de factura.
-
-|-
-!Precondición
-|
-*Conexión de red.
-*Ingreso a la sección de pago.
-*Seleccionar una empresa.
-*Seleccionar una factura.
-
-|-
-!Condición Final de Éxito
-|Registro en el sistema del pago de la factura.
-|-
-!Condición Final de Fallo
-|No se registra el pago de la factura en el sistema.
-|-
-!Actor Primario
-|
-*Gerente.
-*Administrador.
-
-|-
-!Disparador 
-|Seleccionar la opción “Cargar Pago”.
-
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario selecciona la opción “Cargar Pago” y seleccionar una compañia.
-#El sistema despliega una nueva pantalla que muestra todas las facturas sin pagar de una empresa.
-#El usuario selecciona una fatura.
-#El usuario selecciona la forma de pago e introduce un código de aprobación.
-#El sistema cambia el estatus de la factura a "pagado".
-
-|}
-
-
-
-{|
-!Caso de Uso
-|TGE_CU_9_3 Consultar pago.
-
-|-
-!Precondición
-|
-*Conexión de red.
-*Ingreso a la sección de pago.
-*Seleccionar una empresa.
-
-|-
-!Condición Final de Éxito
-|Consulta en el sistema que permita ver los datos correspondientes al pago de una factura de un proyecto.
-|-
-!Condición Final de Fallo
-|Imposible conectar con la Base de Datos.
-|-
-!Actor Primario
-|
-*Gerente.
-*Administrador.
-
-|-
-!Disparador 
-|Seleccionar la opción “Consultar Pago”.
-
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario selecciona la opción “Consultar Pago” y seleccionar una compañia.
-#El sistema despliega una nueva pantalla que muestra todos los pagos de una empresa.
-
-
-|}
-
-
 ==Módulo 10==
 === Módulo para la gestión de empleados (cargos, pagos, vacaciones) ===
 Este módulo se encargará de gestionar los empleados en cuanto a nómina.
