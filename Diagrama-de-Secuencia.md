@@ -102,4 +102,6 @@ Anular Factura
 
 ##Modulo 9
 Pagar factura
-[ ![Diagrama de Secuencia - Pagar factura] ( ) ]( )
+[ ![Diagrama de Secuencia - Pagar factura] (http://i.imgur.com/hqjk0gP.png ) ]( http://i.imgur.com/hqjk0gP.png)
+Cambiar Status a factura pagada
+![http://i.imgur.com/QSkIVmD.png](http://i.imgur.com/QSkIVmD.png)
