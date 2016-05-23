@@ -1,4 +1,4 @@
-###Próposito
+###Propósito
 ====
 
 El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software TANGERINE, la documentación esta realizada para ser leída por los desarrolladores del software TANGERINE y cualquiera que encuentre interés en esta herramienta. 
