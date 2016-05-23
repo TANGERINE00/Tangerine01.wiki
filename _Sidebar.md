@@ -162,13 +162,13 @@
 [casosusomodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-9
 [casosusomodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-10
 
-[diagramasclasemodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
-[diagramasclasemodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-2
-[diagramasclasemodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-3
-[diagramasclasemodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-4
-[diagramasclasemodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-5
-[diagramasclasemodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-6
-[diagramasclasemodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-7
-[diagramasclasemodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-8
-[diagramasclasemodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-9
-[diagramasclasemodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-10
+[diagramaclasemodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
+[diagramaclasemodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-2
+[diagramaclasemodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-3
+[diagramaclasemodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-4
+[diagramaclasemodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-5
+[diagramaclasemodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-6
+[diagramaclasemodulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-7
+[diagramaclasemodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-8
+[diagramaclasemodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-9
+[diagramaclasemodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-10
