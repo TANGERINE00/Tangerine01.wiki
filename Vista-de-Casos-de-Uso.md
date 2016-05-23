@@ -10,3 +10,7 @@
 [ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/8jQhPGM.png) ](http://imgur.com/8jQhPGM.png) 
 
 [ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/qu4jlPE.png) ](http://imgur.com/qu4jlPE.png) 
+
+##Modulo 8
+###Gestión de Facturas por Proyecto
+[ ![Diagrama de Caso de Uso Modulo 8](http://imgur.com/lTBM6cv.png) ](http://imgur.com/lTBM6cv.png)
