@@ -876,7 +876,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |-
 |colspan="2"|
 1-A. El usuario presiona el botón Cancelar. El caso de uso termina.
-3-A. El usuario no introduce un campo obligatorio.
+:3-A. El usuario no introduce un campo obligatorio.
 :A1. Se despliega un mensaje de error.
 :A2. Vuelve al paso 2.
 3-B. El usuario introduce un valor incorrecto
