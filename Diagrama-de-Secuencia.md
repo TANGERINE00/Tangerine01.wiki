@@ -22,7 +22,7 @@ Consult Company
 
 
 Consult Last Company-id
-[ ![Diagrama de Secuencia - Consult Last Company-id] (http://i.imgur.com/N753FpX.png?1)](http://i.imgur.com/N753FpX.png?1)
+[ ![Diagrama de Secuencia - Consult Last Company-id]  (http://i.imgur.com/N753FpX.png?1) ](http://i.imgur.com/N753FpX.png?1)
 
 
 Delete Company
@@ -61,3 +61,7 @@ Modificar Factura
 [ ![Diagrama de Secuencia - Modificar Factura] (http://imgur.com/hWjbGFa.png?1) ](http://imgur.com/hWjbGFa.png?1)
 Anular Factura
 [ ![Diagrama de Secuencia - Anular Factura] (http://imgur.com/SfcE9DF.png?1) ](http://imgur.com/SfcE9DF.png?1)
+
+##Modulo 9
+Pagar factura
+[ ![Diagrama de Secuencia - Pagar factura] ( ) ]( )
