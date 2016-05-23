@@ -126,6 +126,10 @@
 * [Vista de Implementación][vistaimplementaciondas]
 * [Vista de de Seguridad][vistaseguridaddas]
 * [Calidad][calidad]
+   + [Desempeño][desempeño]
+   + [Seguridad][robustez]
+   + [Robustez][robustez]
+   + [Estándares][estandares]
 * [Diagrama-ER][diagramaerdas]
 * [Diagrama de Clases][diagramaclasedas]
    + [MODULO 1][diagramaclasemodulo1]
@@ -193,3 +197,8 @@
 [diagramasecuenciamodulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-8
 [diagramasecuenciamodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-9
 [diagramasecuenciamodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-10
+
+[desempeño]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#desempeño
+[seguridad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#seguridad
+[robustez]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#robustez
+[estandares]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#estandares
