@@ -49,6 +49,35 @@ Control de Roles
 
 [ ![Diagrama de Secuencia - Control de Roles] (http://i.imgur.com/tTjOQaW.png?1) ](http://i.imgur.com/tTjOQaW.png?1)
 
+
+
+##Modulo 3
+
+Listar cliente potencial
+[ ![Diagrama de Secuencia - Listar Lead]  (http://i.imgur.com/wXAa0WX.png) ](http://i.imgur.com/wXAa0WX.png)
+
+
+Agregar cliente potencial
+[ ![Diagrama de Secuencia - Agregar lead]  (http://i.imgur.com/tRLKB8M.png) ](http://i.imgur.com/tRLKB8M.png)
+
+
+Consultar cliente potencial
+[ ![Diagrama de Secuencia - Consultar Lead]  (http://i.imgur.com/evLQVlK.png) ](http://i.imgur.com/evLQVlK.png)
+
+
+Eliminar cliente potencial
+[ ![Diagrama de Secuencia - Eliminar Lead]  (http://i.imgur.com/4bIOHHP.png) ](http://i.imgur.com/4bIOHHP.png)
+
+
+Modificar cliente potencial
+[ ![Diagrama de Secuencia - Modificar Lead]  (http://i.imgur.com/wMz4COs.png) ](http://i.imgur.com/wMz4COs.png)
+
+
+Promover cliente potencial
+[ ![Diagrama de Secuencia - Promover Lead]  (http://i.imgur.com/PXsZeZ6.png) ](http://i.imgur.com/PXsZeZ6.png)
+
+
+
 ##Modulo 7
 
 Agregar Proyecto
