@@ -1,7 +1,10 @@
 # Casos de Uso
 
-
 # Diagramas de Caso de Uso
+
+##Modulo 2
+###Usuarios y Roles
+[ ![Diagrama de Caso de Uso Modulo 2] (http://i.imgur.com/WKWsDWV.png?1) ](http://i.imgur.com/WKWsDWV.png?1)
 
 ##Modulo 4
 ###Gestión de compañías
