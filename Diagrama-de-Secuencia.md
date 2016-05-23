@@ -14,3 +14,5 @@ Control de Roles
 
 ##Modulo 7
 [ ![Diagrama de Secuencia - Agregar Proyecto] (http://i.imgur.com/ZFu66v1.jpg) ](http://i.imgur.com/ZFu66v1.jpg)
+
+[ ![Diagrama de Secuencia - Calcular Pago] (http://i.imgur.com/KsfH9WY.jpg) ](http://i.imgur.com/KsfH9WY.jpg)
