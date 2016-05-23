@@ -50,10 +50,48 @@ Control de Roles
 [ ![Diagrama de Secuencia - Control de Roles] (http://i.imgur.com/tTjOQaW.png?1) ](http://i.imgur.com/tTjOQaW.png?1)
 
 ##Modulo 7
+
+Agregar Proyecto
 [ ![Diagrama de Secuencia - Agregar Proyecto] (http://i.imgur.com/ZFu66v1.jpg) ](http://i.imgur.com/ZFu66v1.jpg)
 
+Calcular Pago
 [ ![Diagrama de Secuencia - Calcular Pago] (http://i.imgur.com/KsfH9WY.jpg) ](http://i.imgur.com/KsfH9WY.jpg)
 
+Calcular Pago Mensual
+[ ![Diagrama de Secuencia - Calcular Pago Mensual] (http://i.imgur.com/IHWAcGN.jpg) ](http://i.imgur.com/IHWAcGN.jpg)
+
+Consultar Propuestas Aprobadas
+[ ![Diagrama de Secuencia - Consultar Propuestas Aprobadas] (http://i.imgur.com/k3gYiaM.jpg) ](http://i.imgur.com/k3gYiaM.jpg)
+
+Consultar Propuestas por Id
+[ ![Diagrama de Secuencia - Consultar Propuestas por Id] (http://i.imgur.com/Z8B2nEp.jpg) ](http://i.imgur.com/Z8B2nEp.jpg)
+
+Consultar Propuestas Aprobadas
+[ ![Diagrama de Secuencia - Consultar Propuestas Aprobadas] (http://i.imgur.com/k3gYiaM.jpg) ](http://i.imgur.com/k3gYiaM.jpg)
+
+Consultar  Proyectos
+[ ![Diagrama de Secuencia - Consultar  Proyectos] (http://i.imgur.com/v2KwaJQ.jpg) ](http://i.imgur.com/v2KwaJQ.jpg)
+
+Obtener lista empleados
+[ ![Diagrama de Secuencia -Obtener lista empleados ] (http://i.imgur.com/z4y4xTL.jpg) ](http://i.imgur.com/z4y4xTL.jpg)
+
+Consultar  Proyectos de un gerente
+[ ![Diagrama de Secuencia - Consultar  Proyectos de un gerente] (hhttp://i.imgur.com/vLQwZ7j.jpg) ](http://i.imgur.com/vLQwZ7j.jpg)
+
+Consultar  Proyectos de un Trabajador
+[ ![Diagrama de Secuencia - Consultar  Proyectos de un Trabajador] (http://i.imgur.com/SGOq8fo.jpg) ](http://i.imgur.com/SGOq8fo.jpg)
+
+Generar codigo proyecto
+[ ![Diagrama de Secuencia - Generar codigo proyecto] (http://i.imgur.com/D4Hf61v.jpg) ](http://i.imgur.com/D4Hf61v.jpg)
+
+Modificar Poyecto
+[ ![Diagrama de Secuencia - Modificar Poyecto] (http://i.imgur.com/p6rpKhl.jpg) ](http://i.imgur.com/p6rpKhl.jpg)
+
+Obtener id contacto y empleados
+[ ![Diagrama de Secuencia - Obtener id contacto y empleados] (http://i.imgur.com/PNCJl3t.jpg) ](http://i.imgur.com/PNCJl3t.jpg)
+
+Consultar  Proyecto
+[ ![Diagrama de Secuencia - Consultar  Proyecto] (http://i.imgur.com/SwE3JX3.jpg) ](http://i.imgur.com/SwE3JX3.jpg)
 ##Modulo 8
 Agregar Factura
 [ ![Diagrama de Secuencia - Agregar Factura] (http://imgur.com/ExcyNSD.png?1) ](http://imgur.com/ExcyNSD.png?1)
