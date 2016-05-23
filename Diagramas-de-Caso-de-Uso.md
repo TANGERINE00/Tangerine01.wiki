@@ -10,7 +10,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 3
 ###Gestión de Clientes Potenciales (leads)
-[ ![Diagrama de Caso de Uso Modulo 3](http://i.imgur.com/2hI1keE.png) ](http://i.imgur.com/2hI1keE.png) 
+[ ![Diagrama de Caso de Uso Modulo 3](http://i.imgur.com/C70YthE.png) ](http://i.imgur.com/C70YthE.png) 
 
 ##Modulo 4
 ###Gestión de compañías
