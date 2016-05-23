@@ -123,7 +123,7 @@
 [representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
 [vistalogicadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-L%C3%B3gica
-[vistacasodeusodas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
+[vistacasosdeusodas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
 [vistaimplementaciondas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Implementaci%C3%B3n
 [vistaseguridaddas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad
 [calidad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad
