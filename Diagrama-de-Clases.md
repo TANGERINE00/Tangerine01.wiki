@@ -10,4 +10,5 @@
 ##Modulo 7
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
+[ ![Diagrama de Clases Modulo 8](http://imgur.com/4BZFCOb.jpg) ](http://imgur.com/4BZFCOb.jpg) 
 ##Modulo 9
