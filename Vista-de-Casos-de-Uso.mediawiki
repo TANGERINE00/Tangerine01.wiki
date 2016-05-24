@@ -1,8 +1,8 @@
-# Casos de Uso
-##Modulo 1
-##Modulo 2
-##Modulo 3
-##Modulo 4
+== Casos de Uso
+==Modulo 1==
+==Modulo 2==
+==Modulo 3==
+==Modulo 4==
 ==Modulo 5==
 === Módulo para la gestión de contactos. ===
 Este módulo se encarga de la gestión de contactos de compañías y clientes potenciales
@@ -71,7 +71,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 ##Modulo 4
 ###Gestión de compañías
-[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9)  ] (http://imgur.com/182lZ9)
 
 ##Modulo 5
 ###Gestión de contactos
