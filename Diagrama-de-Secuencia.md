@@ -1,4 +1,8 @@
 #Diagrama de Secuencia
+
+##Modulo 1
+[ ![Diagrama de Secuencia - Iniciar Sesion] (http://i.imgur.com/c1wfJ0l.png?1) ](http://i.imgur.com/c1wfJ0l.png?1)
+
 ##Modulo 4
 
 Add Company
