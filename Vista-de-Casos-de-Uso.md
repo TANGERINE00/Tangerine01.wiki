@@ -4,8 +4,7 @@
 ##Modulo 3
 ##Modulo 4
 ##Modulo 5
-=== Módulo para la gestión de contactos. ===
-Este módulo se encarga de la gestión de contactos de compañías y clientes potenciales
+
 
 {|
 !Caso de Uso
