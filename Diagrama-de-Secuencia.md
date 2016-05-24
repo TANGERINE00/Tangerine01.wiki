@@ -157,3 +157,16 @@ Pagar factura
 [ ![Diagrama de Secuencia - Pagar factura] (http://i.imgur.com/hqjk0gP.png ) ]( http://i.imgur.com/hqjk0gP.png)
 Cambiar Status a factura pagada
 ![http://i.imgur.com/QSkIVmD.png](http://i.imgur.com/QSkIVmD.png)
+
+##Modulo 10
+Diagrama de Secuencia - Consultar empleados
+[ ![Diagrama de Secuencia - Consultar empleados] (http://i.imgur.com/CAsgzei.png?1) ](http://i.imgur.com/CAsgzei.png?1)
+
+Diagrama de Secuencia - Agregar empleado
+[ ![Diagrama de Secuencia - Agregar empleado] (http://i.imgur.com/7MiZQdn.png?1) ](http://i.imgur.com/7MiZQdn.png?1)
+
+Diagrama de Secuencia - Cambiar estatus empleado
+[ ![Diagrama de Secuencia - Cambiar estatus empleado] (http://i.imgur.com/CcVn127.png?1) ](http://i.imgur.com/CcVn127.png?1)
+
+
+
