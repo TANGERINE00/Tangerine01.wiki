@@ -11,5 +11,6 @@
 * [Vista de Seguridad](https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad)
 * [Calidad](https://github.com/TANGERINE00/Tangerine01/wiki/Calidad)
 * [Diagrama-ER](https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER)
+* [Diagramas de Casos de Uso](https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Casos-de-Uso)
 * [Diagrama de Clases](https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases)
 * [Diagrama de Secuencia](https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia)
