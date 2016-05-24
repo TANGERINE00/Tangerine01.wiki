@@ -72,3 +72,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 ##Modulo 4
 ###Gestión de compañías
 [ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9
+
+##Modulo 5
+###Gestión de contactos
+[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png) 
