@@ -53,7 +53,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 |-
 |}
-##Modulo 6
-##Modulo 7
-##Modulo 8
-##Modulo 9
+==Modulo 6==
+==Modulo 7==
+==Modulo 8==
+==Modulo 9==
