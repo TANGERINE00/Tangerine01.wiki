@@ -3,7 +3,7 @@
 ##Modulo 2
 ##Modulo 3
 ##Modulo 4
-==Modulo 5==
+##Modulo 5
 === Módulo para la gestión de contactos. ===
 Este módulo se encarga de la gestión de contactos de compañías y clientes potenciales
 
@@ -71,20 +71,4 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 ##Modulo 4
 ###Gestión de compañías
-[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9F.jpg) ](http://imgur.com/182lZ9F.jpg) 
-
-##Modulo 7
-###Gestión de Proyecto
-[ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/bHu78mP.png) ](http://imgur.com/bHu78mP.png) 
-
-[ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/8jQhPGM.png) ](http://imgur.com/8jQhPGM.png) 
-
-[ ![Diagrama de Caso de Uso Modulo 7](http://imgur.com/qu4jlPE.png) ](http://imgur.com/qu4jlPE.png) 
-
-##Modulo 8
-###Gestión de Facturas por Proyecto
-[ ![Diagrama de Caso de Uso Modulo 8](http://imgur.com/lTBM6cv.png) ](http://imgur.com/lTBM6cv.png)
-
-##Modulo 9
-##Gestión de Pagos
-![http://i.imgur.com/08SubAt.png](http://i.imgur.com/08SubAt.png)
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9
