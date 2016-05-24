@@ -16,6 +16,10 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 ###Gestión de compañías
 [ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9F.jpg) ](http://imgur.com/182lZ9F.jpg) 
 
+##Modulo 5
+###Gestión de contactos
+[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png) 
+
 ##Modulo 6
 ###Gestión de Propuestas por Compañias.
 [ ![Diagrama de Caso de Uso Modulo 6](http://i.imgur.com/xMrv1zf.png =300x) ](http://i.imgur.com/xMrv1zf.png) 
