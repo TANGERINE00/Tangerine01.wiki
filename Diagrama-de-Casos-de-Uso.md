@@ -1,0 +1,19 @@
+# Diagramas de Caso de Uso
+
+##Modulo 2
+###Usuarios y Roles
+[ ![Diagrama de Caso de Uso Modulo 2] (http://i.imgur.com/WKWsDWV.png?1) ](http://i.imgur.com/WKWsDWV.png?1)
+
+##Modulo 3
+###Clientes Potenciales 
+[ ![Diagrama de Caso de Uso Modulo 3] (http://i.imgur.com/C70YthE.png) ](http://i.imgur.com/C70YthE.png)
+
+
+
+##Modulo 4
+###Gestión de compañías
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9
+
+##Modulo 5
+###Gestión de contactos
+[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png) 
