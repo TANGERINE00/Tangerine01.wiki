@@ -8,6 +8,8 @@
 ###Gestión de compañías
 [ ![Diagrama de Clases Modulo 4](http://imgur.com/ebWEq81.jpg) ](http://imgur.com/ebWEq81.jpg) 
 ##Modulo 5
+###Gestión de contactos
+[ ![Diagrama de Clases Modulo 5](http://i.imgur.com/i8NzaQg.png) ](http://i.imgur.com/i8NzaQg.png) 
 ##Modulo 6
 ##Modulo 7
 ##Modulo 8
