@@ -3,8 +3,6 @@
 ==Modulo 2==
 ==Modulo 3==
 ==Modulo 4==
-
-==Modulo 4==
 Este módulo se encarga de la gestión de las compañías.
 
 {|
