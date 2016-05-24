@@ -3,6 +3,169 @@
 ==Modulo 2==
 ==Modulo 3==
 ==Modulo 4==
+
+==Modulo 4==
+Este módulo se encarga de la gestión de las compañías.
+
+{|
+!Caso de Uso
+|TGE_CU_4_1 Crear Compañía
+|-
+!Precondición
+|*Conexión de red.
+*Inicio de sesión en el sistema.
+|-
+!Condición Final de Éxito
+|Registro de la compañía en la base de datos.	
+|-
+!Condición Final de Fallo
+|No se registra la compañía.
+|-
+!Actor Primario
+|
+*Administrador, Gerente.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Compañías” → ”Registrar Compañía”. 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Gestión de Compañías”→”Registrar Compañía”. 
+#El sistema despliega un formulario para el ingreso de datos de la compañía.
+#El usuario ingresa exitosamente datos válidos de la compañía a crear.
+#El sistema registra exitosamente la compañía.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A El usuario ingresa campos con formatos no adecuados.
+A1. El sistema no registra la compañía.
+A2. El sistema notifica al usuario de los errores.
+A3. Vuelve al paso 2.
+3-B El usuario no ingresa campos que son obligatorios.
+B1.El sistema no registra la compañía.
+B2. El sistema notifica al usuario de los errores.
+B3. Vuelve al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_4_2 Modificar Compañia
+|-
+!Precondición
+|*Conexión de red.
+*La compañía a modificar debe estar registrada en el sistema.
+
+|-
+
+!Condición Final de Éxito
+|Registro de los nuevos datos de la compañía en la base de datos.
+|-
+!Condición Final de Fallo
+|No se modifican los datos de la compañía.
+|-
+!Actor Primario
+|*Usuario
+*Administrador, Gerente.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Compañías”→”Consultar Compañías”→”Modificar”. 
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Gestión de Compañías”→”Consultar Compañías”→”Modificar”.
+#El sistema despliega un formulario con los datos de la compañía.
+#El usuario ingresa exitosamente datos válidos de la compañía a modificar.
+#El sistema modifica los datos de la compañía exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A El usuario ingresa campos con formatos no adecuados.
+A1. El sistema no registra la compañía.
+A2. El sistema notifica al usuario de los errores.
+A3. Vuelve al paso 2.
+3-B El usuario no ingresa campos que son obligatorios.
+B1. El sistema no registra la compañía.
+B2. El sistema notifica al usuario de los errores.
+B3. Vuelve al paso 2.
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_4_3 Consultar Compañías 
+|-
+!Precondición
+|*Conexión de red. 
+*La compañía a consultar debe estar registrada en el sistema.
+|-
+!Condición Final de Éxito
+|Visualización de la/las compañía/s y/o su información detallada.
+|-
+!Condición Final de Fallo
+|No se muestran los datos de la compañía ó no se observan las compañias.
+|-
+!Actor Primario
+|
+*Administrador, Gerente, Director, Programador.
+|-
+!Disparador 
+|Seleccionar la opción “Gestión de Compañías”→”Consultar Compañías”→”Información”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Gestión de Compañías”→”Consultar Compañías”→”Información”.
+#El sistema despliega un formulario con los datos de la compañía.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_4_4 Habilitar/Inhabilitar Compañia
+|-
+!Precondición
+|*Conexión de red. 
+*La compañía a habilitar/inhabilitar debe estar registrada en el sistema.  
+|-
+!Condición Final de Éxito
+|Cambio de status de la compañía seleccionada. 
+|-
+!Condición Final de Fallo
+|No se modifica el estado de la compañía.
+|-
+!Actor Primario
+|
+*Administrador, Gerente.
+|-
+!Disparador 
+| Seleccionar la opción “Gestión de Compañías”→”Consultar Compañías”→”Habilitar/Inhabilitar”.
+
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Gestión de Compañías”→”Consultar Compañías”→”Habilitar/Inhabilitar”..
+#El sistema realiza la habilitación/inhabilitación exitosa.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+No existen extensiones para este caso de uso.
+|-
+|}
+
 ==Modulo 5==
 === Módulo para la gestión de contactos. ===
 Este módulo se encarga de la gestión de contactos de compañías y clientes potenciales
