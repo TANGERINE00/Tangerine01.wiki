@@ -38,13 +38,13 @@ Este módulo se encarga de la gestión de las compañías.
 |-
 |colspan="2"|
 3-A El usuario ingresa campos con formatos no adecuados.
-A1. El sistema no registra la compañía.
-A2. El sistema notifica al usuario de los errores.
-A3. Vuelve al paso 2.
+:A1. El sistema no registra la compañía.
+:A2. El sistema notifica al usuario de los errores.
+:A3. Vuelve al paso 2.
 3-B El usuario no ingresa campos que son obligatorios.
-B1.El sistema no registra la compañía.
-B2. El sistema notifica al usuario de los errores.
-B3. Vuelve al paso 2.
+:B1. El sistema no registra la compañía.
+:B2. El sistema notifica al usuario de los errores.
+:B3. Vuelve al paso 2.
 
 |-
 |}
@@ -85,13 +85,13 @@ B3. Vuelve al paso 2.
 |-
 |colspan="2"|
 3-A El usuario ingresa campos con formatos no adecuados.
-A1. El sistema no registra la compañía.
-A2. El sistema notifica al usuario de los errores.
-A3. Vuelve al paso 2.
+:A1. El sistema no registra la compañía.
+:A2. El sistema notifica al usuario de los errores.
+:A3. Vuelve al paso 2.
 3-B El usuario no ingresa campos que son obligatorios.
-B1. El sistema no registra la compañía.
-B2. El sistema notifica al usuario de los errores.
-B3. Vuelve al paso 2.
+:B1. El sistema no registra la compañía.
+:B2. El sistema notifica al usuario de los errores.
+:B3. Vuelve al paso 2.
 |-
 |}
 
