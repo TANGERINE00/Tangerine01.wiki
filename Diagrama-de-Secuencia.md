@@ -76,7 +76,22 @@ Modificar cliente potencial
 Promover cliente potencial
 [ ![Diagrama de Secuencia - Promover Lead]  (http://i.imgur.com/PXsZeZ6.png) ](http://i.imgur.com/PXsZeZ6.png)
 
+##Modulo 5
 
+Agregar Contacto
+[ ![Diagrama de Secuencia - Agregar Contacto]  (http://i.imgur.com/XP9yfUH.png1) ](http://i.imgur.com/XP9yfUH.png?1)
+
+
+Modificar Contacto
+[ ![Diagrama de Secuencia - Modificar Contacto]  (http://i.imgur.com/LNUHqJF.jpg?1) ](http://i.imgur.com/LNUHqJF.jpg?1)
+
+
+Consultar Contacto
+[ ![Diagrama de Secuencia - Consultar Contacto]  (http://i.imgur.com/yfbP2tL.png?1) ](http://i.imgur.com/yfbP2tL.png?1)
+
+
+Eliminar Contacto
+[ ![Diagrama de Secuencia - Eliminar Contacto]  (http://i.imgur.com/MTFs6nu.png?1) ](http://i.imgur.com/MTFs6nu.png?1)
 
 ##Modulo 7
 
