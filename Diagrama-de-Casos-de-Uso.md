@@ -12,7 +12,7 @@
 
 ##Modulo 4
 ###Gestión de compañías
-[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9)
+[ ![Diagrama de Caso de Uso Modulo 4](http://imgur.com/182lZ9)  ] (http://imgur.com/182lZ9)
 
 ##Modulo 5
 ###Gestión de contactos
