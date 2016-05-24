@@ -127,7 +127,7 @@
 * [Diagramas de Casos de Uso][vistacasosdeusodas]
    + [MODULO 1][diagramasusodasmodulo1]
    + [MODULO 2][diagramasusodasmodulo2]
-   + [MODULO 3][diagramasusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-3-1
+   + [MODULO 3][diagramasusodasmodulo3]
    + [MODULO 4][diagramasusodasmodulo4]
    + [MODULO 5][diagramasusodasmodulo5]
    + [MODULO 6][diagramasusodasmodulo6]
@@ -191,7 +191,7 @@
 
 [diagramasusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso
 [diagramasusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
-[diagramasusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-3
+[diagramasusodasmodulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-3-1
 [diagramasusodasmodulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-4
 [diagramasusodasmodulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-5
 [diagramasusodasmodulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-6
