@@ -1,8 +1,9 @@
 
 ==Modulo 1==
+Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 {|
 !Caso de Uso
-|TGE_CU_1_1_1 Inicio de sesión
+|TGE_CU_1_1 Inicio de sesión
 |-
 !Precondición
 |Conexión de red
@@ -34,6 +35,151 @@
 
 |-
 |}
+
+{|
+!Caso de Uso
+|TGE_CU_1_2 Verificar Usuario.
+|-
+!Precondición
+|Obtención de “Usuario” y “Contraseña” introducidos por el usuario.
+|-
+!Condición Final de Éxito
+|Usuario verificado.
+|-
+!Condición Final de Fallo
+|El usuario no es verificado en el sistema.
+|-
+!Actor Primario
+|
+*Sistema.
+|-
+!Disparador 
+|El sistema recibe el “Usuario” y “Contraseña” de un usuario determinado.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El sistema recibe el Usuario y Contraseña de un usuario del sistema.
+#2. El sistema verifica que el usuario existe.
+#3. El sistema verifica que la contraseña corresponde al usuario. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El Usuario no existe en el sistema o el Password recibido es incorrecto.
+:A1. El sistema no autoriza el ingreso del usuario al sistema. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_1_3 Recuperación de Contraseña.
+|-
+!Precondición
+|Conexión de Red.
+|Usuario registrado en el sistema.
+|-
+!Condición Final de Éxito
+|El usuario obtiene una nueva Contraseña.
+|-
+!Condición Final de Fallo
+|El usuario no logra obtener una nueva contraseña.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Seleccionar opción "Recuperar Contraseña"
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción “Recuperar contraseña”.
+#2. El sistema despliega un formulario donde debe introducir su “Correo” y "Usuario".
+#3. El usuario presiona la opción “Enviar”.
+#4. El sistema envía un correo al Usuario con la nueva contraseña generada.
+#5. El sistema despliega nuevamente la el formulario de “Inicio de Sesión”. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no introduce su nombre de Usuario
+:A1. El sistema muestra un mensaje informativo “Los datos introducidos son incorrectos”. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_1_4 Gestionar aplicación.
+|-
+!Precondición
+|Conexión de Red.
+|Usuario verificado.
+|-
+!Condición Final de Éxito
+|Acceso del usuario a los módulos correspondientes del sistema.
+|-
+!Condición Final de Fallo
+|El usuario no tiene accesos a los módulos del sistema.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Verificación de usuario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El sistema verifica al usuario para que pueda ingresar al sistema.
+#2. El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos del mismo.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_1_5 Cierre de sesión.
+|-
+!Precondición
+|Conexión de Red.
+|Sesión del usuario iniciada.
+|-
+!Condición Final de Éxito
+|Sesión de usuario cerrada.
+|-
+!Condición Final de Fallo
+|No se logró realizar el cierre de sesión.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción “Cerrar Sesión”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción “Cerrar Sesión”.
+#2. El sistema cierra la sesión del usuario.
+#3. El sistema muestra la pantalla de "Inicio de Sesión". El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#No existen extensiones para este caso de uso.
+|-
+|}
+
 ==Modulo 2==
 ==Modulo 3==
 ==Modulo 4==
