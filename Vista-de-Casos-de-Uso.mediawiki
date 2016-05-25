@@ -66,7 +66,7 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El Usuario no existe en el sistema o el Password recibido es incorrecto.
+1-A. El Usuario no existe en el sistema o la Contraseña recibida es incorrecta.
 :A1. El sistema no autoriza el ingreso del usuario al sistema. El CU termina.
 
 |-
@@ -116,8 +116,8 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |TGE_CU_1_4 Gestionar aplicación.
 |-
 !Precondición
-|Conexión de Red.
-|*Usuario verificado.
+|*Conexión de Red.
+*Usuario verificado.
 |-
 !Condición Final de Éxito
 |Acceso del usuario a los módulos correspondientes del sistema.
