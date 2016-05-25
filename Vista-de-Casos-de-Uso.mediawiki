@@ -6,7 +6,7 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |TGE_CU_1_1 Inicio de sesión
 |-
 !Precondición
-|Conexión de red
+|*Conexión de red
 |-
 !Condición Final de Éxito
 |Ingreso del usuario al sistema.
@@ -41,7 +41,7 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |TGE_CU_1_2 Verificar Usuario.
 |-
 !Precondición
-|Obtención de “Usuario” y “Contraseña” introducidos por el usuario.
+|*Obtención de “Usuario” y “Contraseña” introducidos por el usuario.
 |-
 !Condición Final de Éxito
 |Usuario verificado.
@@ -77,8 +77,8 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |TGE_CU_1_3 Recuperación de Contraseña.
 |-
 !Precondición
-|Conexión de Red.
-|Usuario registrado en el sistema.
+|*Conexión de Red.
+*Usuario registrado en el sistema.
 |-
 !Condición Final de Éxito
 |El usuario obtiene una nueva Contraseña.
@@ -117,7 +117,7 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |-
 !Precondición
 |Conexión de Red.
-|Usuario verificado.
+|*Usuario verificado.
 |-
 !Condición Final de Éxito
 |Acceso del usuario a los módulos correspondientes del sistema.
@@ -150,8 +150,8 @@ Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
 |TGE_CU_1_5 Cierre de sesión.
 |-
 !Precondición
-|Conexión de Red.
-|Sesión del usuario iniciada.
+|*Conexión de Red.
+*Sesión del usuario iniciada.
 |-
 !Condición Final de Éxito
 |Sesión de usuario cerrada.
