@@ -398,8 +398,8 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 ==Modulo 7==
 ==Modulo 8==
 ==Modulo 9==
-==Modulo 1==
-Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
+==Modulo 10==
+Este módulo se encarga de la gestión de los empleados.
 
 {|
 !Caso de Uso
