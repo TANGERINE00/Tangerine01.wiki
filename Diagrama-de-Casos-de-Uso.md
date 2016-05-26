@@ -1,5 +1,9 @@
 # Diagramas de Caso de Uso
 
+##Modulo 1
+###Inicio de sesión, seguridad y dashboard
+[ ![Diagrama de Caso de Uso Modulo 1] (http://i.imgur.com/vFLsLNY.png?1) ](http://i.imgur.com/vFLsLNY.png?1)
+
 ##Modulo 2
 ###Usuarios y Roles
 [ ![Diagrama de Caso de Uso Modulo 2] (http://i.imgur.com/WKWsDWV.png?1) ](http://i.imgur.com/WKWsDWV.png?1)
@@ -17,3 +21,7 @@
 ##Modulo 5
 ###Gestión de contactos
 [ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png) 
+
+##Modulo 10
+###Gestión de empleados
+[ ![Diagrama de Caso de Uso Modulo 10] (http://i.imgur.com/vql882T.png?1) ](http://i.imgur.com/vql882T.png?1)
