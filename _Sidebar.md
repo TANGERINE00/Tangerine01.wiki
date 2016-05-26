@@ -124,7 +124,7 @@
    + [MODULO 8][casosusodasmodulo8]
    + [MODULO 9][casosusodasmodulo9]
    + [MODULO 10][casosusodasmodulo10]
-* [Diagramas de Casos de Uso][vistacasosdeusodas]
+* [Diagramas de Casos de Uso][diagramasuso]
    + [MODULO 1][diagramasusodasmodulo1]
    + [MODULO 2][diagramasusodasmodulo2]
    + [MODULO 3][diagramasusodasmodulo3]
