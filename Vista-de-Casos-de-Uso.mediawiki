@@ -432,13 +432,6 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 # El sistema despliega una nueva pantalla con campos que permitirán agregar los datos que pasaran a formar parte de la factura de dicho proyecto. El CU termina.
 
 |-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-2-A. El usuario decide generar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la creación no se lleva a cabo.
-:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
-
-|-
 |}
 
 {|
@@ -471,13 +464,6 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |colspan="2"|
 # El usuario selecciona la opción “Facturación” → “Consultar Facturas” → “Modificar”.
 # El sistema despliega una nueva pantalla con campos que tendrán cargados los datos actuales de la factura seleccionada para proceder a modificar lo que sea necesario. El CU termina.
-
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-2-A. El usuario decide modificar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la modificación no se lleva a cabo.
-:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
 
 |-
 |}
