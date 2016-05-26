@@ -20,7 +20,11 @@
 
 ##Modulo 5
 ###Gestión de contactos
-[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png) 
+[ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/BkHMxZD.png) ](http://i.imgur.com/BkHMxZD.png)
+
+##Modulo 8
+###Gestión de Facturas por Proyecto
+[ ![Diagrama de Caso de Uso Modulo 8](http://imgur.com/lTBM6cv.png) ](http://imgur.com/lTBM6cv.png) 
 
 ##Modulo 10
 ###Gestión de empleados
