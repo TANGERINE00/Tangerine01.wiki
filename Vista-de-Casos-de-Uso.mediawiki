@@ -396,7 +396,242 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |}
 ==Modulo 6==
 ==Modulo 7==
+
 ==Modulo 8==
+=== Módulo para la gestión de facturas por proyectos. ===
+Este módulo se encarga de la gestión de facturas para todos aquellos proyectos que desean ser consultados.
+
+{|
+!Caso de Uso
+|TGE_CU_8_1 Crear Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Previa creación del proyecto que será facturado.
+
+|-
+!Condición Final de Éxito
+|Registro en el sistema de la factura con los datos del proyecto que fue cotizado. 
+|-
+!Condición Final de Fallo
+|No se registra la factura en el sistema.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Se accede a esta sección luego de crear el proyecto.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario crea el proyecto que sera facturado.
+# El sistema despliega una nueva pantalla con campos que permitirán agregar los datos que pasaran a formar parte de la factura de dicho proyecto. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide generar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la creación no se lleva a cabo.
+:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_2 Modificar Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Consulta de Facturas.
+*Selección de la acción Modificar.
+
+|-
+!Condición Final de Éxito
+|Modificación en el sistema de la factura con los datos que desean ser cambiados.
+|-
+!Condición Final de Fallo
+|No se modifica la factura en el sistema.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultar Facturas” → “Modificar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultar Facturas” → “Modificar”.
+# El sistema despliega una nueva pantalla con campos que tendrán cargados los datos actuales de la factura seleccionada para proceder a modificar lo que sea necesario. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide modificar una factura pero deja algún campo en blanco o que no cumple con el estandar del campo y por ende la modificación no se lleva a cabo.
+:A1. El sistema muestra un mensaje informativo indicando que hay campos en blanco o campos con error. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_3 Consultar Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Seleccionar la opción "Consultar Factura".
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permita ver los datos correspondientes a la factura de un proyecto.
+|-
+!Condición Final de Fallo
+|La factura que se desea consultar no existe y la consulta falla.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultas”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultas”.
+# El sistema muestra una tabla con los datos actuales de cada una de las facturas registradas en el sistema. De igual manera, se podrá buscar una factura en especifico. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide consultar una factura, pero esta no se encuentra registrada en el sistema.
+:A1. La factura no se ve reflejada en la tabla. El CU termina. 
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_4 Anular Factura
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Seleccionar la opción "Consultar Factura".
+
+|-
+!Condición Final de Éxito
+|Anular en el sistema aquellas facturas que ya no formen parte de un proyecto.
+|-
+!Condición Final de Fallo
+|La factura que se desea anular no existe y la anulación falla.
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultar Facturas” → “Anular”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultar Facturas” → “Anular”.
+# El sistema muestra una tabla que contiene las facturas que se encuentran registradas en el sistema para que el usuario proceda a seleccionar la factura que quiere anular. El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario decide anular una factura, pero esta no se encuentra registrada en el sistema.
+:A1. El sistema muestra un mensaje informativo indicando que la factura no existe. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_5 Estado de Facturas
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Seleccionar la opción "Consultar Factura".
+
+|-
+!Condición Final de Éxito
+|Consulta en el sistema que permitirá ver el estatus de aquellas facturas que se encuentran registradas en el sistema para verificar si se encuentran pagadas, por pagar o anuladas.
+|-
+!Condición Final de Fallo
+|No Aplica
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultar Facturas”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultar Facturas”.
+# El sistema muestra una tabla con los datos actuales de cada una de las facturas registradas en el sistema. El usuario podrá ver el estatus de cada una de las facturas. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso 
+|TGE_CU_8_6 Alertar al Responsable
+|-
+!Precondición
+|
+*Conexión de Red.
+*Ingreso a la sección de Facturación.
+*Seleccionar la opción "Consultar Factura".
+
+|-
+!Condición Final de Éxito
+|Permite contactar vía correo electrónico a los responsables de la compañía que se encuentran asociados al proyecto que se ha facturado. Esto se hace con la finalidad de poder avisarles que tienen una factura pendiente por pagar por un monto especifico.
+|-
+!Condición Final de Fallo
+|No Aplica
+|-
+!Actor Primario
+|
+*Director
+*Gerente
+*Administrador
+|-
+!Disparador 
+|Seleccionar la opción “Facturación” → “Consultar Facturas” → “Contactar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción “Facturación” → “Consultar Facturas” → “Contactar”.
+# El sistema despliega una nueva pantalla con el correo ya cargada del responsable de esa factura, en el asunto se menciona el proyecto asociado a la factura y en el mensaje se carga el monto que se debe pagar. El usuario podrá agregar un nuevo mensaje si lo desea. El CU termina.
+|-
+|}
 ==Modulo 9==
 ==Modulo 10==
 Este módulo se encarga de la gestión de los empleados.
