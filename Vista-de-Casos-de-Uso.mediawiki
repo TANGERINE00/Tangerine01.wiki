@@ -398,3 +398,150 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 ==Modulo 7==
 ==Modulo 8==
 ==Modulo 9==
+==Modulo 1==
+Este módulo se encarga del inicio de sesión, seguridad y dashboard inicial.
+
+{|
+!Caso de Uso
+|TGE_CU_10_1 Consultar Empleados.
+|-
+!Precondición
+|*Permisología necesaria.
+|-
+!Condición Final de Éxito
+|La información del empleado fue mostrada al usuario.
+|-
+!Condición Final de Fallo
+|El usuario no puede acceder a la información.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción de consulta de empleados.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción para consultar empleados.
+#2. El sistema muestra una pantalla con la información de los empleados.El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para realizar la consulta.
+:A1. El sistema no pone a disposición del usuario la opción para consultar empleados. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_10_2 Activar o Desactivar Empleado.
+|-
+!Precondición
+|*Permisología necesaria.
+*Ingreso a la pantalla de consulta de empleados.
+|-
+!Condición Final de Éxito
+|Empleado activado o desactivado.
+|-
+!Condición Final de Fallo
+|El empleado no se pudo activar o desactivar.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|Presionar la opción “Activar o Desactivar”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona el empleado que desea activar o desactivar.
+#2. El usuario presiona la opción para activar o desactivar un empleado.
+#3. El sistema muestra al usuario el cambio realizado. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para activar o desactivar un empleado.
+:A1. El sistema no permite al usuario el cambio de estado. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_10_3 Detallar Empleados.
+|-
+!Precondición
+|*Permisología necesaria.
+|-
+!Condición Final de Éxito
+|La información del empleado fue mostrada al usuario.
+|-
+!Condición Final de Fallo
+|El usuario no puede acceder a la información.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción de detalle de empleados.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción de ver  detalle empleados.
+#2. El sistema muestra una pantalla con la información de los empleados. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para realizar la consulta.
+:A1. El sistema no pone a disposición del usuario la opción para consultar empleados. El CU termina.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_10_1_4 Agregar Empleados.
+|-
+!Precondición
+|*Permisología necesaria.
+|-
+!Condición Final de Éxito
+|El usuario logra agregar al empleado con éxito.
+|-
+!Condición Final de Fallo
+|El usuario no logra agregar al empleado.
+|-
+!Actor Primario
+|
+*Usuario.
+|-
+!Disparador 
+|El usuario selecciona la opción de "Agregar nuevo empleado".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#1. El usuario selecciona la opción de "Agregar nuevo empleado".
+#2. El sistema muestra un formulario para llenar los datos del empleado.
+#3. El usuario llena los campos obligatorios.
+#4. El usuario selecciona el boton "Aceptar".
+#5. El usuario es llevado a la pantalla de Consultar Empleado. El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. El usuario no tiene la permisología necesaria para para agregar al empleado
+:A1. El sistema no pone a disposición del usuario la opción para agregar empleados. El CU termina.
+
+|-
+|}
