@@ -429,7 +429,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 {|
 !Caso de Uso
-|TGE_CU_5_3 Eliminar Contacto
+|TGE_CU_5_3 Agregar Contacto
 |-
 !Precondición
 |
@@ -437,10 +437,10 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 |-
 !Condición Final de Éxito
-|Se elimina el contacto de la empresa. 
+|Se agrega el contacto de la empresa. 
 |-
 !Condición Final de Fallo
-|No se elimina el contacto de la empresa.
+|No se agrega el contacto de la empresa.
 |-
 !Actor Primario
 |
@@ -450,27 +450,27 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 *Programador
 |-
 !Disparador 
-|Seleccionar el botón "Eliminar Contacto" en la columna de "Acciones" referente al contacto a eliminar 
+|Seleccionar el botón "Nuevo Contacto" en la ventana de "Consultar Contacto" 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
-# El usuario presiona el botón "Eliminar Contacto" en la acción del contatco.
-# El sistema elimina el contacto y muestra un mensaje.
+# El sistema muestra los campos referentes al contacto.
+# El usuario introduce los valores necesarios del contacto y presiona el botón "Agregar".
+# El sistema agregar el contacto, regresa a la ventana de "Consultar Contacto" y muestra un mensaje.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El usuario presiona el botón Cancelar, el caso de uso termina
+2-A. El usuario presiona el botón "Cancelar", el caso de uso termina
 
-3-A. El usuario no introduce un campo obligatorio.
-:A1. Se despliega un mensaje de error.
-:A2. Vuelve al paso 2.
-3-B. El usuario introduce un valor incorrecto
-:B1. Se despliega un mensaje de error.
+2-B. El usuario no introduce un campo obligatorio.
+:B1. Se despliega un mensaje de error. 
 :B2. Vuelve al paso 2.
+2-C. El usuario introduce un valor incorrecto
+:C1. Se despliega un mensaje de error.
+:C2. Vuelve al paso 2.
 
 |-
 |}
