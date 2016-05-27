@@ -354,7 +354,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |-
 !Precondición
 |
-*Debe estar creada la empresa (Compañía o Cliente Potencial) a la que se va a agregar el contacto.
+*Debe estar creada la empresa (Compañía o Cliente Potencial) a la que se va a consultar sus contacto.
 
 |-
 !Condición Final de Éxito
@@ -388,18 +388,18 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 {|
 !Caso de Uso
-|TGE_CU_5_1 Conultar Contacto
+|TGE_CU_5_2 Eliminar Contacto
 |-
 !Precondición
 |
-*Debe estar creada la empresa (Compañía o Cliente Potencial) a la que se va a agregar el contacto.
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y su respectivo contacto a eliminar.
 
 |-
 !Condición Final de Éxito
-|Se visualizan los contactos de la empresa. 
+|Se elimina el contacto de la empresa. 
 |-
 !Condición Final de Fallo
-|No se visualizan los contactos de la empresa.
+|No se elimina el contacto de la empresa.
 |-
 !Actor Primario
 |
@@ -409,15 +409,55 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 *Programador
 |-
 !Disparador 
-|Seleccionar el botón "Administrar Contacto" en la columna de "Acciones" en la ventana de "Consultar Compañía" o "Consultar Lead" 
+|Seleccionar el botón "Eliminar Contacto" en la columna de "Acciones" referente al contacto a eliminar 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El sistema muestra una tabla con todos los contactos existentes de la empresa y susrespectivas acciones.
-# El usuario introduce los valores y presiona el botón Agregar.
-# El sistema valida los datos introducidos.
-# El sistema muestra un mensaje de confirmación.
+# El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
+# El usuario presiona el botón "Eliminar Contacto" en la acción del contatco.
+# El sistema elimina el contacto y muestra un mensaje.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario no presiona el botón "Eliminar Contacto", el caso de uso termina
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_5_3 Eliminar Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y su respectivo contacto a eliminar.
+
+|-
+!Condición Final de Éxito
+|Se elimina el contacto de la empresa. 
+|-
+!Condición Final de Fallo
+|No se elimina el contacto de la empresa.
+|-
+!Actor Primario
+|
+*Administrador
+*Director
+*Gerente
+*Programador
+|-
+!Disparador 
+|Seleccionar el botón "Eliminar Contacto" en la columna de "Acciones" referente al contacto a eliminar 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
+# El usuario presiona el botón "Eliminar Contacto" en la acción del contatco.
+# El sistema elimina el contacto y muestra un mensaje.
 
 |-
 !colspan="2"|Extensiones
@@ -434,7 +474,6 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 |-
 |}
-
 ==Modulo 6==
 ==Modulo 7==
 
