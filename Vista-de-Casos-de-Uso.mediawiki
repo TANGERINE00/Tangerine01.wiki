@@ -415,14 +415,15 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |-
 |colspan="2"|
 # El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
-# El usuario presiona el botón "Eliminar Contacto" en la columna de "Acciones" del contatco.
+# El usuario presiona el botón "Eliminar Contacto" en la columna de "Acciones" del contato.
 # El sistema elimina el contacto y muestra un mensaje.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El usuario no presiona el botón "Eliminar Contacto", el caso de uso termina
+2-A. El usuario no presiona el botón "Eliminar Contacto".
+:A1 El caso de uso termina
 
 |-
 |}
@@ -463,8 +464,8 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El usuario presiona el botón "Cancelar", el caso de uso termina
-
+2-A. El usuario presiona el botón "Cancelar".
+:A1 El caso de uso termina.
 2-B. El usuario no introduce un campo obligatorio.
 :B1. Se despliega un mensaje de error. 
 :B2. Vuelve al paso 2.
@@ -511,12 +512,12 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-2-A. El usuario presiona el botón "Cancelar", el caso de uso termina
-
+2-A. El usuario presiona el botón "Cancelar".
+:A1 El caso de uso termina.
 2-B. El usuario no introduce un campo obligatorio.
 :B1. Se despliega un mensaje de error. 
 :B2. Vuelve al paso 2.
-2-C. El usuario introduce un valor incorrecto
+2-C. El usuario introduce un valor incorrecto.
 :C1. Se despliega un mensaje de error.
 :C2. Vuelve al paso 2.
 
