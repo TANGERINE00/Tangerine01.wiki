@@ -415,7 +415,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |-
 |colspan="2"|
 # El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
-# El usuario presiona el botón "Eliminar Contacto" en la acción del contatco.
+# El usuario presiona el botón "Eliminar Contacto" en la columna de "Acciones" del contatco.
 # El sistema elimina el contacto y muestra un mensaje.
 
 |-
@@ -433,7 +433,7 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 |-
 !Precondición
 |
-*Debe estar creada la empresa (Compañía o Cliente Potencial) y su respectivo contacto a eliminar.
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y del contacto a agregar.
 
 |-
 !Condición Final de Éxito
@@ -458,6 +458,54 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 # El sistema muestra los campos referentes al contacto.
 # El usuario introduce los valores necesarios del contacto y presiona el botón "Agregar".
 # El sistema agregar el contacto, regresa a la ventana de "Consultar Contacto" y muestra un mensaje.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario presiona el botón "Cancelar", el caso de uso termina
+
+2-B. El usuario no introduce un campo obligatorio.
+:B1. Se despliega un mensaje de error. 
+:B2. Vuelve al paso 2.
+2-C. El usuario introduce un valor incorrecto
+:C1. Se despliega un mensaje de error.
+:C2. Vuelve al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_5_4 Modificar Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y el contacto a modificar.
+
+|-
+!Condición Final de Éxito
+|Se modifica el contacto de la empresa. 
+|-
+!Condición Final de Fallo
+|No se modifica el contacto de la empresa.
+|-
+!Actor Primario
+|
+*Administrador
+*Director
+*Gerente
+*Programador
+|-
+!Disparador 
+|Seleccionar el botón "Modificar Contacto" en la columna de"Acciones" del contacto en la ventana de "Consultar Contacto" 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra los campos referentes al contacto con sus valores actuales.
+# El usuario modifica los valores del contacto y presiona el botón "Modificar".
+# El sistema modifica el contacto, regresa a la ventana de "Consultar Contacto" y muestra un mensaje.
 
 |-
 !colspan="2"|Extensiones
