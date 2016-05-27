@@ -842,47 +842,176 @@ Este módulo se encarga de la gestión de contactos de compañías y clientes po
 
 {|
 !Caso de Uso
-|TGE_CU_5_1 Crear Contacto
+|TGE_CU_5_1 Conultar Contacto
 |-
 !Precondición
 |
-*Debe estar creada la empresa a la que se va a agregar el contacto.
+*Debe estar creada la empresa (Compañía o Cliente Potencial) a la que se va a consultar sus contacto.
 
 |-
 !Condición Final de Éxito
-|El contacto se crea y se guarda. 
+|Se visualizan los contactos de la empresa. 
 |-
 !Condición Final de Fallo
-|No se crea el nuevo contacto
+|No se visualizan los contactos de la empresa.
 |-
 !Actor Primario
 |
 *Administrador
-*Usuario
+*Director
+*Gerente
+*Programador
 |-
 !Disparador 
-|Seleccionar el botón Nuevo Contacto en la ventana de Consultar Contacto
+|Seleccionar el botón "Administrar Contacto" en la columna de "Acciones" en la ventana de "Consultar Compañía" o "Consultar Lead" 
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El sistema muestra los campos a llenar.
-# El usuario introduce los valores y presiona el botón Agregar.
-# El sistema valida los datos introducidos.
-# El sistema muestra un mensaje de confirmación.
+# El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1-A. El usuario presiona el botón Cancelar, el caso de uso termina
 
-3-A. El usuario no introduce un campo obligatorio.
-:A1. Se despliega un mensaje de error.
-:A2. Vuelve al paso 2.
-3-B. El usuario introduce un valor incorrecto
-:B1. Se despliega un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_5_2 Eliminar Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y su respectivo contacto a eliminar.
+
+|-
+!Condición Final de Éxito
+|Se elimina el contacto de la empresa. 
+|-
+!Condición Final de Fallo
+|No se elimina el contacto de la empresa.
+|-
+!Actor Primario
+|
+*Administrador
+*Director
+*Gerente
+*Programador
+|-
+!Disparador 
+|Seleccionar el botón "Eliminar Contacto" en la columna de "Acciones" referente al contacto a eliminar 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra una tabla con todos los contactos existentes de la empresa y sus respectivas acciones.
+# El usuario presiona el botón "Eliminar Contacto" en la columna de "Acciones" del contato.
+# El sistema elimina el contacto y muestra un mensaje.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario no presiona el botón "Eliminar Contacto".
+:A1 El caso de uso termina
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_5_3 Agregar Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y del contacto a agregar.
+
+|-
+!Condición Final de Éxito
+|Se agrega el contacto de la empresa. 
+|-
+!Condición Final de Fallo
+|No se agrega el contacto de la empresa.
+|-
+!Actor Primario
+|
+*Administrador
+*Director
+*Gerente
+*Programador
+|-
+!Disparador 
+|Seleccionar el botón "Nuevo Contacto" en la ventana de "Consultar Contacto" 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra los campos referentes al contacto.
+# El usuario introduce los valores necesarios del contacto y presiona el botón "Agregar".
+# El sistema agregar el contacto, regresa a la ventana de "Consultar Contacto" y muestra un mensaje.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario presiona el botón "Cancelar".
+:A1 El caso de uso termina.
+2-B. El usuario no introduce un campo obligatorio.
+:B1. Se despliega un mensaje de error. 
 :B2. Vuelve al paso 2.
+2-C. El usuario introduce un valor incorrecto
+:C1. Se despliega un mensaje de error.
+:C2. Vuelve al paso 2.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_5_4 Modificar Contacto
+|-
+!Precondición
+|
+*Debe estar creada la empresa (Compañía o Cliente Potencial) y el contacto a modificar.
+
+|-
+!Condición Final de Éxito
+|Se modifica el contacto de la empresa. 
+|-
+!Condición Final de Fallo
+|No se modifica el contacto de la empresa.
+|-
+!Actor Primario
+|
+*Administrador
+*Director
+*Gerente
+*Programador
+|-
+!Disparador 
+|Seleccionar el botón "Modificar Contacto" en la columna de"Acciones" del contacto en la ventana de "Consultar Contacto" 
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El sistema muestra los campos referentes al contacto con sus valores actuales.
+# El usuario modifica los valores del contacto y presiona el botón "Modificar".
+# El sistema modifica el contacto, regresa a la ventana de "Consultar Contacto" y muestra un mensaje.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario presiona el botón "Cancelar".
+:A1 El caso de uso termina.
+2-B. El usuario no introduce un campo obligatorio.
+:B1. Se despliega un mensaje de error. 
+:B2. Vuelve al paso 2.
+2-C. El usuario introduce un valor incorrecto.
+:C1. Se despliega un mensaje de error.
+:C2. Vuelve al paso 2.
 
 |-
 |}
