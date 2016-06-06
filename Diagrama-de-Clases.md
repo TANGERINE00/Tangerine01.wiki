@@ -15,6 +15,8 @@
 ###Gestión de contactos
 [ ![Diagrama de Clases Modulo 5](http://i.imgur.com/i8NzaQg.png) ](http://i.imgur.com/i8NzaQg.png) 
 ##Modulo 6
+###Gestión de Propuestas
+[ ![Diagrama de Clases Modulo 6](http://i.imgur.com/N08PQFK.png) ](http://i.imgur.com/N08PQFK.png) 
 ##Modulo 7
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
