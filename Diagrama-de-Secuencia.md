@@ -101,6 +101,18 @@ Consultar Contacto
 Eliminar Contacto
 [ ![Diagrama de Secuencia - Eliminar Contacto]  (http://i.imgur.com/MTFs6nu.png?1) ](http://i.imgur.com/MTFs6nu.png?1)
 
+
+##Modulo 6
+Agregar Propuesta
+[ ![Diagrama de Secuencia - Agregar Propuesta]  (http://i.imgur.com/EGTTGpP.png) ](http://i.imgur.com/EGTTGpP.png)
+
+Consultar Propuesta
+[ ![Diagrama de Secuencia - Consultar Propuesta]  (http://i.imgur.com/vnsTFpm.png) ](http://i.imgur.com/vnsTFpm.png)
+
+Modificar Propuesta
+[ ![Diagrama de Secuencia - Consultar Propuesta]  (http://i.imgur.com/fNtM9w9.png) ](http://i.imgur.com/fNtM9w9.png)
+
+
 ##Modulo 7
 
 Agregar Proyecto
@@ -167,6 +179,5 @@ Diagrama de Secuencia - Agregar empleado
 
 Diagrama de Secuencia - Cambiar estatus empleado
 [ ![Diagrama de Secuencia - Cambiar estatus empleado] (http://i.imgur.com/CcVn127.png?1) ](http://i.imgur.com/CcVn127.png?1)
-
 
 
