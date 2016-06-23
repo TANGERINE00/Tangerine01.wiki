@@ -261,8 +261,8 @@
    + [Seguridad][robustez]
    + [Robustez][robustez]
    + [Estándares][estandares]
-* [Diagrama-ER][diagramaerdas]
-* [Diagrama de Clases][diagramaclasedas]
+* [Diagrama-ER][diagramaerdas3]
+* [Diagrama de Clases][diagramaclasedas3]
    + [MODULO 1][diagramaclasedas3modulo1]
    + [MODULO 2][diagramaclasedas3modulo2]
    + [MODULO 3][diagramaclasedas3modulo3]
@@ -292,8 +292,8 @@
 [vistaimplementaciondas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Implementaci%C3%B3n
 [vistaseguridaddas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad
 [calidad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad
-[diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER
-[diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
+[diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/DiagramaER(DAS-3raEntrega)
+[diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)
 [diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)
 
 [casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-1
@@ -318,27 +318,27 @@
 [diagramasusodasmodulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Casos-de-Uso#modulo-9
 [diagramasusodasmodulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Casos-de-Uso#modulo-10
 
-[diagramaclasedas3modulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-1
-[diagramaclasedas3modulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-2
-[diagramaclasedas3modulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-3
-[diagramaclasedas3modulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-4
-[diagramaclasedas3modulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-5
-[diagramaclasedas3modulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-6
-[diagramaclasedas3modulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-7
-[diagramaclasedas3modulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-8
-[diagramaclasedas3modulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-9
-[diagramaclasedas3modulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases#modulo-10
+[diagramaclasedas3modulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-1
+[diagramaclasedas3modulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-2
+[diagramaclasedas3modulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-3
+[diagramaclasedas3modulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-4
+[diagramaclasedas3modulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-5
+[diagramaclasedas3modulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-6
+[diagramaclasedas3modulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-7
+[diagramaclasedas3modulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-8
+[diagramaclasedas3modulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-9
+[diagramaclasedas3modulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)#modulo-10
 
-[diagramasecuenciadas3modulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-1
-[diagramasecuenciadas3modulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-2
-[diagramasecuenciadas3modulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-3
-[diagramasecuenciadas3modulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-4
-[diagramasecuenciadas3modulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-5
-[diagramasecuenciadas3modulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-6
-[diagramasecuenciadas3modulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-7
-[diagramasecuenciadas3modulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-8
-[diagramasecuenciadas3modulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-9
-[diagramasecuenciadas3modulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia#modulo-10
+[diagramasecuenciadas3modulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-1
+[diagramasecuenciadas3modulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-2
+[diagramasecuenciadas3modulo3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-3
+[diagramasecuenciadas3modulo4]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-4
+[diagramasecuenciadas3modulo5]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-5
+[diagramasecuenciadas3modulo6]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-6
+[diagramasecuenciadas3modulo7]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-7
+[diagramasecuenciadas3modulo8]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-8
+[diagramasecuenciadas3modulo9]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-9
+[diagramasecuenciadas3modulo10]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)#modulo-10
 
 [desempeño]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#desempeño
 [seguridad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad#seguridad
