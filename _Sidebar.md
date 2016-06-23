@@ -294,8 +294,7 @@
 [calidad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad
 [diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER
 [diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
-[diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
-
+[diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)
 
 [casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-1
 [casosusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
