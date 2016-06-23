@@ -284,8 +284,8 @@
    + [MODULO 8][diagramasecuenciadas3modulo8]
    + [MODULO 9][diagramasecuenciadas3modulo9]
    + [MODULO 10][diagramasecuenciadas3modulo10]
-* [Diagrama de Componentes]
-* [Diagrama de Despliegue]
+* [Diagrama de Componentes][diagramacomponentesdas3]
+* [Diagrama de Despliegue][diagramadesplieguedas3]
 
 [representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
@@ -297,6 +297,8 @@
 [diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/DiagramaER(DAS-3raEntrega)
 [diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)
 [diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)
+[diagramacomponentesdas3]
+[diagramadesplieguedas3]
 
 [casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-1
 [casosusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
