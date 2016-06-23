@@ -284,6 +284,8 @@
    + [MODULO 8][diagramasecuenciadas3modulo8]
    + [MODULO 9][diagramasecuenciadas3modulo9]
    + [MODULO 10][diagramasecuenciadas3modulo10]
+* [Diagrama de Componentes]
+* [Diagrama de Despliegue]
 
 [representacionarquitectonica]:https://github.com/TANGERINE00/Tangerine01/wiki/Representaci%C3%B3n-Arquitect%C3%B3nica
 [metasarquitectura]:https://github.com/TANGERINE00/Tangerine01/wiki/Metas-de-la-Arquitectura-y-Restricciones
