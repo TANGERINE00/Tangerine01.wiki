@@ -292,9 +292,9 @@
 [vistaimplementaciondas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Implementaci%C3%B3n
 [vistaseguridaddas]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Seguridad
 [calidad]:https://github.com/TANGERINE00/Tangerine01/wiki/Calidad
-[diagramaerdas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER
-[diagramaclasedas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
-[diagramasecuenciadas]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
+[diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-ER
+[diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases
+[diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia
 
 
 [casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-1
