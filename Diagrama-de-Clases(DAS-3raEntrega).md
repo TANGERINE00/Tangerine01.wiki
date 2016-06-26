@@ -1,8 +1,11 @@
 # Diagramas de Clases
 ##Modulo 1
 ### Inicio de sesión, seguridad y dashboard
+
 ##Modulo 2
 ### Usuarios y Roles
+[ ![Diagrama de Clases Modulo 2] (http://imgur.com/CLfZHI6) ](http://imgur.com/CLfZHI6)
+
 ##Modulo 3
 ### Clientes potenciales
 ##Modulo 4
