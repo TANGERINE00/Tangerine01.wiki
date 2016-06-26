@@ -1,7 +1,11 @@
 #Diagrama de Secuencia
 
 ##Modulo 1
+
 ##Modulo 2
+###Verificar Usuario Existente
+###Verificar Usuario Existente
+
 ##Modulo 3
 ##Modulo 4
 ##Modulo 5
