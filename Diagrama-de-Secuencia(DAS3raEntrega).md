@@ -6,7 +6,14 @@
 Verificar Usuario Existente
 [ ![Diagrama de Secuencias] (http://i.imgur.com/XPqed5z.png) ](http://i.imgur.com/XPqed5z.png)
 
-Verificar Usuario Existente
+Modificar Usuario
+[ ![Diagrama de Secuencias] (http://i.imgur.com/6esQCR7.png) ](http://i.imgur.com/6esQCR7.png)
+
+Comando Verificar Usuario Existente
+[ ![Diagrama de Secuencias] (http://i.imgur.com/LE95XbU.png) ](http://i.imgur.com/LE95XbU.png)
+
+Comando Modificar Usuario
+[ ![Diagrama de Secuencias] (http://i.imgur.com/hqr3CYH.png) ](http://i.imgur.com/hqr3CYH.png)
 
 ##Modulo 3
 ##Modulo 4
