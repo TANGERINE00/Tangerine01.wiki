@@ -9,11 +9,20 @@ Verificar Usuario Existente
 Modificar Usuario
 [ ![Diagrama de Secuencias] (http://i.imgur.com/6esQCR7.png) ](http://i.imgur.com/6esQCR7.png)
 
+Obtener Usuario de Empleado
+[ ![Diagrama de Secuencias] (http://i.imgur.com/i0h2NY8.png) ](http://i.imgur.com/i0h2NY8.png)
+
+Obtener Rol Usuario
+[ ![Diagrama de Secuencias] (http://i.imgur.com/EILSVGM.png) ](http://i.imgur.com/EILSVGM.png)
+
 Comando Verificar Usuario Existente
 [ ![Diagrama de Secuencias] (http://i.imgur.com/LE95XbU.png) ](http://i.imgur.com/LE95XbU.png)
 
 Comando Modificar Usuario
 [ ![Diagrama de Secuencias] (http://i.imgur.com/hqr3CYH.png) ](http://i.imgur.com/hqr3CYH.png)
+
+Presentador Cambio Rol
+[ ![Diagrama de Secuencias] (http://i.imgur.com/R9p7Gvj.png) ](http://i.imgur.com/R9p7Gvj.png)
 
 ##Modulo 3
 ##Modulo 4
