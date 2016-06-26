@@ -4,7 +4,7 @@
 
 ##Modulo 2
 ### Usuarios y Roles
-[ ![Diagrama de Caso de Uso Modulo 2] (http://imgur.com/VVMF8wx) ](http://imgur.com/VVMF8wx)
+[ ![Diagrama de Caso de Uso Modulo 2] (http://i.imgur.com/pDQLh1S.png) ](http://i.imgur.com/pDQLh1S.png)
 
 ##Modulo 3
 ### Clientes potenciales
