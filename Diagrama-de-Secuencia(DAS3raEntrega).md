@@ -3,8 +3,10 @@
 ##Modulo 1
 
 ##Modulo 2
-###Verificar Usuario Existente
-###Verificar Usuario Existente
+Verificar Usuario Existente
+[ ![Diagrama de Secuencias] (http://i.imgur.com/XPqed5z.png) ](http://i.imgur.com/XPqed5z.png)
+
+Verificar Usuario Existente
 
 ##Modulo 3
 ##Modulo 4
