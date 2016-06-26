@@ -4,7 +4,7 @@
 
 ##Modulo 2
 ### Usuarios y Roles
-[ ![Diagrama de Clases Modulo 2] (http://imgur.com/CLfZHI6) ](http://imgur.com/CLfZHI6)
+[ ![Diagrama de Clases Modulo 2] (http://imgur.com/CLfZHI6.jph) ](http://imgur.com/CLfZHI6.jpg)
 
 ##Modulo 3
 ### Clientes potenciales
