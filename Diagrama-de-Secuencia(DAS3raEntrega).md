@@ -33,5 +33,15 @@ Presentador Cambio Rol
 
 Generar Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/GK9ZUSl.png) ](http://i.imgur.com/GK9ZUSl.png)
+
+Consultar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/G7t8jeF.png)
+
+Anular Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/MDeNH8u.png) ](http://i.imgur.com/MDeNH8u.png)
+
+Modificar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/En5ADge.png) ](http://i.imgur.com/En5ADge.png)
+
 ##Modulo 9
 ##Modulo 10
