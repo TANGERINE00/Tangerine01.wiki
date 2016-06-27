@@ -30,5 +30,8 @@ Presentador Cambio Rol
 ##Modulo 6
 ##Modulo 7
 ##Modulo 8
+
+Generar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/GK9ZUSl.png) ](http://i.imgur.com/GK9ZUSl.png)
 ##Modulo 9
 ##Modulo 10
