@@ -12,8 +12,11 @@
 ###Gestión de compañías 
 ##Modulo 5
 ###Gestión de contactos
+
 ##Modulo 6
 ###Gestión de Propuestas
+[ ![Diagrama de Clases Modulo 6] (http://imgur.com/KIDPFzO.png) ](http://imgur.com/KIDPFzO.png)
+
 ##Modulo 7
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
