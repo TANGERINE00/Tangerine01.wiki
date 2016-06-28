@@ -50,6 +50,15 @@ Dao Modificar Propuesta
 Dao Propuesta Proyecto
 [ ![Diagrama de Secuencias] (http://i.imgur.com/oF8eiD2.png?1) ](http://i.imgur.com/oF8eiD2.png?1)
 
+Dao Agregar Requerimiento
+[ ![Diagrama de Secuencias] (http://i.imgur.com/QfqnR2Z.png?1) ](http://i.imgur.com/QfqnR2Z.png?1)
+
+Dao Consultar Requerimiento
+[ ![Diagrama de Secuencias] (http://i.imgur.com/8AtnyFC.png?1) ](http://i.imgur.com/8AtnyFC.png?1)
+
+Dao Consultar Numero de Requerimientos
+[ ![Diagrama de Secuencias] (http://i.imgur.com/CiN9vhm.png?1) ](http://i.imgur.com/CiN9vhm.png?1)
+
 Presentador
 [ ![Diagrama de Secuencias] (http://i.imgur.com/eiltXR0.png?1) ](http://i.imgur.com/eiltXR0.png?1)
 
