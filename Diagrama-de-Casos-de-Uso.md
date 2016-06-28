@@ -22,6 +22,10 @@
 ###Gestión de contactos
 [ ![Diagrama de Caso de Uso Modulo 5](http://i.imgur.com/24ExIoE.png) ](http://i.imgur.com/24ExIoE.png)
 
+##Modulo 6
+###Gestión de propuestas
+[ ![Diagrama de Caso de Uso Modulo 6](http://i.imgur.com/xMrv1zf.png) ](http://i.imgur.com/xMrv1zf.png)
+
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
 [ ![Diagrama de Caso de Uso Modulo 8](http://imgur.com/lTBM6cv.png) ](http://imgur.com/lTBM6cv.png) 
