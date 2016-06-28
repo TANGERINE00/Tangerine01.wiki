@@ -28,6 +28,11 @@ Presentador Cambio Rol
 ##Modulo 4
 ##Modulo 5
 ##Modulo 6
+
+Dao Agregar Usuario
+[ ![Diagrama de Secuencias] (http://i.imgur.com/72vVnRF.png?1) ](http://i.imgur.com/72vVnRF.png?1)
+
+
 ##Modulo 7
 ##Modulo 8
 
