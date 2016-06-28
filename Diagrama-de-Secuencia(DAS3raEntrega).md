@@ -32,6 +32,21 @@ Presentador Cambio Rol
 Dao Agregar Usuario
 [ ![Diagrama de Secuencias] (http://i.imgur.com/72vVnRF.png?1) ](http://i.imgur.com/72vVnRF.png?1)
 
+Presentador
+[ ![Diagrama de Secuencias] (http://i.imgur.com/eiltXR0.png?1) ](http://i.imgur.com/eiltXR0.png?1)
+
+Presentador
+[ ![Diagrama de Secuencias] (http://i.imgur.com/LFUBIuy.png?1) ](http://i.imgur.com/LFUBIuy.png?1)
+
+Presentador
+[ ![Diagrama de Secuencias] (http://i.imgur.com/SyYBH7E.png?1) ](http://i.imgur.com/SyYBH7E.png?1)
+
+Presentador
+[ ![Diagrama de Secuencias] (http://i.imgur.com/qiO0TKO.png?1) ](http://i.imgur.com/qiO0TKO.png?1)
+
+Presentador
+[ ![Diagrama de Secuencias] (http://i.imgur.com/dCafMlZ.png?1) ](http://i.imgur.com/dCafMlZ.png?1)
+
 
 ##Modulo 7
 ##Modulo 8
