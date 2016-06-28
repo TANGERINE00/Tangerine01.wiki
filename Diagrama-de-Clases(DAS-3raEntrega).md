@@ -15,7 +15,7 @@
 
 ##Modulo 6
 ###Gestión de Propuestas
-[ ![Diagrama de Clases Modulo 6] (http://imgur.com/KIDPFzO.png) ](http://imgur.com/KIDPFzO.png)
+[ ![Diagrama de Clases Modulo 6] (http://imgur.com/G6bQwVP.png) ](http://imgur.com/G6bQwVP.png)
 
 ##Modulo 7
 ##Modulo 8
