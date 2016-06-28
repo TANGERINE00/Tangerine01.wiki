@@ -29,8 +29,26 @@ Presentador Cambio Rol
 ##Modulo 5
 ##Modulo 6
 
-Dao Agregar Usuario
+Dao Agregar Propuesta
 [ ![Diagrama de Secuencias] (http://i.imgur.com/72vVnRF.png?1) ](http://i.imgur.com/72vVnRF.png?1)
+
+Dao Borrar Propuesta
+[ ![Diagrama de Secuencias] (http://i.imgur.com/2pytjAt.png?1) ](http://i.imgur.com/2pytjAt.png?1)
+
+Dao Consultar Todos Propuesta
+[ ![Diagrama de Secuencias] (http://i.imgur.com/hebibRU.png?1) ](http://i.imgur.com/hebibRU.png?1)
+
+Dao Consultar por Id
+[ ![Diagrama de Secuencias] (http://i.imgur.com/UUUEHcP.png) ](http://i.imgur.com/UUUEHcP.png)
+
+Dao Consultar Numero de Propuestas
+[ ![Diagrama de Secuencias] (http://i.imgur.com/beo7iMk.png?1) ](http://i.imgur.com/beo7iMk.png?1)
+
+Dao Modificar Propuesta
+[ ![Diagrama de Secuencias] (http://i.imgur.com/OlMrVPW.png?1) ](http://i.imgur.com/OlMrVPW.png?1)
+
+Dao Propuesta Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/oF8eiD2.png?1) ](http://i.imgur.com/oF8eiD2.png?1)
 
 Presentador
 [ ![Diagrama de Secuencias] (http://i.imgur.com/eiltXR0.png?1) ](http://i.imgur.com/eiltXR0.png?1)
