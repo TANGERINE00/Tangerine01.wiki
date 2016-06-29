@@ -25,6 +25,42 @@ Presentador Cambio Rol
 [ ![Diagrama de Secuencias] (http://i.imgur.com/R9p7Gvj.png) ](http://i.imgur.com/R9p7Gvj.png)
 
 ##Modulo 3
+Comando activar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/bO6nxSl.png) ](http://imgur.com/bO6nxSl.png)
+
+Comando agregar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/3jAPdgF.png) ](http://imgur.com/3jAPdgF.png)
+
+Comando consultar lead por ID
+[ ![Diagrama de Secuencias] (http://imgur.com/5stL8ad.png) ](http://imgur.com/5stL8ad.png)
+
+Comando consultar todos los leads
+[ ![Diagrama de Secuencias] (http://imgur.com/IUPCws1.png) ](http://imgur.com/IUPCws1.png)
+
+Comando modificar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/jA5e2Lh.png) ](http://imgur.com/jA5e2Lh.png)
+
+Comando promover lead
+[ ![Diagrama de Secuencias] (http://imgur.com/s2VL9vD.png) ](http://imgur.com/s2VL9vD.png)
+
+Presentador activar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/mLCGyQe.png) ](http://imgur.com/mLCGyQe.png)
+
+Presentador agregar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/wQRFfY3.png) ](http://imgur.com/wQRFfY3.png)
+
+Presentador consultar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/Lfv8n52.png) ](http://imgur.com/Lfv8n52.png)
+
+Presentador consultar todos los leads
+[ ![Diagrama de Secuencias] (http://imgur.com/puinYjK.png) ](http://imgur.com/puinYjK.png)
+
+Presentador modificar lead
+[ ![Diagrama de Secuencias] (http://imgur.com/2t1tHNn.png) ](http://imgur.com/2t1tHNn.png)
+
+Presentador promover lead
+[ ![Diagrama de Secuencias] (http://imgur.com/BMo7pXU.png) ](http://imgur.com/BMo7pXU.png)
+
 ##Modulo 4
 ##Modulo 5
 
