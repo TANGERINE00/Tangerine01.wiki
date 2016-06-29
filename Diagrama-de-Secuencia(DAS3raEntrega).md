@@ -76,9 +76,6 @@ Consultar Contacto
 
 [ ![Diagrama de Secuencias] (http://i.imgur.com/qLWiKCe.png) ](http://i.imgur.com/qLWiKCe.png)
 
-
-
-
 ##Modulo 6
 
 Dao Agregar Propuesta
@@ -134,7 +131,12 @@ Generar Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/GK9ZUSl.png) ](http://i.imgur.com/GK9ZUSl.png)
 
 Consultar Factura
-[ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/G7t8jeF.png)
+[ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/nUQsPPH.png)
+
+Comando Consultar por ID Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/JMei52H.png)
+
+
 
 Anular Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/MDeNH8u.png) ](http://i.imgur.com/MDeNH8u.png)
