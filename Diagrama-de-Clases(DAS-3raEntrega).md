@@ -14,6 +14,7 @@
 ###Gestión de compañías 
 ##Modulo 5
 ###Gestión de contactos
+[ ![Diagrama de Clases Modulo 5] (http://i.imgur.com/d1Umbp6.png) ](http://i.imgur.com/d1Umbp6.png)
 
 ##Modulo 6
 ###Gestión de Propuestas
