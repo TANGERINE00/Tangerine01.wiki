@@ -130,19 +130,44 @@ Presentador
 Generar Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/GK9ZUSl.png) ](http://i.imgur.com/GK9ZUSl.png)
 
+Comando Agregar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/GK9ZUSl.png) ](http://i.imgur.com/GK9ZUSl.png)
+
 Consultar Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/nUQsPPH.png)
 
-Comando Consultar por ID Proyecto
-[ ![Diagrama de Secuencias] (http://i.imgur.com/G7t8jeF.png) ](http://i.imgur.com/JMei52H.png)
+Comando Consultar Facturas por Compañía
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
 
+Comando Consultar Factura Pagadas por Compañía
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
 
+Comando Consultar Facturas
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
+
+Comando Consultar Por ID de Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
 
 Anular Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/MDeNH8u.png) ](http://i.imgur.com/MDeNH8u.png)
 
+Comando Eliminar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
+
 Modificar Factura
 [ ![Diagrama de Secuencias] (http://i.imgur.com/En5ADge.png) ](http://i.imgur.com/En5ADge.png)
+
+Comando Modificar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
+
+Comando Buscar Factura
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
+
+Enviar Correo
+[ ![Diagrama de Secuencias] (http://i.imgur.com/uoatSFn.png) ](http://i.imgur.com/uoatSFn.png)
+
+Comando Enviar Correo
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JMei52H.png) ](http://i.imgur.com/JMei52H.png)
 
 ##Modulo 9
 ##Modulo 10
