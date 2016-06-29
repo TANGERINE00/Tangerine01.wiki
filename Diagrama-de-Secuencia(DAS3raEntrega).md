@@ -28,7 +28,14 @@ Presentador Cambio Rol
 ##Modulo 4
 ##Modulo 5
 Agregar Contacto
-[ ![Diagrama de Secuencias] (http://imgur.com/L3qK3Gb) ](http://imgur.com/L3qK3Gb)
+[ ![Diagrama de Secuencias] (http://i.imgur.com/L3qK3Gb.png) ](http://i.imgur.com/L3qK3Gb.png)
+
+Modificar Contacto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/oolwbrU.png) ](http://i.imgur.com/oolwbrU.png)
+
+Consultar Contacto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/qLWiKCe.png) ](http://i.imgur.com/qLWiKCe.png)
+
 
 
 
