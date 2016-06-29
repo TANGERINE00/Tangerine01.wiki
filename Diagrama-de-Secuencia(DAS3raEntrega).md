@@ -27,6 +27,11 @@ Presentador Cambio Rol
 ##Modulo 3
 ##Modulo 4
 ##Modulo 5
+Agregar Contacto
+[ ![Diagrama de Secuencias] (http://imgur.com/L3qK3Gb) ](http://imgur.com/L3qK3Gb)
+
+
+
 ##Modulo 6
 
 Dao Agregar Propuesta
