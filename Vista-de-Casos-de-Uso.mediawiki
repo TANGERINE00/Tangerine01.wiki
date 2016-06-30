@@ -1562,12 +1562,12 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 
 {|
 !Caso de Uso
-|TGE_CU_8_1 Crear Factura
+|TGE_CU_8_1 Generar Factura
 |-
 !Precondición
 |
 *Conexión de Red.
-*Previa creación del proyecto que será facturado.
+*Previa modificación del porcentaje de avance del proyecto que será facturado.
 
 |-
 !Condición Final de Éxito
@@ -1582,14 +1582,25 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 *Gerente
 |-
 !Disparador 
-|Se accede a esta sección luego de crear el proyecto.
+|Se accede a esta sección luego de modificar el proyecto.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario crea el proyecto que sera facturado.
-# El sistema despliega una nueva pantalla con campos que permitirán agregar los datos que pasaran a formar parte de la factura de dicho proyecto. El CU termina.
 
+# El sistema despliega la ventana de generar con los datos del proyecto necesarios para generar la factura.
+# El usuario elige el tipo de moneda y la descripción de la factura y presiona el botón generar.
+# El sistema despliega una pantalla popup de confirmación de generación de la factura.
+# El usuario presiona el botón aceptar y se muestra una pantalla con los datos y el formato de la factura.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3-A. El usuario no incluye ningún dato en la descripción. Se muestra un mensaje y retorna a paso 2.
+3-B. El usuario presiona cancelar en el popup. Retorna al paso 2.
+4-A. El usuario presiona el boton Imprimir, para imprimir/Pdf la factura.
+4-B. El usuario presiona el boton Volver, vuelve al Caso de uso TGE_CU_8_3. El caso de uso termina.
 |-
 |}
 
@@ -1601,6 +1612,7 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |
 *Conexión de Red.
 *Ingreso a la sección de Consulta de Facturas.
+*La factura a modificar debe estar creada.
 *Selección de la acción Modificar.
 
 |-
@@ -1616,14 +1628,23 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 *Gerente
 |-
 !Disparador 
-|Seleccionar la opción “Facturación” → “Consultar Facturas” → “Modificar”.
+|El usuario selecciona la opción “Modificar” en la ventana de “Consultar Facturas” en el recuadro de acciones de la factura.
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario selecciona la opción “Facturación” → “Consultar Facturas” → “Modificar”.
-# El sistema despliega una nueva pantalla con campos que tendrán cargados los datos actuales de la factura seleccionada para proceder a modificar lo que sea necesario. El CU termina.
+# El sistema despliega una nueva pantalla con campos que tendrán cargados los datos actuales de la factura seleccionada para proceder a modificar lo que sea necesario.
+# El usuario modifica los campos deseados y presiona el botón modificar.
+# El sistema muestra una pantalla con los datos y el formato de la factura.
 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario no incluye ningún dato en la descripción. Se muestra un mensaje y retorna a paso 2.
+2-B. El usuario presiona cancelar. El caso de uso termina.
+3-A. El usuario presiona el boton Imprimir, para imprimir/Pdf la factura.
+3-B. El usuario presiona el boton Volver, vuelve al Caso de uso TGE_CU_8_3. El caso de uso termina.
 |-
 |}
 
@@ -1635,14 +1656,13 @@ Este módulo se encarga de la gestión de facturas para todos aquellos proyectos
 |
 *Conexión de Red.
 *Ingreso a la sección de Facturación.
-*Seleccionar la opción "Consultar Factura".
 
 |-
 !Condición Final de Éxito
-|Consulta en el sistema que permita ver los datos correspondientes a la factura de un proyecto.
+|Se muestran todas las facturas creadas.
 |-
 !Condición Final de Fallo
-|La factura que se desea consultar no existe y la consulta falla.
+|No se muestra ninguna factura.
 |-
 !Actor Primario
 |
