@@ -1,6 +1,7 @@
 # Diagramas de Clases
 ##Modulo 1
-### Inicio de sesión, seguridad y dashboard
+### Inicio de sesión, seguridad y dashboard 
+[ ![Diagrama de Clases Modulo 1] (http://i.imgur.com/O8Jhpm2.png) ](http://i.imgur.com/O8Jhpm2.png)
 
 ##Modulo 2
 ### Usuarios y Roles
@@ -26,4 +27,5 @@
 [ ![Diagrama de Clases Modulo 8] (http://i.imgur.com/kBDVVD5.png) ](http://i.imgur.com/kBDVVD5.png)
 ##Modulo 9
 ##Modulo 10
-### Gestión de empleados
+### Gestión de empleados 
+[ ![Diagrama de Clases Modulo 10] (http://i.imgur.com/npNB4oc.png) ](http://i.imgur.com/npNB4oc.png)
