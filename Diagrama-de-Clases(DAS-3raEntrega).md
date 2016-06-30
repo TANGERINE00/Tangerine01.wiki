@@ -25,7 +25,11 @@
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
 [ ![Diagrama de Clases Modulo 8] (http://i.imgur.com/kBDVVD5.png) ](http://i.imgur.com/kBDVVD5.png)
+
 ##Modulo 9
+###Gestión de pagos 
+[ ![Diagrama de Clases Modulo 9] (http://i.imgur.com/wfhC2NE.png) ](http://i.imgur.com/wfhC2NE.png)
+
 ##Modulo 10
 ### Gestión de empleados 
 [ ![Diagrama de Clases Modulo 10] (http://i.imgur.com/npNB4oc.png) ](http://i.imgur.com/npNB4oc.png)
