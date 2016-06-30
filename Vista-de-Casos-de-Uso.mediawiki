@@ -966,6 +966,596 @@ Este módulo se encarga de la gestión de propuestas por compañías
 |}
 ==Modulo 7==
 
+=== Módulo para la gestión de proyecto por compañía. ===
+Este módulo se encarga de gestionar los proyectos que fueron aprobados a partir de una propuesta.
+
+{|
+!Caso de Uso
+|TGE_CU_7_1 Crear proyecto
+|-
+!Precondición
+|Tener una propuesta aprobada
+|-
+!Condición Final de Éxito
+|El gerente puede modificar y consultar proyectos. 
+|-
+!Condición Final de Fallo
+|No modifica la información del proyecto.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Crear proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El Gerente crea un proyecto.
+#Se verifica la existencia de la propuesta aprobada.
+#Se crea exitosamente el proyecto
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El Gerente crea un proyecto.
+#Se verifica la existencia de la propuesta aprobada.
+#No se crea el proyecto por falta de una propuesta aprobada.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_2 Consultar proyecto
+|-
+!Precondición
+|El proyecto a consultar debe existir.
+|-
+!Condición Final de Éxito
+|El actor obtiene la información necesaria. 
+|-
+!Condición Final de Fallo
+|El actor no recibe la información solicitada.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Consultar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del proyecto
+#El acceso es exitoso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del proyecto
+#El acceso es exitoso.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_3 Agregar personal
+|-
+!Precondición
+|*	Proyecto debe existir.
+*	Personal debe existir
+|-
+!Condición Final de Éxito
+|El personal es asignado a un proyecto para trabajar
+|-
+!Condición Final de Fallo
+|No se puede asignar personal.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor agrega personal para trabajar el proyecto.
+#El personal es agregado satisfactoriamente.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor agrega personal para trabajar el proyecto.
+#El personal es agregado satisfactoriamente.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_4 Modificar Proyecto
+|-
+!Precondición
+|Modificar Proyecto
+|-
+!Condición Final de Éxito
+|*	Cambios el  proyecto.
+*	Generación de facturas
+|-
+!Condición Final de Fallo
+|No se puede modificar el proyecto.
+|-
+!Actor Primario
+|Gerente, Personal.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del proyecto.
+#El acceso es exitoso.
+#El actor modifica la información del proyecto.
+#Se guardan las modificaciones del proyecto.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del proyecto.
+#El acceso es exitoso.
+#El actor modifica la información del proyecto.
+#Se guardan las modificaciones del proyecto.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_5 Verificar Personal
+|-
+!Precondición
+|*	Proyecto debe existir.
+*	Personal debe existir.
+|-
+!Condición Final de Éxito
+|Cambios el  proyecto.
+|-
+!Condición Final de Fallo
+|No existe la persona.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El sistema verifica si existe el personal en el sistema.
+#Devuelve una respuesta satisfactoria para la asignación del personal al proyecto.
+#Se asigna el personal al proyecto satisfactoriamente.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El sistema verifica si existe el personal en el sistema.
+#Devuelve una respuesta negativa para la asignación del personal al proyecto.
+#Da un mensaje de error a la asignación del personal al proyecto.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_6 Verificar Propuesta
+|-
+!Precondición
+|La Propuesta debe existir
+|-
+!Condición Final de Éxito
+|Creación del proyecto
+|-
+!Condición Final de Fallo
+|No existe propuesta.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El sistema verifica si el estatus de la propuesta.
+#Devuelve una respuesta satisfactoria para la creación del proyecto.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El sistema verifica si el estatus de la propuesta.
+#Devuelve una respuesta satisfactoria para la creación del proyecto
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_7 Modificar Personal
+|-
+!Precondición
+|*	Debe existir un proyecto
+*	Debe existir personal
+
+|-
+!Condición Final de Éxito
+|Cambio de función del personal dentro de un proyecto.
+|-
+!Condición Final de Fallo
+|No se puede modificar el personal.
+|-
+!Actor Primario
+|Gerente.
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del personal.
+#El acceso es exitoso
+#Se modifica el rol del trabajador.
+#Se guardan las modificaciones del personal.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del personal.
+#El acceso no es exitoso.
+#No se ejecuta ningún cambio.
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_8 Consultar Personal
+|-
+!Precondición
+|*	Proyecto debe existir.
+*	Personal debe existir
+|-
+!Condición Final de Éxito
+|Se muestra el personal con éxito.
+|-
+!Condición Final de Fallo
+|No se puede mostrar el personal.
+|-
+!Actor Primario
+|Gerente, Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor obtiene el personal que trabaja en un proyecto determinado
+#El acceso es exitoso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor obtiene el personal que trabaja en un proyecto determinado
+#El acceso no es exitoso.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TGE_CU_7_9 Agregar gerente
+|-
+!Precondición
+|*Proyecto debe existir.
+*Gerente debe existir
+|-
+!Condición Final de Éxito
+|El gerente es asignado a un proyecto para trabajar.
+|-
+!Condición Final de Fallo
+|No se puede asignar el gerente al proyecto
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor agrega un gerente para trabajar el proyecto.
+#El gerente es agregado satisfactoriamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor elimina un gerente del proyecto.
+#El gerente es removido del proyecto.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_10 Modificar Gerente
+|-
+!Precondición
+|*Debe existir un proyecto
+*Debe existir Gerente
+|-
+!Condición Final de Éxito
+|Cambio de función del gerente dentro de un proyecto.
+|-
+!Condición Final de Fallo
+|No se puede modificar las funciones del gerente
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del gerente.
+#El acceso es exitoso
+#Se modifica el rol del gerente.
+#Se guardan las modificaciones del gerente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del gerente.
+#El acceso no es exitoso.
+#No se realiza ninguna modificación.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TGE_CU_7_11 Verificar Gerente
+|-
+!Precondición
+|*Proyecto debe existir.
+*Personal debe existir.
+|-
+!Condición Final de Éxito
+|Cambios en el  proyecto.
+|-
+!Condición Final de Fallo
+|No se puede modificar el proyecto
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El sistema verifica si existe el gerente en el sistema.
+#Devuelve una respuesta satisfactoria para la asignación del gerente al proyecto.
+#Se asigna el gerente al proyecto satisfactoriamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El sistema verifica si existe el gerente en el sistema.
+#Devuelve una respuesta negativa para la asignación del gerente al proyecto.
+#Da un mensaje de error a la asignación del gerente al proyecto.
+|-
+|}
+
+
+
+{|
+!Caso de Uso
+|TGE_CU_7_12 Consultar gerente
+|-
+!Precondición
+|*Proyecto debe existir.
+*Gerente debe existir.
+|-
+!Condición Final de Éxito
+|Se obtiene la información del gerente
+|-
+!Condición Final de Fallo
+|No se puede consultar la información del gerente
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del gerente.
+#Accede exitosamente
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor obtiene la información del gerente del proyecto.
+#El acceso no es exitoso.
+
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TGE_CU_7_13 Consultar cliente/contacto
+|-
+!Precondición
+|*Proyecto debe existir.
+*Contacto debe existir
+|-
+!Condición Final de Éxito
+|Se obtiene la información del contacto/cliente
+|-
+!Condición Final de Fallo
+|No se puede consultar la información del contacto/cliente
+|-
+!Actor Primario
+|Empresa, gerente
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del cliente.
+#Accede exitosamente
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del cliente del proyecto.
+#El acceso no es exitoso.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|TGE_CU_7_14 Modificar cliente/contacto
+|-
+!Precondición
+|*Debe existir un proyecto
+*Debe existir un cliente.
+|-
+!Condición Final de Éxito
+|Cambio del contacto dentro del proyecto.
+|-
+!Condición Final de Fallo
+|No se puede realizar cambios en el proyecto
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del cliente.
+#El acceso es exitoso
+#Se modifica el contacto.
+#Se guardan las modificaciones contacto exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del contacto.
+#El acceso no es exitoso.
+#No se realiza ninguna modificación.
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_15 Agregar cliente/contacto
+|-
+!Precondición
+|*Debe existir un proyecto.
+|-
+!Condición Final de Éxito
+|Cambio del contacto dentro del proyecto.
+|-
+!Condición Final de Fallo
+|No se puede realizar el cambio en el contacto del proyecto
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del Proyecto.
+#El acceso es exitoso
+#Se agrega el contacto.
+#Se guardan las modificaciones contacto exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del Proyecto.
+#El acceso no es exitoso.
+#No se realiza ninguna modificación.
+
+
+|-
+|}
+
+{|
+!Caso de Uso
+|TGE_CU_7_16 Quitar cliente/contacto
+|-
+!Precondición
+|*Debe existir un proyecto.
+|-
+!Condición Final de Éxito
+|Cambio del contacto dentro del proyecto.
+|-
+!Condición Final de Fallo
+|No se puede realizar el cambio en el contacto del proyecto
+|-
+!Actor Primario
+|Empresa
+|-
+!Disparador 
+|Seleccionar la opción gestión de proyecto → Proyecto → Modificar proyecto
+|-
+!colspan="2"|Escenario principal de éxito
+|-
+|colspan="2"|
+#El actor accede a la información del Proyecto.
+#El acceso es exitoso
+#Se elimina el contacto.
+#Se guardan las modificaciones contacto exitosamente.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El actor accede a la información del contacto.
+#El acceso no es exitoso.
+#No se realiza ninguna modificación.
+|-
+|}
+
 ==Modulo 8==
 === Módulo para la gestión de facturas por proyectos. ===
 Este módulo se encarga de la gestión de facturas para todos aquellos proyectos que desean ser consultados.
