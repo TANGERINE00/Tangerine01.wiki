@@ -1,6 +1,17 @@
 ﻿#Diagrama de Secuencia
 
 ##Modulo 1
+Validar Sesión 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/JYP92XV.png) ](http://i.imgur.com/JYP92XV.png)
+
+Validar Usuario Login 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/uTBPUxc.png) ](http://i.imgur.com/uTBPUxc.png)
+
+Recuperar Contraseña 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/tY9fxGv.png) ](http://i.imgur.com/tY9fxGv.png)
+
+Generar Dashboard 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/34Di3rB.png) ](http://i.imgur.com/34Di3rB.png)
 
 ##Modulo 2
 Verificar Usuario Existente
@@ -230,3 +241,12 @@ Comando Enviar Correo
 
 ##Modulo 9
 ##Modulo 10
+Agregar Empleado 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/UzkPguR.png) ](http://i.imgur.com/UzkPguR.png)
+
+Consultar Empleados 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/nBnJKlX.png) ](http://i.imgur.com/nBnJKlX.png)
+
+Ver Empleado  
+[ ![Diagrama de Secuencias] (http://i.imgur.com/zwnk1Y5.png) ](http://i.imgur.com/zwnk1Y5.png)
+
