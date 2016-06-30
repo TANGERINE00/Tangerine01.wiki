@@ -125,6 +125,34 @@ Presentador
 
 
 ##Modulo 7
+
+Comando Consultar Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/uuwOZ2Z.png) ](http://i.imgur.com/uuwOZ2Z.png)
+
+Comando Consultar Proyecto por ID
+[ ![Diagrama de Secuencias] (http://i.imgur.com/0okasHB.png) ](http://i.imgur.com/0okasHB.png)
+
+Comando Consultar Todos los Proyectos
+[ ![Diagrama de Secuencias] (http://i.imgur.com/8t2AUT2.png) ](http://i.imgur.com/8t2AUT2.png)
+
+Comando Modificar Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/MkAj0y4.png) ](http://i.imgur.com/MkAj0y4.png)
+
+Presentador Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/ALFyclJ.png) ](http://i.imgur.com/ALFyclJ.png)
+
+Presentador Agregar Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/rId48g8.png) ](http://i.imgur.com/rId48g8.png)
+
+Presentador Consultar Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/XZocNMK.png) ](http://i.imgur.com/XZocNMK.png)
+
+Presentador Consultar Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/rT4qRGy.png) ](http://i.imgur.com/rT4qRGy.png)
+
+Presentador Informacion Proyecto
+[ ![Diagrama de Secuencias] (http://i.imgur.com/pf13qYK.png) ](http://i.imgur.com/pf13qYK.png)
+
 ##Modulo 8
 
 Generar Factura
