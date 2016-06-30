@@ -240,6 +240,19 @@ Comando Enviar Correo
 [ ![Diagrama de Secuencias] (http://i.imgur.com/GaaoIUm.png) ](http://i.imgur.com/GaaoIUm.png)
 
 ##Modulo 9
+Diagrama de secuencia agregar 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/libF9ND.png) ](http://i.imgur.com/libF9ND.png)
+
+Diagrama de secuencia cargar pagos
+[ ![Diagrama de Secuencias] (http://i.imgur.com/mi3QvHx.png) ](http://i.imgur.com/mi3QvHx.png)
+
+Diagrama de secuencia Consultar pagos 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/7lm80P1.png) ](http://i.imgur.com/7lm80P1.png)
+
+Diagrama de secuencia Eliminar pago 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/3g2l3J4.png) ](http://i.imgur.com/3g2l3J4.png)
+
+
 ##Modulo 10
 Agregar Empleado 
 [ ![Diagrama de Secuencias] (http://i.imgur.com/UzkPguR.png) ](http://i.imgur.com/UzkPguR.png)
@@ -249,4 +262,3 @@ Consultar Empleados
 
 Ver Empleado  
 [ ![Diagrama de Secuencias] (http://i.imgur.com/zwnk1Y5.png) ](http://i.imgur.com/zwnk1Y5.png)
-
