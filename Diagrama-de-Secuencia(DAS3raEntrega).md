@@ -240,13 +240,13 @@ Comando Enviar Correo
 [ ![Diagrama de Secuencias] (http://i.imgur.com/GaaoIUm.png) ](http://i.imgur.com/GaaoIUm.png)
 
 ##Modulo 9
-Diagrama de secuencia agregar 
-[ ![Diagrama de Secuencias] (http://i.imgur.com/libF9ND.png) ](http://i.imgur.com/libF9ND.png)
+Diagrama de secuencia Cargar estatus 
+[ ![Diagrama de Secuencias] (http://i.imgur.com/j42nxqf.png) ](http://i.imgur.com/j42nxqf.png)
 
 Diagrama de secuencia cargar pagos
 [ ![Diagrama de Secuencias] (http://i.imgur.com/mi3QvHx.png) ](http://i.imgur.com/mi3QvHx.png)
 
-Diagrama de secuencia Consultar pagos 
+Diagrama de secuencia Consultar pagos realizados por companias
 [ ![Diagrama de Secuencias] (http://i.imgur.com/7lm80P1.png) ](http://i.imgur.com/7lm80P1.png)
 
 Diagrama de secuencia Eliminar pago 
