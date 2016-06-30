@@ -38,7 +38,7 @@ A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
 
 ##Modulo 9
 ###Gestión de Pago de Facturas
-[ ![Diagrama de Caso de Uso Modulo 9](http://i.imgur.com/utSWJ6p.jpg) ](http://i.imgur.com/utSWJ6p.jpg) 
+[ ![Diagrama de Caso de Uso Modulo 9](http://i.imgur.com/6fBQhPX.png) ](http://i.imgur.com/6fBQhPX.png) 
 
 ##Modulo 10
 ###Gestión de empleados
