@@ -1,4 +1,4 @@
-#Diagrama de Secuencia
+﻿#Diagrama de Secuencia
 
 ##Modulo 1
 
@@ -62,6 +62,28 @@ Presentador promover lead
 [ ![Diagrama de Secuencias] (http://imgur.com/BMo7pXU.png) ](http://imgur.com/BMo7pXU.png)
 
 ##Modulo 4
+Agregar Compania
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/FMbzK) ](http://imgur.com/a/FMbzK)
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/9OIwc) ](http://imgur.com/a/9OIwc)
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/LJF88) ](http://imgur.com/a/LJF88)
+
+Consultar Compania
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/2wzCq) ](http://imgur.com/a/2wzCq)
+
+Informacion Compania
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/ph20x) ](http://imgur.com/a/ph20x)
+
+Modificar Compania 
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/DpRSC) ](http://imgur.com/a/DpRSC)
+
+[ ![Diagrama de Secuencias] (http://imgur.com/a/Trv4X) ](http://imgur.com/a/Trv4X)
+
 ##Modulo 5
 
 Agregar Contacto
