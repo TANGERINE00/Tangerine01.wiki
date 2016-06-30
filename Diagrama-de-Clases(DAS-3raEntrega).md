@@ -21,7 +21,10 @@
 ###Gestión de Propuestas
 [ ![Diagrama de Clases Modulo 6] (http://imgur.com/G6bQwVP.png) ](http://imgur.com/G6bQwVP.png)
 
-##Modulo 7
+##Modulo 7 
+###Gestión de Proyectos
+[ ![Diagrama de Clases Modulo 8] (http://i.imgur.com/S7Vp4og.png) ](http://i.imgur.com/S7Vp4og.png)
+
 ##Modulo 8
 ###Gestión de Facturas por Proyecto
 [ ![Diagrama de Clases Modulo 8] (http://i.imgur.com/kBDVVD5.png) ](http://i.imgur.com/kBDVVD5.png)
