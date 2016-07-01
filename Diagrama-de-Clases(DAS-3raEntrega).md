@@ -9,7 +9,7 @@
 
 ##Modulo 3
 ### Clientes potenciales
-[ ![Diagrama de Clases Modulo 3] (http://imgur.com/BC3nkgV.png) ](http://imgur.com/BC3nkgV.png)
+[ ![Diagrama de Clases Modulo 3] (http://imgur.com/5nBBu4m.png) ](http://imgur.com/5nBBu4m.png)
 
 ##Modulo 4
 ###Gestión de compañías 
