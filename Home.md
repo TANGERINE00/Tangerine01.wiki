@@ -71,4 +71,4 @@
 |  Eduardo Pacheco | Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
 
 
-### [Documento DAS]
+### [Documento DAS] (https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS%283raEntrega%29)
