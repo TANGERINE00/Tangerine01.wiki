@@ -38,6 +38,7 @@
 ### [Documento DAS](https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS)
 
 #### Entrega 3
+### [Documento DAS(3era Entrega)] (https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS%283raEntrega%29)
 | Nombre        | Responsabilidad           | Modulo  |
 | ------------- |:-------------:| -----:|
 | Edgar Landaeta |Módulo de ingreso, seguridad y Dashboard inicial |  1| 
@@ -71,4 +72,4 @@
 |  Eduardo Pacheco | Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
 
 
-### [Documento DAS] (https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS%283raEntrega%29)
+
