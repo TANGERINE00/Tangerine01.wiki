@@ -297,8 +297,8 @@
 [diagramaerdas3]:https://github.com/TANGERINE00/Tangerine01/wiki/DiagramaER(DAS-3raEntrega)
 [diagramaclasedas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Clases(DAS-3raEntrega)
 [diagramasecuenciadas3]:https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Secuencia(DAS3raEntrega)
-[diagramacomponentesdas3]: https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Componentes(DAS3raEntrega)
-[diagramadesplieguedas3]:
+[diagramacomponentesdas3]: https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Componentes
+[diagramadesplieguedas3]: https://github.com/TANGERINE00/Tangerine01/wiki/Diagrama-de-Despliegue
 
 [casosusodasmodulo1]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-1
 [casosusodasmodulo2]:https://github.com/TANGERINE00/Tangerine01/wiki/Vista-de-Casos-de-Uso#modulo-2
