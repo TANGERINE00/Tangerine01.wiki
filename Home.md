@@ -36,3 +36,39 @@
 
 #### Entrega 2
 ### [Documento DAS](https://github.com/TANGERINE00/Tangerine01/wiki/Documento-DAS)
+
+#### Entrega 3
+| Nombre        | Responsabilidad           | Modulo  |
+| ------------- |:-------------:| -----:|
+| Edgar Landaeta |Módulo de ingreso, seguridad y Dashboard inicial |  1| 
+| Antonio García| Módulo de ingreso, seguridad y Dashboard inicial   |    1| 
+| Daniela Hernández| Módulo de ingreso, seguridad y Dashboard inicial    |     1|
+| Gianfranco Berlino | Módulo de usuarios y roles.  |  2|
+| Jose Dieguez | Módulo de usuarios y roles.  |  2|
+| Daniel Lorente | Módulo de usuarios y roles.  |  2|
+|Edgar Landaeta  |  Módulo para la gestión de leads (clientes potenciales). |  3|
+|Antonio García |   Módulo para la gestión de leads (clientes potenciales).  |    3|
+|Daniela Hernández| Módulo para la gestión de leads (clientes potenciales).  |     3|
+| Daniel Da Mata  | Módulo para la gestión de compañias.  |  4|
+| Oscar Figueira | Módulo para la gestión de compañias.  |    4|
+| JUan Rodriguez|  Módulo para la gestión de compañias.    |     4|
+| Luis Rodríguez  | Módulo para la gestión de contactos x compañias o por leads. |  5|
+|  Gerardo Astone  | Módulo para la gestión de contactos x compañias o por leads. |  5|
+| Carlos Lozano | Módulo para la gestión de contactos x compañias o por leads. |  5|
+|Javier Merchán | Módulo para la gestión de propuestas por compañias.|  6|
+|Alan Muñoz | Módulo para la gestión de propuestas por compañias. |    6|
+|  Fernando Silva | Módulo para la gestión de propuestas por compañias.   |     6|
+| Paul Yélamo  | Módulo para la gestión de proyectos por compañias.  |  7|
+| Gonzalo Machado |Módulo para la gestión de proyectos por compañias.   |    7|
+|Daniel Goncalves | Módulo para la gestión de facturas por proyectos.|  8|
+|Cesar Rodriguez | Módulo para la gestión de facturas por proyectos.|  8|
+|Istvan Bokor | Módulo para la gestión de facturas por proyectos.|  8|
+| Diana Iglesias | Módulo para la gestión de pagos por facturas.  |    9|
+| José León |Módulo para la gestión de pagos por facturas. |  9|
+| Katherine Lindo |Módulo para la gestión de pagos por facturas.  |    9|
+|Rose Gómez | Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
+|Leopoldo Mirabal | Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
+|  Eduardo Pacheco | Módulo para la gestión de empleados (cargos, pagos, vacaciones). |    1|
+
+
+### [Documento DAS]
